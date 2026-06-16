@@ -1,0 +1,561 @@
+{
+  "generated_at": "2026-06-15T13:13:23.703871+00:00",
+  "project_root": "D:\\a2a-shopping-guide",
+  "config": {
+    "products_path": "D:\\a2a-shopping-guide\\data\\processed\\esci_us_small\\products.parquet",
+    "row_limit": 10000,
+    "rows_used": 10000,
+    "sample_limit": 10,
+    "report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\query_coverage_10k.json"
+  },
+  "query_reports": [
+    {
+      "query": "waterproof bluetooth shower speaker",
+      "primary_rule_name": "bluetooth + speaker",
+      "primary_title_coverage_count": 9,
+      "primary_product_text_coverage_count": 23,
+      "title_rule_counts": {
+        "bluetooth + speaker": 9,
+        "waterproof + speaker": 4,
+        "shower + speaker": 2
+      },
+      "product_text_rule_counts": {
+        "bluetooth + speaker": 23,
+        "waterproof + speaker": 7,
+        "shower + speaker": 3
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B08KDPYML6",
+          "product_title": "Goplus 2 in 1 Folding Treadmill, 2.25HP Under Desk Electric Superfit Treadmill, Installation-Free with APP Control, Remote Control, Bluetooth Speaker and LED..."
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B081VMTKXL",
+          "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)"
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B07X7Z75PD",
+          "product_title": "SANSIRP Music Skateboard Complete Double Kick 7 Layer Wooden Cruiser Skateboards with Bluetooth Speaker/SD Card for Teens Adults Beginners 220lb"
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B08224BY3Q",
+          "product_title": "AODI Bluetooth Speaker Skateboard, 31'' Complete Skateboards Canadian Maple Cruiser with Colorful Flashing Wheels/MicroSD Card for Kids Boys Girls Youths Beg..."
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B07X3C67CL",
+          "product_title": "HomeMount Portable Speaker Mount for Golf Cart Accessories - Adjustable Strap Fits Bluetooth Wireless Speaker Strap Attachment to Golf Cart Heater/Beach Umbr..."
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B01909E56Q",
+          "product_title": "USB DC Charger Charge Charging Cable for Mini S530 Smallest Invisible Wireless Bluetooth Earbuds Earphones Headphones Headset and Bluetooth Shower Speaker"
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B010OYASRG",
+          "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers..."
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B07F9NGRKF",
+          "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, ..."
+        },
+        {
+          "matched_rule": "bluetooth + speaker",
+          "product_id": "B07HKQ6YGX",
+          "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black"
+        },
+        {
+          "matched_rule": "waterproof + speaker",
+          "product_id": "B08336KZCL",
+          "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoo..."
+        }
+      ]
+    },
+    {
+      "query": "lawn mower tire replacement",
+      "primary_rule_name": "lawn + mower + tire",
+      "primary_title_coverage_count": 3,
+      "primary_product_text_coverage_count": 5,
+      "title_rule_counts": {
+        "lawn + mower + tire": 3,
+        "mower + tire": 6,
+        "tire": 17
+      },
+      "product_text_rule_counts": {
+        "lawn + mower + tire": 5,
+        "mower + tire": 8,
+        "tire": 57
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "lawn + mower + tire",
+          "product_id": "B082K7V2GZ",
+          "product_title": "NEIKO 20601A 14.5 inch Steel Tire Spoon Lever Iron Tool Kit | Professional Tire Changing Tool for Motorcycle, Dirt Bike, Lawn Mower | 3 pcs Tire Spoons | 3 R..."
+        },
+        {
+          "matched_rule": "lawn + mower + tire",
+          "product_id": "B077QMNXTS",
+          "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless"
+        },
+        {
+          "matched_rule": "lawn + mower + tire",
+          "product_id": "B01M3SJ699",
+          "product_title": "Dr.Roc Tire Spoon Lever Dirt Bike Lawn Mower Motorcycle Tire Changing Tools with Durable Bag 3 Tire Irons 2 Rim Protectors 1 Valve Stems Set TR412 TR413"
+        },
+        {
+          "matched_rule": "mower + tire",
+          "product_id": "B08L3B9B9P",
+          "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )"
+        },
+        {
+          "matched_rule": "mower + tire",
+          "product_id": "B07P4CF3DP",
+          "product_title": "2PK 13x5.00-6 13x5.00x6 13x5x6 13x5-6 2PLY Turf Mower Tractor Tire with Gray Rim"
+        },
+        {
+          "matched_rule": "mower + tire",
+          "product_id": "B06XX6BM2R",
+          "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2"
+        },
+        {
+          "matched_rule": "tire",
+          "product_id": "B07C1WZG12",
+          "product_title": "(Set of 2) 15x6.00-6 Husqvarna/Poulan Tire Wheel Assy .75\" Bearing"
+        },
+        {
+          "matched_rule": "tire",
+          "product_id": "B01DBGLLUC",
+          "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack"
+        },
+        {
+          "matched_rule": "tire",
+          "product_id": "B005O5Y3QI",
+          "product_title": "Carlisle Turf Saver Lawn & Garden Tire - 15X6-6 A"
+        },
+        {
+          "matched_rule": "tire",
+          "product_id": "B08HJ1345W",
+          "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel"
+        }
+      ]
+    },
+    {
+      "query": "running shoes women lightweight",
+      "primary_rule_name": "running + shoe",
+      "primary_title_coverage_count": 18,
+      "primary_product_text_coverage_count": 36,
+      "title_rule_counts": {
+        "running + shoe": 18,
+        "women + shoe": 20,
+        "lightweight + shoe": 1
+      },
+      "product_text_rule_counts": {
+        "running + shoe": 36,
+        "women + shoe": 35,
+        "lightweight + shoe": 43
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B07G7TDPRL",
+          "product_title": "Under Armour mens Charged Assert 8 Running Shoe Black (003)/Black 10.5"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B07Q24FTTY",
+          "product_title": "Under Armour Men's Charged Pursuit 2 Running Shoe, Black (001)/White, 10 M US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B0714BNR2W",
+          "product_title": "adidas Men's Lite Racer Adapt Running Shoe, Black/White, 12 M US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B0716XGSB2",
+          "product_title": "adidas Women's Cloud foam Pure Running Shoe, White/White/Black, 6.5 US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B0106J2TXK",
+          "product_title": "adidas Originals Men's Seeley Running Shoe, Black/Black/Black, 10 M US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B01N02WUM3",
+          "product_title": "ASICS Men's Gel-Venture 6 Black/Phantom/Mid Grey Running Shoe 10 M US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B01AYA576W",
+          "product_title": "ASICS Men's Gel Venture 5 Trail Running Shoe, Castle Rock/Silver/Fiery Red, 10 M US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B07QK6MT9V",
+          "product_title": "Nike Zoom Fly Flyknit Women's Running Shoe Light Cream/Black-Hyper Jade-Sapphire 7.5"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B07RHXR898",
+          "product_title": "New Balance Women's Fresh Foam Roav V1 Running Shoe Sneaker, Black/Light Aluminum, 8.5 M US"
+        },
+        {
+          "matched_rule": "running + shoe",
+          "product_id": "B07RMM2KZD",
+          "product_title": "New Balance womens 520 V6 Running Shoe, Marblehead/Peach Soda/Black, 8.5 US"
+        }
+      ]
+    },
+    {
+      "query": "bluetooth adapter for pc",
+      "primary_rule_name": "bluetooth + adapter",
+      "primary_title_coverage_count": 2,
+      "primary_product_text_coverage_count": 17,
+      "title_rule_counts": {
+        "bluetooth + adapter": 2,
+        "bluetooth + dongle": 1,
+        "pc + bluetooth": 4
+      },
+      "product_text_rule_counts": {
+        "bluetooth + adapter": 17,
+        "bluetooth + dongle": 3,
+        "pc + bluetooth": 12
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "bluetooth + adapter",
+          "product_id": "B085LB5Y8M",
+          "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Ke..."
+        },
+        {
+          "matched_rule": "bluetooth + adapter",
+          "product_id": "B01M0SFMIH",
+          "product_title": "Handsfree Call Car Charger,Wireless Bluetooth FM Transmitter Radio Receiver,Mp3 Audio Music Stereo Adapter,Dual USB Port Charger Compatible for All Smartphon..."
+        },
+        {
+          "matched_rule": "pc + bluetooth",
+          "product_id": "B08L7ZH5BZ",
+          "product_title": "PS4 Gaming Headset with Stereo Sound, Computer Headset for PC, PS5, Laptop, YOTMS Q8 Wireless Bluetooth Over Ear Portable Music Headphones for Travel/Work, 5..."
+        },
+        {
+          "matched_rule": "pc + bluetooth",
+          "product_id": "B07Q8G7K48",
+          "product_title": "Wireless Bluetooth Headphones Over-Ear with Deep Bass, Foldable Wireless and Wired Stereo Headset Buit in Mic for Cell Phone, PC,TV, PC,Light Weight for Prol..."
+        },
+        {
+          "matched_rule": "pc + bluetooth",
+          "product_id": "B082KGKTP2",
+          "product_title": "Avantree Audition Bluetooth 5.0 40 hr Wireless & Wired Over Ear Headphones with Mic for Computer TV Watching, Extra Comfortable & Lightweight, HiFi Stereo He..."
+        }
+      ]
+    },
+    {
+      "query": "iphone 12 phone case",
+      "primary_rule_name": "iphone + 12 + case",
+      "primary_title_coverage_count": 2,
+      "primary_product_text_coverage_count": 8,
+      "title_rule_counts": {
+        "iphone + 12 + case": 2,
+        "iphone + case": 21,
+        "phone + case": 9
+      },
+      "product_text_rule_counts": {
+        "iphone + 12 + case": 8,
+        "iphone + case": 33,
+        "phone + case": 54
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "iphone + 12 + case",
+          "product_id": "B07PMJW4BN",
+          "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach..."
+        },
+        {
+          "matched_rule": "iphone + 12 + case",
+          "product_id": "B08GYQ8BYM",
+          "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & F..."
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B081T1SSQN",
+          "product_title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)"
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B075R8Y2FZ",
+          "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series..."
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B08H84T4V3",
+          "product_title": "Battery Case for iPhone 8 Plus/7 Plus,U-good Ultra Slim/Lightweight 4200mAh Portable Charging Case Rechargeable Charger Case for iPhone 8 Plus/7 Plus(5.5 inc..."
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B07TB7C24Z",
+          "product_title": "NEWDERY Battery Case for iPhone 6 Plus, 6s Plus, 7 Plus, 8 Plus, 5000mAh Charging Case Extended Battery Pack Protective Charger Case for iPhone 7 Plus 8 Plus..."
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B07QDXRY1V",
+          "product_title": "kwmobile Crossbody Case Compatible with Apple iPhone 7 Plus / 8 Plus - Case Clear TPU Phone Cover w/Lanyard Cord Strap - Transparent/Black"
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B07MNW6Y9C",
+          "product_title": "QLTYPRI iPhone 7 Plus 8 Plus Case, Premium PU Leather Cover TPU Bumper with Card Holder Kickstand Hidden Magnetic Adsorption Shockproof Flip Wallet Case for ..."
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B07LB167FQ",
+          "product_title": "TopSZ Yellow Pikacu Case for iPhone 8 Plus/7 Plus 5.5\", Silicone 3D Cartoon Animal Cover,Kids Girls Teens Boys Animated Cool Fun Cute Kawaii Soft Rubber Funn..."
+        },
+        {
+          "matched_rule": "iphone + case",
+          "product_id": "B07KPX9MYK",
+          "product_title": "Ruky iPhone 7 Plus Case, iPhone 8 Plus Glitter Case, Gradient Quicksand Series Bling Liquid Floating TPU Bumper Cushion Women Girls Case for iPhone 6 Plus 6s..."
+        }
+      ]
+    },
+    {
+      "query": "coffee grinder electric",
+      "primary_rule_name": "coffee + grinder",
+      "primary_title_coverage_count": 0,
+      "primary_product_text_coverage_count": 0,
+      "title_rule_counts": {
+        "coffee + grinder": 0,
+        "grinder": 0,
+        "electric + grinder": 0
+      },
+      "product_text_rule_counts": {
+        "coffee + grinder": 0,
+        "grinder": 1,
+        "electric + grinder": 1
+      },
+      "sample_title_items": []
+    },
+    {
+      "query": "dog chew toys aggressive chewers",
+      "primary_rule_name": "dog + chew",
+      "primary_title_coverage_count": 1,
+      "primary_product_text_coverage_count": 5,
+      "title_rule_counts": {
+        "dog + chew": 1,
+        "chew + toy": 1,
+        "dog + toy": 2,
+        "aggressive + chewer": 0
+      },
+      "product_text_rule_counts": {
+        "dog + chew": 5,
+        "chew + toy": 8,
+        "dog + toy": 10,
+        "aggressive + chewer": 0
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "dog + chew",
+          "product_id": "B08Q3S7Z7N",
+          "product_title": "JUOIFIP Foldable Dog Pet Pool 63\"x12\" XXL Portable Pet Swimming Pool Kiddie Pool for Pets Hard Plastic Pet Bath Tub Indoor Outdoor Pool for Pets Large Dogs C..."
+        },
+        {
+          "matched_rule": "dog + toy",
+          "product_id": "B08TLZ4XDY",
+          "product_title": "Charnoel 8 Pieces Fidget Sensory Toy Stretchy Toy for Anxiety, Caterpillars Fuzzy Worm Noodles Unicorn Dinosaur Dog Bat Play Toy for Stress Relief, Calming a..."
+        }
+      ]
+    },
+    {
+      "query": "wireless mouse laptop",
+      "primary_rule_name": "wireless + mouse",
+      "primary_title_coverage_count": 2,
+      "primary_product_text_coverage_count": 2,
+      "title_rule_counts": {
+        "wireless + mouse": 2,
+        "mouse": 12,
+        "laptop + mouse": 2
+      },
+      "product_text_rule_counts": {
+        "wireless + mouse": 2,
+        "mouse": 30,
+        "laptop + mouse": 2
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "wireless + mouse",
+          "product_id": "B07SBK9LRY",
+          "product_title": "HP Elite Desktop PC Computer Intel Core i5 3.1-GHz, 8 gb Ram, 1 TB Hard Drive, DVDRW, 19 Inch LCD Monitor, Keyboard, Mouse, Wireless WiFi, Windows 10 (Renewed)"
+        },
+        {
+          "matched_rule": "wireless + mouse",
+          "product_id": "B085LB5Y8M",
+          "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Ke..."
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B092J3N3BY",
+          "product_title": "Fidget Toys -Puzzle Creative Simulation Decompression Toy,Cute Cheese Mouse,Decompression Exhaust Toy Relieve Anxiety and Stress,Gift for Children and Adults..."
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B0086UK7IQ",
+          "product_title": "Logitech G600 MMO Gaming Mouse, RGB Backlit, 20 Programmable Buttons"
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B07Y693ND1",
+          "product_title": "Razer DeathAdder Essential Gaming Mouse: 6400 DPI Optical Sensor - 5 Programmable Buttons - Mechanical Switches - Rubber Side Grips - White"
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B016Y2BVKA",
+          "product_title": "havit Wired Gaming Keyboard Mouse Combo LED Rainbow Backlit Gaming Keyboard RGB Gaming Mouse Ergonomic Wrist Rest 104 Keys Keyboard Mouse 4800 DPI for Window..."
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B00WEVLE30",
+          "product_title": "VersionTECH. Wired Gaming Mouse, Ergonomic USB Optical Mouse Mice with Chroma RGB Backlit, 1200 to 3600 DPI for Laptop PC Computer Games & Work –Black"
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B08HW17119",
+          "product_title": "LEGO Art Disney’s Mickey Mouse 31202 Craft Building Kit; A Wall Decor Set for Adults Who Love Creative Hobbies, New 2021 (2,658 Pieces)"
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B07BHRRZVL",
+          "product_title": "Harris Peppermint Oil Mice & Rodent Repellent Spray for House and Car Engines, Humane Mouse Trap Substitute, 20oz"
+        },
+        {
+          "matched_rule": "mouse",
+          "product_id": "B07CKZTX2B",
+          "product_title": "Simple Joys by Carter's Boys' 3-Pack Loose Fit Flame Resistant Fleece Footed Pajamas, Arctic Animals/Stripe Mouse/Buffalo Check, 18 Months"
+        }
+      ]
+    },
+    {
+      "query": "yoga mat non slip thick",
+      "primary_rule_name": "yoga + mat",
+      "primary_title_coverage_count": 0,
+      "primary_product_text_coverage_count": 0,
+      "title_rule_counts": {
+        "yoga + mat": 0,
+        "non + slip + mat": 5,
+        "thick + mat": 0,
+        "mat": 42
+      },
+      "product_text_rule_counts": {
+        "yoga + mat": 0,
+        "non + slip + mat": 16,
+        "thick + mat": 8,
+        "mat": 69
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "non + slip + mat",
+          "product_id": "B0857B54F5",
+          "product_title": "Silicone Placemats for Crafts, Non-Slip Heat Resistant, Reusable Silicone Kids Mat for Refrigerator Drawers, Jewelry, Casting, Epoxy Resin, Glitter Slime, DI..."
+        },
+        {
+          "matched_rule": "non + slip + mat",
+          "product_id": "B01N56R85P",
+          "product_title": "Genteele Memory Foam Bath Mat Non Slip Absorbent Super Cozy Velvet Bathroom Rug Carpet (22 inches X 36 inches, Beige)"
+        },
+        {
+          "matched_rule": "non + slip + mat",
+          "product_id": "B08CF2SDVS",
+          "product_title": "Kluein Pet Playpen Mat 48x65 XXL Washable Puppy Pad Dog Pen Mat Soft Fleece Top Waterproof Non-Slip Dog Mat for; Dog playpen, Whelping Box, Kennel, Potty Tra..."
+        },
+        {
+          "matched_rule": "non + slip + mat",
+          "product_id": "B08QRB8QWW",
+          "product_title": "LOOBANI 2 Packs Extra Large Reusable Dog Mat for Floor, Non-Slip Washable Pee Pad for Dogs, Fast Absorbent Pet Whelping Pads, Puppy Playpen Mat for Incontine..."
+        },
+        {
+          "matched_rule": "non + slip + mat",
+          "product_id": "B08T1H445Q",
+          "product_title": "X AUTOHAUX Automobile Dashboard Cover Non-Slip Mat Carpet Faux Leather for GMC Sierra 2007-2013"
+        },
+        {
+          "matched_rule": "mat",
+          "product_id": "B0725GYNG6",
+          "product_title": "Amazon Basics Silicone, Non-Stick, Food Safe Baking Mat - Pack of 2"
+        },
+        {
+          "matched_rule": "mat",
+          "product_id": "B01M5AWZKC",
+          "product_title": "M SANMERSEN Piano Mat, Musical Keyboard Playmat 39.5\" Electronic Music Animal Touch Play Blanket Funny Xmas Gift Toy"
+        },
+        {
+          "matched_rule": "mat",
+          "product_id": "B082WXCM5W",
+          "product_title": "Splash Pad Water Toy Sprinkler Mat Pool for Kids Toddlers 68\" Outdoor Summer Toys Kiddie Baby Swimming Pools - Fun Backyard Trampoline Lawn Games Infant Wadi..."
+        },
+        {
+          "matched_rule": "mat",
+          "product_id": "B07XRP6ZDN",
+          "product_title": "Fivklemnz Car Roof Bag Cargo Carrier, 15 Cubic Feet Waterproof Rooftop Cargo Carrier with Anti-Slip Mat + 8 Reinforced Straps + 4 Door Hooks Suitable for All..."
+        },
+        {
+          "matched_rule": "mat",
+          "product_id": "B01MRP9LCW",
+          "product_title": "P.I. AUTO STORE Rooftop Cargo Carrier - 16 Cubic Foot, Waterproof Car Roof Bag and Protective Mat - Storage Carriers for Vehicles with or Without Roof Racks"
+        }
+      ]
+    },
+    {
+      "query": "kids backpack school",
+      "primary_rule_name": "backpack",
+      "primary_title_coverage_count": 5,
+      "primary_product_text_coverage_count": 89,
+      "title_rule_counts": {
+        "kids + backpack": 1,
+        "school + backpack": 1,
+        "backpack": 5
+      },
+      "product_text_rule_counts": {
+        "kids + backpack": 30,
+        "school + backpack": 16,
+        "backpack": 89
+      },
+      "sample_title_items": [
+        {
+          "matched_rule": "backpack",
+          "product_id": "B074KV9TT4",
+          "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer..."
+        },
+        {
+          "matched_rule": "backpack",
+          "product_id": "B08ZN15R21",
+          "product_title": "ADAKEL 2 Pack Squeeze-a-Bean Fidget Toys Set, Edamame Keychain Keyring Extrusion Bean Pea Soybean Stress Relief Chain Toys for Phones Keys Backpack Gift Toy"
+        },
+        {
+          "matched_rule": "backpack",
+          "product_id": "B091FG93R4",
+          "product_title": "AHEYE Simple Dimple Toy,2 PCS Mini Fidget Toys Stress Relief Hand Toys for Kids Adults, Keychain Bubble Pop Desk Toy Easily Attaches to Keys Backpack(Leopard..."
+        },
+        {
+          "matched_rule": "backpack",
+          "product_id": "B07P829HVG",
+          "product_title": "Osprey Nebula Men's Laptop Backpack, Black , One Size"
+        },
+        {
+          "matched_rule": "backpack",
+          "product_id": "B08RRTSQJC",
+          "product_title": "10 Pieces Zipper Pull Tab Replacement Metal Handle Zipper Extender Handle Fixer 10 Zipper Pull Zipper Tag Cord Pull Extension for Backpack Jacket Handbag (Bl..."
+        }
+      ]
+    }
+  ],
+  "overall_summary": {
+    "query_count": 10,
+    "rows_used": 10000,
+    "report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\query_coverage_10k.json"
+  }
+}

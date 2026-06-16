@@ -1,0 +1,129 @@
+{
+  "status": "success",
+  "purpose": "Lightweight offline evaluation for retrieval methods on the 10k product library.",
+  "config": {
+    "eval_set_path": "data\\processed\\eval\\lightweight_eval_queries_10k.jsonl",
+    "bm25_index_dir": "data\\processed\\bm25_index",
+    "pool_size": 100,
+    "ks": [
+      10,
+      20,
+      50
+    ],
+    "positive_threshold": 2,
+    "positive_definition": "ESCI labels E/S are treated as positive for Recall.",
+    "ndcg_relevance": "E=3, S=2, C=1, I=0",
+    "rrf_k": 60,
+    "max_queries": 0
+  },
+  "environment": {
+    "EMBEDDING_PROVIDER": "dashscope",
+    "EMBEDDING_MODEL": "text-embedding-v4",
+    "EMBEDDING_DIM": "1024",
+    "QDRANT_COLLECTION": "products_dashscope_v4_1024_10k"
+  },
+  "qdrant": {
+    "collection_name": "products_dashscope_v4_1024_10k",
+    "vector_size": 1024,
+    "qdrant_mode": "local",
+    "qdrant_path": ".qdrant",
+    "points_count": 10000,
+    "status": "green"
+  },
+  "bm25": {
+    "count": 10000,
+    "metadata": {
+      "num_products": 10000,
+      "index_type": "BM25Okapi",
+      "tokenizer": "simple_regex_english_numeric",
+      "text_priority": "product_text_then_fallback_fields"
+    }
+  },
+  "query_count": 100,
+  "elapsed_sec": 91.9698,
+  "methods": {
+    "dense_dashscope": {
+      "query_count": 100,
+      "error_count": 0,
+      "avg_retrieved_count": 100.0,
+      "metrics": {
+        "recall@10": 0.450714,
+        "precision@10": 0.135,
+        "hit@10": 0.63,
+        "ndcg@10": 0.374756,
+        "recall@20": 0.565773,
+        "precision@20": 0.0975,
+        "hit@20": 0.72,
+        "ndcg@20": 0.410831,
+        "recall@50": 0.731269,
+        "precision@50": 0.0604,
+        "hit@50": 0.85,
+        "ndcg@50": 0.456023
+      }
+    },
+    "bm25": {
+      "query_count": 100,
+      "error_count": 0,
+      "avg_retrieved_count": 100.0,
+      "metrics": {
+        "recall@10": 0.383088,
+        "precision@10": 0.135,
+        "hit@10": 0.55,
+        "ndcg@10": 0.288755,
+        "recall@20": 0.467041,
+        "precision@20": 0.097,
+        "hit@20": 0.61,
+        "ndcg@20": 0.31566,
+        "recall@50": 0.587369,
+        "precision@50": 0.0554,
+        "hit@50": 0.69,
+        "ndcg@50": 0.347083
+      }
+    },
+    "rrf_fusion": {
+      "query_count": 100,
+      "error_count": 0,
+      "avg_retrieved_count": 100.0,
+      "metrics": {
+        "recall@10": 0.467469,
+        "precision@10": 0.145,
+        "hit@10": 0.63,
+        "ndcg@10": 0.371565,
+        "recall@20": 0.585154,
+        "precision@20": 0.1055,
+        "hit@20": 0.72,
+        "ndcg@20": 0.407603,
+        "recall@50": 0.733281,
+        "precision@50": 0.062,
+        "hit@50": 0.83,
+        "ndcg@50": 0.446047
+      }
+    },
+    "rrf_fusion_post_filter": {
+      "query_count": 100,
+      "error_count": 0,
+      "avg_retrieved_count": 98.75,
+      "metrics": {
+        "recall@10": 0.467469,
+        "precision@10": 0.145,
+        "hit@10": 0.63,
+        "ndcg@10": 0.371972,
+        "recall@20": 0.588488,
+        "precision@20": 0.106,
+        "hit@20": 0.73,
+        "ndcg@20": 0.409079,
+        "recall@50": 0.733281,
+        "precision@50": 0.062,
+        "hit@50": 0.83,
+        "ndcg@50": 0.446509
+      }
+    }
+  },
+  "notes": [
+    "Dense retrieval uses the current DashScope embedding provider and Qdrant collection.",
+    "BM25 retrieval uses the prebuilt BM25 index over the same 10k product library.",
+    "RRF fusion combines Dense and BM25 by reciprocal rank fusion.",
+    "PostFilter is a rule-based hard filter; it may reduce recall on noisy or unseen queries.",
+    "This is a lightweight offline evaluation for project demonstration, not a full production benchmark."
+  ]
+}

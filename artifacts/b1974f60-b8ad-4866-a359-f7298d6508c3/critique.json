@@ -1,0 +1,123 @@
+{
+  "task_id": "b1974f60-b8ad-4866-a359-f7298d6508c3",
+  "name": "critique",
+  "timestamp": "2026-06-15T10:28:28.444367",
+  "data": {
+    "query": "waterproof bluetooth shower speaker",
+    "overall_status": "warn",
+    "pass_count": 4,
+    "warn_count": 1,
+    "need_clarification": false,
+    "clarification_questions": [],
+    "reviews": [
+      {
+        "rank": 1,
+        "product_id": "B07F9NGRKF",
+        "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "status": "pass",
+        "final_score": 0.5344,
+        "vector_score": 0.6697,
+        "title_overlap": 1.0,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "product_id": "B07HKQ6YGX",
+        "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+        "status": "pass",
+        "final_score": 0.4605,
+        "vector_score": 0.6728,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "product_id": "B081VMTKXL",
+        "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "status": "warn",
+        "final_score": 0.4414,
+        "vector_score": 0.6183,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          },
+          {
+            "type": "possible_accessory_mismatch",
+            "severity": "high",
+            "message": "User appears to search for a speaker, but candidate title looks like a speaker accessory/case.",
+            "accessory_terms": [
+              "case"
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "product_id": "B010OYASRG",
+        "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "status": "pass",
+        "final_score": 0.3857,
+        "vector_score": 0.6735,
+        "title_overlap": 0.5,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "product_id": "B087R1VH53",
+        "product_title": "Wireless Earbuds, Bluetooth 5.0 IPX7 Waterproof Headphones with Digital Intelligence LED Display Charging Case, HD Stereo Built-in Mic in-Ear Sports Earphones 50 Hrs Playtime for Running Gym Office",
+        "status": "pass",
+        "final_score": 0.3702,
+        "vector_score": 0.6291,
+        "title_overlap": 0.5,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      }
+    ]
+  }
+}

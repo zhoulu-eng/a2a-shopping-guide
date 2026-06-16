@@ -1,0 +1,261 @@
+{
+  "generated_at": "2026-06-15T13:20:14.300051+00:00",
+  "project_root": "D:\\a2a-shopping-guide",
+  "input_reports": {
+    "candidate_pool_report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\candidate_pool_compare.json",
+    "query_coverage_report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\query_coverage_10k.json"
+  },
+  "config": {
+    "pool_sizes": [
+      20,
+      50,
+      100
+    ],
+    "display_top_k": 5,
+    "summary_report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\candidate_pool_summary.json"
+  },
+  "query_summaries": [
+    {
+      "query": "waterproof bluetooth shower speaker",
+      "top20_kept_after_filter": 11,
+      "top50_kept_after_filter": 19,
+      "top100_kept_after_filter": 27,
+      "primary_rule_name": "bluetooth + speaker",
+      "title_coverage_count_in_10k": 9,
+      "product_text_coverage_count_in_10k": 23,
+      "judgment": "already_good",
+      "judgment_reason": "Top20 过滤后保留数已经达到展示 Top5 的要求。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:speaker": 73
+      },
+      "top100_after_filter_top5_titles": [
+        "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+        "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)"
+      ]
+    },
+    {
+      "query": "lawn mower tire replacement",
+      "top20_kept_after_filter": 9,
+      "top50_kept_after_filter": 21,
+      "top100_kept_after_filter": 30,
+      "primary_rule_name": "lawn + mower + tire",
+      "title_coverage_count_in_10k": 3,
+      "product_text_coverage_count_in_10k": 5,
+      "judgment": "already_good",
+      "judgment_reason": "Top20 过滤后保留数已经达到展示 Top5 的要求。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:tire": 68,
+        "hit_forbidden_term:motorcycle": 5,
+        "hit_forbidden_term:tire spoon": 2,
+        "hit_forbidden_term:dirt bike": 2,
+        "hit_forbidden_term:tire changing tool": 1
+      },
+      "top100_after_filter_top5_titles": [
+        "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+        "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+        "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+        "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+        "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack"
+      ]
+    },
+    {
+      "query": "running shoes women lightweight",
+      "top20_kept_after_filter": 20,
+      "top50_kept_after_filter": 48,
+      "top100_kept_after_filter": 75,
+      "primary_rule_name": "running + shoe",
+      "title_coverage_count_in_10k": 18,
+      "product_text_coverage_count_in_10k": 36,
+      "judgment": "already_good",
+      "judgment_reason": "Top20 过滤后保留数已经达到展示 Top5 的要求。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:shoe": 25
+      },
+      "top100_after_filter_top5_titles": [
+        "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+        "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+        "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+        "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+        "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44"
+      ]
+    },
+    {
+      "query": "bluetooth adapter for pc",
+      "top20_kept_after_filter": 1,
+      "top50_kept_after_filter": 2,
+      "top100_kept_after_filter": 3,
+      "primary_rule_name": "bluetooth + adapter",
+      "title_coverage_count_in_10k": 2,
+      "product_text_coverage_count_in_10k": 17,
+      "judgment": "library_coverage_limited",
+      "judgment_reason": "Top100 后仍不足 Top5，且 10k 标题覆盖数偏低，优先怀疑商品库覆盖不足。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:bluetooth": 72,
+        "missing_required_term:adapter": 64,
+        "category_mismatch:not_pc_bluetooth_adapter:car charger": 3,
+        "category_mismatch:not_pc_bluetooth_adapter:fm transmitter": 1,
+        "category_mismatch:not_pc_bluetooth_adapter:marine gauge receiver": 1
+      },
+      "top100_after_filter_top5_titles": [
+        "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+        "66ft/20M LED Strip Lights Kit,LED Tape Strips,RGB LED Light Strips,Sync to Music,Smart App Strip Light,Bluetooth Controller,Light Strips for Room,Remote LED Lights for Bedroom Home Party",
+        "3D Virtual Reality VR Headset with Wireless Remote Control, VR Glasses for IMAX Movies & Play Games , Compatible for Android iOS iPhone 12 11 Pro Max Mini X R S 8 7 Samsung 4.7-6.2\" Cellphone"
+      ]
+    },
+    {
+      "query": "iphone 12 phone case",
+      "top20_kept_after_filter": 2,
+      "top50_kept_after_filter": 2,
+      "top100_kept_after_filter": 2,
+      "primary_rule_name": "iphone + 12 + case",
+      "title_coverage_count_in_10k": 2,
+      "product_text_coverage_count_in_10k": 8,
+      "judgment": "library_coverage_limited",
+      "judgment_reason": "Top100 后仍不足 Top5，且 10k 标题覆盖数偏低，优先怀疑商品库覆盖不足。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:12": 78,
+        "iphone_model_missing:iphone 12": 46,
+        "missing_required_term:case": 44,
+        "missing_required_term:iphone": 44,
+        "hit_forbidden_term:iphone 8": 16
+      },
+      "top100_after_filter_top5_titles": [
+        "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+        "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case"
+      ]
+    },
+    {
+      "query": "coffee grinder electric",
+      "top20_kept_after_filter": 0,
+      "top50_kept_after_filter": 0,
+      "top100_kept_after_filter": 0,
+      "primary_rule_name": "coffee + grinder",
+      "title_coverage_count_in_10k": 0,
+      "product_text_coverage_count_in_10k": 0,
+      "judgment": "library_coverage_limited",
+      "judgment_reason": "Top100 后仍不足 Top5，且 10k 标题覆盖数偏低，优先怀疑商品库覆盖不足。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:grinder": 99,
+        "missing_required_term:coffee": 35,
+        "category_mismatch:coffee_maker_without_grinder": 34,
+        "hit_forbidden_term:coffee maker": 28,
+        "hit_forbidden_term:coffeemaker": 6
+      },
+      "top100_after_filter_top5_titles": []
+    },
+    {
+      "query": "dog chew toys aggressive chewers",
+      "top20_kept_after_filter": 1,
+      "top50_kept_after_filter": 5,
+      "top100_kept_after_filter": 5,
+      "primary_rule_name": "dog + chew",
+      "title_coverage_count_in_10k": 1,
+      "product_text_coverage_count_in_10k": 5,
+      "judgment": "pool_too_small",
+      "judgment_reason": "Top20 不足，但扩大到 Top50 或 Top100 后达到 Top5，说明候选池扩大有效。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:dog": 59,
+        "hit_forbidden_term:fidget": 41,
+        "category_mismatch:not_dog_chew_toy:fidget": 41,
+        "category_mismatch:dog_product_but_not_chew_toy": 30,
+        "hit_forbidden_term:baby": 19
+      },
+      "top100_after_filter_top5_titles": [
+        "GREENIES Original Regular Natural Dog Dental Care Chews Oral Health Dog Treats, 36 oz. Pack (36 Treats)",
+        "Potaroma Electric Flopping Fish 10.5\", Moving Cat Kicker Fish Toy, Floppy Fish Toy for Small Dogs Wiggle Fish Catnip Toys, Motion Kitten Toy Plush Interactive Cat Toys for Exercise, Mice Animal Toys",
+        "BEAULIFE New 304 Stainless Steel Metal Garden Hose with Nozzle-Flexible, Portable & Lightweight (1 Foot)",
+        "EZOWare 4pc Storage Basket Bins with Lid - Linen lidded Fabric Folding Boxes Cubes Containers - Gray",
+        "Activ Life Flying Rings [Pink/Purple] Fun Toys for Girls & Gifts for Christmas Stockings - Cool 2021 Xmas Presents for Kids to Play Outdoor Pool Yard Grand Daughter Niece Granddaughter Friend Ideas"
+      ]
+    },
+    {
+      "query": "wireless mouse laptop",
+      "top20_kept_after_filter": 0,
+      "top50_kept_after_filter": 0,
+      "top100_kept_after_filter": 0,
+      "primary_rule_name": "wireless + mouse",
+      "title_coverage_count_in_10k": 2,
+      "product_text_coverage_count_in_10k": 2,
+      "judgment": "library_coverage_limited",
+      "judgment_reason": "Top100 后仍不足 Top5，且 10k 标题覆盖数偏低，优先怀疑商品库覆盖不足。",
+      "top100_filter_reason_counts_top5": {
+        "category_mismatch:not_mouse_device": 91,
+        "missing_required_term:mouse": 83,
+        "hit_forbidden_term:wired": 9,
+        "attribute_conflict:wireless_query_but_wired_candidate": 9,
+        "missing_attribute:wireless": 7
+      },
+      "top100_after_filter_top5_titles": []
+    },
+    {
+      "query": "yoga mat non slip thick",
+      "top20_kept_after_filter": 0,
+      "top50_kept_after_filter": 0,
+      "top100_kept_after_filter": 0,
+      "primary_rule_name": "yoga + mat",
+      "title_coverage_count_in_10k": 0,
+      "product_text_coverage_count_in_10k": 0,
+      "judgment": "library_coverage_limited",
+      "judgment_reason": "Top100 后仍不足 Top5，且 10k 标题覆盖数偏低，优先怀疑商品库覆盖不足。",
+      "top100_filter_reason_counts_top5": {
+        "missing_required_term:yoga": 89,
+        "missing_required_term:mat": 56,
+        "hit_forbidden_term:baby water mat": 3,
+        "category_mismatch:baby water mat": 3,
+        "hit_forbidden_term:dog mat": 2
+      },
+      "top100_after_filter_top5_titles": []
+    },
+    {
+      "query": "kids backpack school",
+      "top20_kept_after_filter": 1,
+      "top50_kept_after_filter": 1,
+      "top100_kept_after_filter": 1,
+      "primary_rule_name": "backpack",
+      "title_coverage_count_in_10k": 5,
+      "product_text_coverage_count_in_10k": 89,
+      "judgment": "library_coverage_limited",
+      "judgment_reason": "Top100 后仍不足 Top5，且 10k 标题覆盖数偏低，优先怀疑商品库覆盖不足。",
+      "top100_filter_reason_counts_top5": {
+        "category_mismatch:not_backpack_title": 98,
+        "missing_required_term:backpack": 86,
+        "hit_forbidden_term:toy": 23,
+        "category_mismatch:not_backpack:toy": 23,
+        "hit_forbidden_term:shoe": 8
+      },
+      "top100_after_filter_top5_titles": [
+        "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook"
+      ]
+    }
+  ],
+  "overall_summary": {
+    "query_count": 10,
+    "judgment_counts": {
+      "already_good": 3,
+      "library_coverage_limited": 6,
+      "pool_too_small": 1
+    },
+    "grouped_queries": {
+      "already_good": [
+        "waterproof bluetooth shower speaker",
+        "lawn mower tire replacement",
+        "running shoes women lightweight"
+      ],
+      "library_coverage_limited": [
+        "bluetooth adapter for pc",
+        "iphone 12 phone case",
+        "coffee grinder electric",
+        "wireless mouse laptop",
+        "yoga mat non slip thick",
+        "kids backpack school"
+      ],
+      "pool_too_small": [
+        "dog chew toys aggressive chewers"
+      ]
+    },
+    "report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\candidate_pool_summary.json"
+  }
+}

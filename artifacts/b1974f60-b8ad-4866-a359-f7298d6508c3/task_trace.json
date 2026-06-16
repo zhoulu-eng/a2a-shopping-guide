@@ -1,0 +1,72 @@
+{
+  "task_id": "b1974f60-b8ad-4866-a359-f7298d6508c3",
+  "name": "task_trace",
+  "timestamp": "2026-06-15T10:28:28.447368",
+  "data": {
+    "task_id": "b1974f60-b8ad-4866-a359-f7298d6508c3",
+    "status": "completed",
+    "input": {
+      "query": "waterproof bluetooth shower speaker"
+    },
+    "steps": [
+      {
+        "agent": "intent_agent",
+        "status": "done",
+        "detail": {
+          "intent": "product_search",
+          "category": "bluetooth speaker",
+          "constraints": {
+            "waterproof": true
+          },
+          "query_rewrite_count": 3,
+          "need_clarification": false
+        },
+        "timestamp": "2026-06-15T10:28:15.303075+00:00"
+      },
+      {
+        "agent": "retrieval_agent",
+        "status": "done",
+        "detail": {
+          "candidate_count": 15
+        },
+        "timestamp": "2026-06-15T10:28:28.437366+00:00"
+      },
+      {
+        "agent": "ranking_agent",
+        "status": "done",
+        "detail": {
+          "ranked_count": 5
+        },
+        "timestamp": "2026-06-15T10:28:28.441367+00:00"
+      },
+      {
+        "agent": "critic_agent",
+        "status": "done",
+        "detail": {
+          "overall_status": "warn",
+          "pass_count": 4,
+          "warn_count": 1,
+          "need_clarification": false,
+          "clarification_question_count": 0,
+          "blocked_product_ids": [
+            "B081VMTKXL"
+          ]
+        },
+        "timestamp": "2026-06-15T10:28:28.443367+00:00"
+      },
+      {
+        "agent": "guide_agent",
+        "status": "done",
+        "detail": {
+          "recommended_count": 3,
+          "risky_count": 1,
+          "critic_status": "warn"
+        },
+        "timestamp": "2026-06-15T10:28:28.445367+00:00"
+      }
+    ],
+    "artifacts": {},
+    "created_at": "2026-06-15T10:28:15.303075+00:00",
+    "updated_at": "2026-06-15T10:28:28.446367+00:00"
+  }
+}

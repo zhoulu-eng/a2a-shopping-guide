@@ -1,0 +1,14 @@
+{
+  "task_id": "c0e120e0-d2cd-4321-b0ab-aec6553b14a0",
+  "name": "guide_generation_summary",
+  "timestamp": "2026-06-16T13:22:44.095918",
+  "data": {
+    "generation_mode": "llm_grounded_generation",
+    "llm_used": true,
+    "llm_error": null,
+    "recommended_count": 1,
+    "risky_count": 3,
+    "critic_status": "warn",
+    "no_recommendation_reason": null
+  }
+}

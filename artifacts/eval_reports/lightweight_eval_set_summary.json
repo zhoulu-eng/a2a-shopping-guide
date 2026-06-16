@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "purpose": "Build a lightweight offline evaluation set for 10k product retrieval experiments.",
+  "data": {
+    "products_shape": [
+      482105,
+      9
+    ],
+    "queries_shape": [
+      29844,
+      3
+    ],
+    "pairs_shape": [
+      601354,
+      11
+    ],
+    "indexed_product_count": 10000
+  },
+  "config": {
+    "split": "test",
+    "max_queries": 100,
+    "indexed_product_count": 10000,
+    "min_positive_per_query": 1,
+    "positive_relevance_threshold": 2,
+    "random_seed": 42,
+    "relevance_mapping": {
+      "E": 3,
+      "S": 2,
+      "C": 1,
+      "I": 0
+    }
+  },
+  "eval_set": {
+    "query_count": 100,
+    "total_judged_count_in_10k": 611,
+    "total_positive_count": 479,
+    "total_label_counts_in_10k": {
+      "E": 223,
+      "S": 256,
+      "C": 7,
+      "I": 125
+    },
+    "avg_judged_count_per_query": 6.11,
+    "avg_positive_count_per_query": 4.79,
+    "min_judged_count_per_query": 1,
+    "max_judged_count_per_query": 40,
+    "min_positive_count_per_query": 1,
+    "max_positive_count_per_query": 38
+  },
+  "notes": [
+    "This eval set only keeps query-product judgments whose product_id appears in the current 10k product library.",
+    "Recall metrics should usually treat E/S as positive by using positive_relevance_threshold=2.",
+    "NDCG metrics can use graded relevance: E=3, S=2, C=1, I=0.",
+    "This is a lightweight offline evaluation set for resume/project demonstration, not a full industrial benchmark."
+  ]
+}

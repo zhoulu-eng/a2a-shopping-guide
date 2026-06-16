@@ -1,0 +1,18 @@
+{
+  "task_id": "06821b49-e020-4397-9ca3-f9aa19109e40",
+  "name": "planner_after_critic",
+  "timestamp": "2026-06-16T13:14:05.806516",
+  "data": {
+    "stage": "after_critic",
+    "ranked_count": 5,
+    "pass_count": 1,
+    "warn_count": 4,
+    "warn_ratio": 0.8,
+    "need_clarification": true,
+    "allow_guide_generation": true,
+    "answer_mode": "cautious_recommendation_with_clarification",
+    "decision_reasons": [
+      "warn_ratio_too_high"
+    ]
+  }
+}

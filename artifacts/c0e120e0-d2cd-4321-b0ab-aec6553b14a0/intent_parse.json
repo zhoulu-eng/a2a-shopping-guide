@@ -1,0 +1,77 @@
+{
+  "task_id": "c0e120e0-d2cd-4321-b0ab-aec6553b14a0",
+  "name": "intent_parse",
+  "timestamp": "2026-06-16T13:22:31.577151",
+  "data": {
+    "intent": "product_search",
+    "category": "phone case",
+    "product_type": "case",
+    "target_product": "iphone 12 phone case",
+    "required_terms": [
+      "iphone 12",
+      "phone case",
+      "iphone",
+      "case",
+      "12"
+    ],
+    "forbidden_terms": [
+      "iphone 8",
+      "iphone 8 plus",
+      "iphone 11",
+      "iphone 7 plus"
+    ],
+    "brand_constraints": [],
+    "model_constraints": {
+      "model": "iPhone 12",
+      "brand_family": "iphone"
+    },
+    "attribute_constraints": {},
+    "price_constraints": {},
+    "soft_preferences": [],
+    "use_case": null,
+    "query_rewrites": [
+      "iphone 12 phone case",
+      "iPhone 12 case",
+      "iPhone 12 phone case",
+      "case for iPhone 12",
+      "iPhone 12 cover"
+    ],
+    "need_clarification": false,
+    "clarification_question": null,
+    "constraints": {
+      "query": "iphone 12 phone case",
+      "core_product_terms": [
+        "case"
+      ],
+      "required_terms": [
+        "iphone 12",
+        "phone case",
+        "iphone",
+        "case",
+        "12"
+      ],
+      "forbidden_terms": [
+        "iphone 8",
+        "iphone 8 plus",
+        "iphone 11",
+        "iphone 7 plus"
+      ],
+      "model_constraints": {
+        "model": "iPhone 12",
+        "brand_family": "iphone"
+      },
+      "attribute_constraints": {},
+      "price_constraints": {},
+      "soft_terms": [],
+      "notes": [
+        "matched_rule: iphone_model_phone_case",
+        "merged_with_llm_intent_parser"
+      ]
+    },
+    "parser": {
+      "mode": "llm_with_rule_merge",
+      "llm_provider_used": true,
+      "raw_response_preview": "{\n  \"intent\": \"product_search\",\n  \"category\": \"phone case\",\n  \"product_type\": \"case\",\n  \"target_product\": \"iphone 12 phone case\",\n  \"required_terms\": [\"iphone 12\", \"phone case\"],\n  \"forbidden_terms\": [],\n  \"brand_constraints\": [],\n  \"model_constraints\": {\"model\": \"iPhone 12\"},\n  \"attribute_constraints\": {},\n  \"price_constraints\": {},\n  \"soft_preferences\": [],\n  \"use_case\": null,\n  \"query_rewrites\": [\"iPhone 12 case\", \"iPhone 12 phone case\", \"case for iPhone 12\", \"iPhone 12 cover\"],\n  \"need_clari"
+    }
+  }
+}

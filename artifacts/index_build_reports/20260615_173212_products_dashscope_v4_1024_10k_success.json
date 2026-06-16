@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "stage": "dashscope_qdrant_index_build",
+  "start_time": "2026-06-15 17:31:48",
+  "products_path": "D:\\a2a-shopping-guide\\data\\processed\\esci_us_small\\products.parquet",
+  "max_products": 20,
+  "batch_size": 2,
+  "recreate": true,
+  "indexed_products": 20,
+  "embedding_provider": "dashscope",
+  "embedding_model": "text-embedding-v4",
+  "embedding_dim": 1024,
+  "qdrant_mode": "local",
+  "qdrant_path": ".qdrant",
+  "qdrant_collection": "products_dashscope_v4_1024_10k",
+  "dashscope_api_key_exists": true,
+  "column_map": {
+    "product_id": "product_id",
+    "product_text": "product_text",
+    "title": "product_title",
+    "brand": "product_brand",
+    "color": "product_color",
+    "bullet": "product_bullet_point",
+    "description": "product_description"
+  },
+  "end_time": "2026-06-15 17:32:12",
+  "elapsed_sec": 24.923,
+  "final_points_count": 20,
+  "vectors_config": "size=1024 distance=<Distance.COSINE: 'Cosine'> hnsw_config=None quantization_config=None on_disk=None datatype=None multivector_config=None"
+}

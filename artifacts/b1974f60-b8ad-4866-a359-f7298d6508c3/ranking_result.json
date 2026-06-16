@@ -1,0 +1,183 @@
+{
+  "task_id": "b1974f60-b8ad-4866-a359-f7298d6508c3",
+  "name": "ranking_result",
+  "timestamp": "2026-06-15T10:28:28.441367",
+  "data": {
+    "query": "waterproof bluetooth shower speaker",
+    "top_k": 5,
+    "ranking_features": [
+      {
+        "product_id": "B07F9NGRKF",
+        "title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "brand": null,
+        "vector_score": 0.6697,
+        "title_overlap": 1.0,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.5344
+      },
+      {
+        "product_id": "B07HKQ6YGX",
+        "title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+        "brand": null,
+        "vector_score": 0.6728,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4605
+      },
+      {
+        "product_id": "B081VMTKXL",
+        "title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "brand": null,
+        "vector_score": 0.6183,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4414
+      },
+      {
+        "product_id": "B010OYASRG",
+        "title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "brand": null,
+        "vector_score": 0.6735,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.3857
+      },
+      {
+        "product_id": "B087R1VH53",
+        "title": "Wireless Earbuds, Bluetooth 5.0 IPX7 Waterproof Headphones with Digital Intelligence LED Display Charging Case, HD Stereo Built-in Mic in-Ear Sports Earphones 50 Hrs Playtime for Running Gym Office",
+        "brand": null,
+        "vector_score": 0.6291,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.3702
+      }
+    ],
+    "ranking_result": [
+      {
+        "rank": 1,
+        "product_id": "B07F9NGRKF",
+        "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.6696810886151389,
+        "final_score": 0.5343883810152985,
+        "ranking_features": {
+          "vector_score": 0.6696810886151389,
+          "title_overlap": 1.0,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 2,
+        "product_id": "B07HKQ6YGX",
+        "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.6727756061638561,
+        "final_score": 0.4604714621573496,
+        "ranking_features": {
+          "vector_score": 0.6727756061638561,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 3,
+        "product_id": "B081VMTKXL",
+        "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.6182852628261141,
+        "final_score": 0.4413998419891399,
+        "ranking_features": {
+          "vector_score": 0.6182852628261141,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 4,
+        "product_id": "B010OYASRG",
+        "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.6734771782937196,
+        "final_score": 0.3857170124028018,
+        "ranking_features": {
+          "vector_score": 0.6734771782937196,
+          "title_overlap": 0.5,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 5,
+        "product_id": "B087R1VH53",
+        "product_title": "Wireless Earbuds, Bluetooth 5.0 IPX7 Waterproof Headphones with Digital Intelligence LED Display Charging Case, HD Stereo Built-in Mic in-Ear Sports Earphones 50 Hrs Playtime for Running Gym Office",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.6291431301284923,
+        "final_score": 0.3702000955449723,
+        "ranking_features": {
+          "vector_score": 0.6291431301284923,
+          "title_overlap": 0.5,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      }
+    ]
+  }
+}

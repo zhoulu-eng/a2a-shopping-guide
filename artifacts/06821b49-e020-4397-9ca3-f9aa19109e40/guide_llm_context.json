@@ -1,0 +1,146 @@
+{
+  "task_id": "06821b49-e020-4397-9ca3-f9aa19109e40",
+  "name": "guide_llm_context",
+  "timestamp": "2026-06-16T13:14:10.831700",
+  "data": {
+    "query": "iphone 12 phone case",
+    "intent": {
+      "intent": "product_search",
+      "category": "phone case",
+      "product_type": "case",
+      "target_product": "iphone 12 phone case",
+      "required_terms": [
+        "iphone 12",
+        "phone case",
+        "iphone",
+        "case",
+        "12"
+      ],
+      "forbidden_terms": [
+        "iphone 8",
+        "iphone 8 plus",
+        "iphone 11",
+        "iphone 7 plus"
+      ],
+      "model_constraints": {
+        "model": "iPhone 12",
+        "brand_family": "iphone"
+      },
+      "attribute_constraints": {},
+      "price_constraints": {},
+      "soft_preferences": [],
+      "use_case": null,
+      "query_rewrites": [
+        "iphone 12 phone case",
+        "iPhone 12 case",
+        "iPhone 12 phone case",
+        "case for iPhone 12",
+        "iPhone 12 cover"
+      ],
+      "constraints": {
+        "query": "iphone 12 phone case",
+        "core_product_terms": [
+          "case"
+        ],
+        "required_terms": [
+          "iphone 12",
+          "phone case",
+          "iphone",
+          "case",
+          "12"
+        ],
+        "forbidden_terms": [
+          "iphone 8",
+          "iphone 8 plus",
+          "iphone 11",
+          "iphone 7 plus"
+        ],
+        "model_constraints": {
+          "model": "iPhone 12",
+          "brand_family": "iphone"
+        },
+        "attribute_constraints": {},
+        "price_constraints": {},
+        "soft_terms": [],
+        "notes": [
+          "matched_rule: iphone_model_phone_case",
+          "merged_with_llm_intent_parser"
+        ]
+      }
+    },
+    "critic": {
+      "overall_status": "warn",
+      "need_clarification": true,
+      "clarification_questions": [
+        "Do you have stricter requirements such as brand, budget, size, gender, color, or exact product type?"
+      ]
+    },
+    "recommendable_items": [
+      {
+        "product_id": "B08GYQ8BYM",
+        "title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+        "brand": "",
+        "color": "",
+        "bullet_point": "",
+        "description": "",
+        "final_score": 0.4991,
+        "vector_score": 0.569,
+        "query_used": null,
+        "ranking_reason": "标题与用户需求关键词匹配度较高",
+        "critic_status": "pass",
+        "critic_notes": []
+      }
+    ],
+    "risky_items": [
+      {
+        "product_id": "B091T37BN9",
+        "title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+        "brand": "",
+        "color": "",
+        "bullet_point": "",
+        "description": "",
+        "final_score": 0.4316,
+        "vector_score": 0.5904,
+        "query_used": null,
+        "ranking_reason": "标题与用户需求关键词匹配度较高",
+        "critic_status": "warn",
+        "critic_notes": []
+      },
+      {
+        "product_id": "B081T1SSQN",
+        "title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+        "brand": "",
+        "color": "",
+        "bullet_point": "",
+        "description": "",
+        "final_score": 0.4245,
+        "vector_score": 0.57,
+        "query_used": null,
+        "ranking_reason": "标题与用户需求关键词匹配度较高",
+        "critic_status": "warn",
+        "critic_notes": []
+      },
+      {
+        "product_id": "B07PMJW4BN",
+        "title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+        "brand": "",
+        "color": "",
+        "bullet_point": "",
+        "description": "",
+        "final_score": 0.4214,
+        "vector_score": 0.5612,
+        "query_used": null,
+        "ranking_reason": "标题与用户需求关键词匹配度较高",
+        "critic_status": "warn",
+        "critic_notes": []
+      }
+    ],
+    "generation_policy": {
+      "only_use_candidate_items": true,
+      "do_not_invent_product": true,
+      "do_not_invent_price": true,
+      "warn_items_not_main_recommendation": true,
+      "if_no_recommendable_items_refuse_recommendation": true
+    }
+  }
+}

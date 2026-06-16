@@ -1,0 +1,13 @@
+﻿pandas
+numpy
+pydantic
+python-dotenv
+qdrant-client
+dashscope
+openai
+streamlit
+scikit-learn
+tqdm
+rich
+pyarrow
+rank-bm25

@@ -1,0 +1,567 @@
+{
+  "task_id": "06821b49-e020-4397-9ca3-f9aa19109e40",
+  "name": "critique",
+  "timestamp": "2026-06-16T13:14:05.803511",
+  "data": {
+    "query": "iphone 12 phone case",
+    "critic_mode": "rule_and_llm_judge",
+    "overall_status": "warn",
+    "pass_count": 1,
+    "warn_count": 4,
+    "need_clarification": true,
+    "clarification_questions": [
+      "Do you have stricter requirements such as brand, budget, size, gender, color, or exact product type?"
+    ],
+    "reviews": [
+      {
+        "rank": 1,
+        "product_id": "B08GYQ8BYM",
+        "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+        "status": "pass",
+        "rule_status": "pass",
+        "llm_judge_status": "pass",
+        "final_score": 0.4991,
+        "vector_score": 0.569,
+        "title_overlap": 1.0,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ],
+        "llm_judge_risk_type": "pass",
+        "llm_judge_confidence": 0.9,
+        "llm_judge_reason": "标题明确包含iPhone 12和case，符合query和intent要求。",
+        "llm_judge_matched_evidence": [
+          "title包含'iPhone 12'和'Case'"
+        ],
+        "llm_judge_missing_or_conflicting_evidence": []
+      },
+      {
+        "rank": 2,
+        "product_id": "B091T37BN9",
+        "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+        "status": "warn",
+        "rule_status": "pass",
+        "llm_judge_status": "warn",
+        "final_score": 0.4316,
+        "vector_score": 0.5904,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          },
+          {
+            "source": "llm_judge",
+            "type": "model_mismatch",
+            "severity": "high",
+            "message": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+            "confidence": 0.95,
+            "matched_evidence": [
+              "title包含'iPhone 11 Case'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "缺少iPhone 12相关型号信息"
+            ]
+          }
+        ],
+        "llm_judge_risk_type": "model_mismatch",
+        "llm_judge_confidence": 0.95,
+        "llm_judge_reason": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+        "llm_judge_matched_evidence": [
+          "title包含'iPhone 11 Case'"
+        ],
+        "llm_judge_missing_or_conflicting_evidence": [
+          "缺少iPhone 12相关型号信息"
+        ]
+      },
+      {
+        "rank": 3,
+        "product_id": "B081T1SSQN",
+        "product_title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+        "status": "warn",
+        "rule_status": "pass",
+        "llm_judge_status": "warn",
+        "final_score": 0.4245,
+        "vector_score": 0.57,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          },
+          {
+            "source": "llm_judge",
+            "type": "model_mismatch",
+            "severity": "high",
+            "message": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+            "confidence": 0.95,
+            "matched_evidence": [
+              "title包含'iPhone 11'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "缺少iPhone 12相关型号信息"
+            ]
+          }
+        ],
+        "llm_judge_risk_type": "model_mismatch",
+        "llm_judge_confidence": 0.95,
+        "llm_judge_reason": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+        "llm_judge_matched_evidence": [
+          "title包含'iPhone 11'"
+        ],
+        "llm_judge_missing_or_conflicting_evidence": [
+          "缺少iPhone 12相关型号信息"
+        ]
+      },
+      {
+        "rank": 4,
+        "product_id": "B07PMJW4BN",
+        "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+        "status": "warn",
+        "rule_status": "pass",
+        "llm_judge_status": "warn",
+        "final_score": 0.4214,
+        "vector_score": 0.5612,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          },
+          {
+            "source": "llm_judge",
+            "type": "accessory_mismatch",
+            "severity": "medium",
+            "message": "商品为通用防水袋，非专用iPhone 12手机壳，且标题未明确为iPhone 12 case。",
+            "confidence": 0.8,
+            "matched_evidence": [
+              "title包含'Universal Waterproof Pouch'和'for iPhone 12 Pro Max/11/...'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "未明确为iPhone 12专用case"
+            ]
+          }
+        ],
+        "llm_judge_risk_type": "accessory_mismatch",
+        "llm_judge_confidence": 0.8,
+        "llm_judge_reason": "商品为通用防水袋，非专用iPhone 12手机壳，且标题未明确为iPhone 12 case。",
+        "llm_judge_matched_evidence": [
+          "title包含'Universal Waterproof Pouch'和'for iPhone 12 Pro Max/11/...'"
+        ],
+        "llm_judge_missing_or_conflicting_evidence": [
+          "未明确为iPhone 12专用case"
+        ]
+      },
+      {
+        "rank": 5,
+        "product_id": "B075R8Y2FZ",
+        "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+        "status": "warn",
+        "rule_status": "pass",
+        "llm_judge_status": "warn",
+        "final_score": 0.4149,
+        "vector_score": 0.5425,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          },
+          {
+            "source": "llm_judge",
+            "type": "model_mismatch",
+            "severity": "high",
+            "message": "标题明确为iPhone 8 Plus/7 Plus Case，与query要求的iPhone 12型号不符。",
+            "confidence": 0.95,
+            "matched_evidence": [
+              "title包含'iPhone 8 Plus Case/iPhone 7 Plus Case'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "缺少iPhone 12相关型号信息"
+            ]
+          }
+        ],
+        "llm_judge_risk_type": "model_mismatch",
+        "llm_judge_confidence": 0.95,
+        "llm_judge_reason": "标题明确为iPhone 8 Plus/7 Plus Case，与query要求的iPhone 12型号不符。",
+        "llm_judge_matched_evidence": [
+          "title包含'iPhone 8 Plus Case/iPhone 7 Plus Case'"
+        ],
+        "llm_judge_missing_or_conflicting_evidence": [
+          "缺少iPhone 12相关型号信息"
+        ]
+      }
+    ],
+    "rule_reviews": [
+      {
+        "rank": 1,
+        "product_id": "B08GYQ8BYM",
+        "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+        "status": "pass",
+        "rule_status": "pass",
+        "llm_judge_status": null,
+        "final_score": 0.4991,
+        "vector_score": 0.569,
+        "title_overlap": 1.0,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "product_id": "B091T37BN9",
+        "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+        "status": "pass",
+        "rule_status": "pass",
+        "llm_judge_status": null,
+        "final_score": 0.4316,
+        "vector_score": 0.5904,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "product_id": "B081T1SSQN",
+        "product_title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+        "status": "pass",
+        "rule_status": "pass",
+        "llm_judge_status": null,
+        "final_score": 0.4245,
+        "vector_score": 0.57,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "product_id": "B07PMJW4BN",
+        "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+        "status": "pass",
+        "rule_status": "pass",
+        "llm_judge_status": null,
+        "final_score": 0.4214,
+        "vector_score": 0.5612,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "product_id": "B075R8Y2FZ",
+        "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+        "status": "pass",
+        "rule_status": "pass",
+        "llm_judge_status": null,
+        "final_score": 0.4149,
+        "vector_score": 0.5425,
+        "title_overlap": 0.75,
+        "query_coverage": 0.0,
+        "evidence_fields": [
+          "product_title"
+        ],
+        "issues": [
+          {
+            "source": "rule",
+            "type": "low_query_coverage",
+            "severity": "medium",
+            "message": "Product fields do not cover enough query terms."
+          }
+        ]
+      }
+    ],
+    "llm_judge_result": {
+      "judge_mode": "llm_judge",
+      "llm_used": true,
+      "llm_error": null,
+      "overall_status": "warn",
+      "pass_count": 1,
+      "warn_count": 4,
+      "reviews": [
+        {
+          "product_id": "B08GYQ8BYM",
+          "status": "pass",
+          "risk_type": "pass",
+          "severity": "none",
+          "confidence": 0.9,
+          "reason": "标题明确包含iPhone 12和case，符合query和intent要求。",
+          "matched_evidence": [
+            "title包含'iPhone 12'和'Case'"
+          ],
+          "missing_or_conflicting_evidence": []
+        },
+        {
+          "product_id": "B091T37BN9",
+          "status": "warn",
+          "risk_type": "model_mismatch",
+          "severity": "high",
+          "confidence": 0.95,
+          "reason": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+          "matched_evidence": [
+            "title包含'iPhone 11 Case'"
+          ],
+          "missing_or_conflicting_evidence": [
+            "缺少iPhone 12相关型号信息"
+          ]
+        },
+        {
+          "product_id": "B081T1SSQN",
+          "status": "warn",
+          "risk_type": "model_mismatch",
+          "severity": "high",
+          "confidence": 0.95,
+          "reason": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+          "matched_evidence": [
+            "title包含'iPhone 11'"
+          ],
+          "missing_or_conflicting_evidence": [
+            "缺少iPhone 12相关型号信息"
+          ]
+        },
+        {
+          "product_id": "B07PMJW4BN",
+          "status": "warn",
+          "risk_type": "accessory_mismatch",
+          "severity": "medium",
+          "confidence": 0.8,
+          "reason": "商品为通用防水袋，非专用iPhone 12手机壳，且标题未明确为iPhone 12 case。",
+          "matched_evidence": [
+            "title包含'Universal Waterproof Pouch'和'for iPhone 12 Pro Max/11/...'"
+          ],
+          "missing_or_conflicting_evidence": [
+            "未明确为iPhone 12专用case"
+          ]
+        },
+        {
+          "product_id": "B075R8Y2FZ",
+          "status": "warn",
+          "risk_type": "model_mismatch",
+          "severity": "high",
+          "confidence": 0.95,
+          "reason": "标题明确为iPhone 8 Plus/7 Plus Case，与query要求的iPhone 12型号不符。",
+          "matched_evidence": [
+            "title包含'iPhone 8 Plus Case/iPhone 7 Plus Case'"
+          ],
+          "missing_or_conflicting_evidence": [
+            "缺少iPhone 12相关型号信息"
+          ]
+        }
+      ],
+      "need_clarification": false,
+      "clarification_questions": [],
+      "compact_candidates": [
+        {
+          "rank": 1,
+          "product_id": "B08GYQ8BYM",
+          "title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+          "brand": "",
+          "color": "",
+          "bullet_point": "",
+          "description": "",
+          "score": 0.4991468297494176,
+          "query_used": null
+        },
+        {
+          "rank": 2,
+          "product_id": "B091T37BN9",
+          "title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+          "brand": "",
+          "color": "",
+          "bullet_point": "",
+          "description": "",
+          "score": 0.43163092399219316,
+          "query_used": null
+        },
+        {
+          "rank": 3,
+          "product_id": "B081T1SSQN",
+          "title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+          "brand": "",
+          "color": "",
+          "bullet_point": "",
+          "description": "",
+          "score": 0.42451201856625553,
+          "query_used": null
+        },
+        {
+          "rank": 4,
+          "product_id": "B07PMJW4BN",
+          "title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+          "brand": "",
+          "color": "",
+          "bullet_point": "",
+          "description": "",
+          "score": 0.4214127057219609,
+          "query_used": null
+        },
+        {
+          "rank": 5,
+          "product_id": "B075R8Y2FZ",
+          "title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+          "brand": "",
+          "color": "",
+          "bullet_point": "",
+          "description": "",
+          "score": 0.41487193530694166,
+          "query_used": null
+        }
+      ],
+      "llm_prompt": "你是电商搜索推荐系统中的候选商品相关性审查器，也就是 LLM-as-Judge。\n\n你的任务：\n根据用户 query、结构化 intent 和候选商品字段，判断每个 candidate 是否适合进入主推荐。\n\n你只能基于以下字段判断：\n- query\n- intent\n- candidate.title\n- candidate.brand\n- candidate.color\n- candidate.bullet_point\n- candidate.description\n\n禁止事项：\n1. 不允许根据品牌常识判断。\n2. 不允许使用价格、销量、评分、评论等上下文中没有的信息。\n3. 不允许编造商品功能。\n4. 不允许因为商品“看起来不错”就通过。\n5. 不允许把配件当作主商品。\n6. 不允许忽略明确型号、性别、尺寸、属性约束。\n7. 不允许输出 JSON 以外的解释文字。\n\n审查标准：\n- 如果商品类型和 query 目标商品明显不一致，status = \"warn\"，risk_type = \"category_mismatch\"。\n- 如果用户要主商品，但候选是 case、cover、holder、stand、replacement part 等配件，status = \"warn\"，risk_type = \"accessory_mismatch\"。\n- 如果 query 有明确型号要求，但候选型号不匹配，status = \"warn\"，risk_type = \"model_mismatch\"。\n- 如果 query 有明确属性要求，比如 wireless、waterproof、women、kids 等，候选明显冲突，status = \"warn\"，risk_type = \"attribute_mismatch\"。\n- 如果字段证据不足，但没有明显冲突，status 可以是 \"pass\"，但 reason 必须保守说明。\n- 如果无法判断，优先保守，status = \"warn\"，risk_type = \"insufficient_evidence\"。\n\n请输出合法 JSON，格式如下：\n\n{\n  \"reviews\": [\n    {\n      \"product_id\": \"候选商品 product_id\",\n      \"status\": \"pass 或 warn\",\n      \"risk_type\": \"pass/category_mismatch/attribute_mismatch/model_mismatch/accessory_mismatch/insufficient_evidence/query_intent_mismatch/other\",\n      \"severity\": \"none/low/medium/high\",\n      \"confidence\": 0.0,\n      \"reason\": \"简洁说明，必须基于字段证据\",\n      \"matched_evidence\": [\"支持通过或风险判断的字段证据\"],\n      \"missing_or_conflicting_evidence\": [\"缺失或冲突证据\"]\n    }\n  ],\n  \"overall_status\": \"pass 或 warn\",\n  \"need_clarification\": false,\n  \"clarification_questions\": []\n}\n\n下面是审查上下文：\n{\n  \"query\": \"iphone 12 phone case\",\n  \"intent\": {\n    \"category\": \"phone case\",\n    \"product_type\": \"case\",\n    \"target_product\": \"iphone 12 phone case\",\n    \"required_terms\": [\n      \"iphone 12\",\n      \"phone case\",\n      \"iphone\",\n      \"case\",\n      \"12\"\n    ],\n    \"forbidden_terms\": [\n      \"iphone 8\",\n      \"iphone 8 plus\",\n      \"iphone 11\",\n      \"iphone 7 plus\"\n    ],\n    \"model_constraints\": {\n      \"model\": \"iPhone 12\",\n      \"brand_family\": \"iphone\"\n    },\n    \"attribute_constraints\": {},\n    \"soft_preferences\": [],\n    \"use_case\": null,\n    \"constraints\": {\n      \"query\": \"iphone 12 phone case\",\n      \"core_product_terms\": [\n        \"case\"\n      ],\n      \"required_terms\": [\n        \"iphone 12\",\n        \"phone case\",\n        \"iphone\",\n        \"case\",\n        \"12\"\n      ],\n      \"forbidden_terms\": [\n        \"iphone 8\",\n        \"iphone 8 plus\",\n        \"iphone 11\",\n        \"iphone 7 plus\"\n      ],\n      \"model_constraints\": {\n        \"model\": \"iPhone 12\",\n        \"brand_family\": \"iphone\"\n      },\n      \"attribute_constraints\": {},\n      \"price_constraints\": {},\n      \"soft_terms\": [],\n      \"notes\": [\n        \"matched_rule: iphone_model_phone_case\",\n        \"merged_with_llm_intent_parser\"\n      ]\n    }\n  },\n  \"candidates\": [\n    {\n      \"rank\": 1,\n      \"product_id\": \"B08GYQ8BYM\",\n      \"title\": \"LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case\",\n      \"brand\": \"\",\n      \"color\": \"\",\n      \"bullet_point\": \"\",\n      \"description\": \"\",\n      \"score\": 0.4991468297494176,\n      \"query_used\": null\n    },\n    {\n      \"rank\": 2,\n      \"product_id\": \"B091T37BN9\",\n      \"title\": \"Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green\",\n      \"brand\": \"\",\n      \"color\": \"\",\n      \"bullet_point\": \"\",\n      \"description\": \"\",\n      \"score\": 0.43163092399219316,\n      \"query_used\": null\n    },\n    {\n      \"rank\": 3,\n      \"product_id\": \"B081T1SSQN\",\n      \"title\": \"LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)\",\n      \"brand\": \"\",\n      \"color\": \"\",\n      \"bullet_point\": \"\",\n      \"description\": \"\",\n      \"score\": 0.42451201856625553,\n      \"query_used\": null\n    },\n    {\n      \"rank\": 4,\n      \"product_id\": \"B07PMJW4BN\",\n      \"title\": \"UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\\\", for Beach Kayaking Travel or Bath-2 Pack, Clear\",\n      \"brand\": \"\",\n      \"color\": \"\",\n      \"bullet_point\": \"\",\n      \"description\": \"\",\n      \"score\": 0.4214127057219609,\n      \"query_used\": null\n    },\n    {\n      \"rank\": 5,\n      \"product_id\": \"B075R8Y2FZ\",\n      \"title\": \"TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black\",\n      \"brand\": \"\",\n      \"color\": \"\",\n      \"bullet_point\": \"\",\n      \"description\": \"\",\n      \"score\": 0.41487193530694166,\n      \"query_used\": null\n    }\n  ]\n}",
+      "llm_raw_response": "{\n  \"reviews\": [\n    {\n      \"product_id\": \"B08GYQ8BYM\",\n      \"status\": \"pass\",\n      \"risk_type\": \"pass\",\n      \"severity\": \"none\",\n      \"confidence\": 0.9,\n      \"reason\": \"标题明确包含iPhone 12和case，符合query和intent要求。\",\n      \"matched_evidence\": [\"title包含'iPhone 12'和'Case'\"],\n      \"missing_or_conflicting_evidence\": []\n    },\n    {\n      \"product_id\": \"B091T37BN9\",\n      \"status\": \"warn\",\n      \"risk_type\": \"model_mismatch\",\n      \"severity\": \"high\",\n      \"confidence\": 0.95,\n      \"reason\": \"标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。\",\n      \"matched_evidence\": [\"title包含'iPhone 11 Case'\"],\n      \"missing_or_conflicting_evidence\": [\"缺少iPhone 12相关型号信息\"]\n    },\n    {\n      \"product_id\": \"B081T1SSQN\",\n      \"status\": \"warn\",\n      \"risk_type\": \"model_mismatch\",\n      \"severity\": \"high\",\n      \"confidence\": 0.95,\n      \"reason\": \"标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。\",\n      \"matched_evidence\": [\"title包含'iPhone 11'\"],\n      \"missing_or_conflicting_evidence\": [\"缺少iPhone 12相关型号信息\"]\n    },\n    {\n      \"product_id\": \"B07PMJW4BN\",\n      \"status\": \"warn\",\n      \"risk_type\": \"accessory_mismatch\",\n      \"severity\": \"medium\",\n      \"confidence\": 0.8,\n      \"reason\": \"商品为通用防水袋，非专用iPhone 12手机壳，且标题未明确为iPhone 12 case。\",\n      \"matched_evidence\": [\"title包含'Universal Waterproof Pouch'和'for iPhone 12 Pro Max/11/...'\"],\n      \"missing_or_conflicting_evidence\": [\"未明确为iPhone 12专用case\"]\n    },\n    {\n      \"product_id\": \"B075R8Y2FZ\",\n      \"status\": \"warn\",\n      \"risk_type\": \"model_mismatch\",\n      \"severity\": \"high\",\n      \"confidence\": 0.95,\n      \"reason\": \"标题明确为iPhone 8 Plus/7 Plus Case，与query要求的iPhone 12型号不符。\",\n      \"matched_evidence\": [\"title包含'iPhone 8 Plus Case/iPhone 7 Plus Case'\"],\n      \"missing_or_conflicting_evidence\": [\"缺少iPhone 12相关型号信息\"]\n    }\n  ],\n  \"overall_status\": \"warn\",\n  \"need_clarification\": false,\n  \"clarification_questions\": []\n}",
+      "llm_structured_response": {
+        "reviews": [
+          {
+            "product_id": "B08GYQ8BYM",
+            "status": "pass",
+            "risk_type": "pass",
+            "severity": "none",
+            "confidence": 0.9,
+            "reason": "标题明确包含iPhone 12和case，符合query和intent要求。",
+            "matched_evidence": [
+              "title包含'iPhone 12'和'Case'"
+            ],
+            "missing_or_conflicting_evidence": []
+          },
+          {
+            "product_id": "B091T37BN9",
+            "status": "warn",
+            "risk_type": "model_mismatch",
+            "severity": "high",
+            "confidence": 0.95,
+            "reason": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+            "matched_evidence": [
+              "title包含'iPhone 11 Case'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "缺少iPhone 12相关型号信息"
+            ]
+          },
+          {
+            "product_id": "B081T1SSQN",
+            "status": "warn",
+            "risk_type": "model_mismatch",
+            "severity": "high",
+            "confidence": 0.95,
+            "reason": "标题明确为iPhone 11 Case，与query要求的iPhone 12型号不符。",
+            "matched_evidence": [
+              "title包含'iPhone 11'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "缺少iPhone 12相关型号信息"
+            ]
+          },
+          {
+            "product_id": "B07PMJW4BN",
+            "status": "warn",
+            "risk_type": "accessory_mismatch",
+            "severity": "medium",
+            "confidence": 0.8,
+            "reason": "商品为通用防水袋，非专用iPhone 12手机壳，且标题未明确为iPhone 12 case。",
+            "matched_evidence": [
+              "title包含'Universal Waterproof Pouch'和'for iPhone 12 Pro Max/11/...'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "未明确为iPhone 12专用case"
+            ]
+          },
+          {
+            "product_id": "B075R8Y2FZ",
+            "status": "warn",
+            "risk_type": "model_mismatch",
+            "severity": "high",
+            "confidence": 0.95,
+            "reason": "标题明确为iPhone 8 Plus/7 Plus Case，与query要求的iPhone 12型号不符。",
+            "matched_evidence": [
+              "title包含'iPhone 8 Plus Case/iPhone 7 Plus Case'"
+            ],
+            "missing_or_conflicting_evidence": [
+              "缺少iPhone 12相关型号信息"
+            ]
+          }
+        ],
+        "overall_status": "warn",
+        "need_clarification": false,
+        "clarification_questions": []
+      }
+    },
+    "llm_judge_summary": {
+      "judge_mode": "llm_judge",
+      "llm_used": true,
+      "llm_error": null,
+      "overall_status": "warn",
+      "pass_count": 1,
+      "warn_count": 4
+    }
+  }
+}

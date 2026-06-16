@@ -1,0 +1,12 @@
+{
+  "task_id": "c0e120e0-d2cd-4321-b0ab-aec6553b14a0",
+  "name": "planner_after_retrieval",
+  "timestamp": "2026-06-16T13:22:33.523942",
+  "data": {
+    "stage": "after_retrieval",
+    "candidate_count": 30,
+    "should_retry_retrieval": false,
+    "retry_top_k": 30,
+    "decision_reasons": []
+  }
+}

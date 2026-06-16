@@ -1,0 +1,31 @@
+{
+  "status": "failed",
+  "stage": "dashscope_qdrant_index_build",
+  "start_time": "2026-06-15 17:31:02",
+  "products_path": "D:\\a2a-shopping-guide\\data\\processed\\esci_us_small\\products.parquet",
+  "max_products": 20,
+  "batch_size": 2,
+  "recreate": true,
+  "indexed_products": 0,
+  "embedding_provider": "dashscope",
+  "embedding_model": "text-embedding-v4",
+  "embedding_dim": 1024,
+  "qdrant_mode": "local",
+  "qdrant_path": ".qdrant",
+  "qdrant_collection": "products_dashscope_v4_1024_10k",
+  "dashscope_api_key_exists": true,
+  "column_map": {
+    "product_id": "product_id",
+    "product_text": "product_text",
+    "title": "product_title",
+    "brand": "product_brand",
+    "color": "product_color",
+    "bullet": "product_bullet_point",
+    "description": "product_description"
+  },
+  "end_time": "2026-06-15 17:31:04",
+  "elapsed_sec": 2.381,
+  "error_type": "ModuleNotFoundError",
+  "error_message": "No module named 'tools'",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a2a-shopping-guide\\data_pipeline\\build_qdrant_index_dashscope.py\", line 481, in main\n    provider = get_embedding_provider()\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\a2a-shopping-guide\\data_pipeline\\build_qdrant_index_dashscope.py\", line 287, in get_embedding_provider\n    from tools.embedding_provider import get_embedding_provider as _get_embedding_provider\nModuleNotFoundError: No module named 'tools'\n"
+}

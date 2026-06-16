@@ -1,0 +1,183 @@
+{
+  "task_id": "3a85e6de-c5bc-4566-ada1-275f18de96cf",
+  "name": "ranking_result",
+  "timestamp": "2026-06-15T07:26:02.067545",
+  "data": {
+    "query": "waterproof bluetooth shower speaker",
+    "top_k": 5,
+    "ranking_features": [
+      {
+        "product_id": "B081VMTKXL",
+        "title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "brand": "Kaladior",
+        "vector_score": 0.5283,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.75,
+        "description_overlap": 0.75,
+        "query_coverage": 0.75,
+        "final_score": 0.5974
+      },
+      {
+        "product_id": "B07F9NGRKF",
+        "title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "brand": "EWA",
+        "vector_score": 0.4679,
+        "title_overlap": 1.0,
+        "bullet_overlap": 0.5,
+        "description_overlap": 0.0,
+        "query_coverage": 1.0,
+        "final_score": 0.5738
+      },
+      {
+        "product_id": "B010OYASRG",
+        "title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "brand": "Cambridge Soundworks",
+        "vector_score": 0.4854,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.75,
+        "description_overlap": 0.0,
+        "query_coverage": 0.75,
+        "final_score": 0.4474
+      },
+      {
+        "product_id": "B08336KZCL",
+        "title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+        "brand": "Rokform",
+        "vector_score": 0.4748,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.25,
+        "description_overlap": 0.5,
+        "query_coverage": 0.5,
+        "final_score": 0.4112
+      },
+      {
+        "product_id": "B085LB5Y8M",
+        "title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+        "brand": "Techkey",
+        "vector_score": 0.4696,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.5,
+        "description_overlap": 0.0,
+        "query_coverage": 0.5,
+        "final_score": 0.3994
+      }
+    ],
+    "ranking_result": [
+      {
+        "rank": 1,
+        "product_id": "B081VMTKXL",
+        "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "product_brand": "Kaladior",
+        "product_color": "Teal",
+        "product_description": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker",
+        "product_bullet_point": "Hard Travel Case Carrying Cover Storage Bag\nProtect your favorite devices from bumps dents and scratches.\nDesigned for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker\nMaterial: EVA\nOnly the Case for Sale (speaker and accessories are not included ).",
+        "vector_score": 0.5283252089240071,
+        "final_score": 0.5974138231234024,
+        "ranking_features": {
+          "vector_score": 0.5283252089240071,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.75,
+          "description_overlap": 0.75,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.75,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.75
+        }
+      },
+      {
+        "rank": 2,
+        "product_id": "B07F9NGRKF",
+        "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "product_brand": "EWA",
+        "product_color": "Black",
+        "product_description": "",
+        "product_bullet_point": "IMPRESSIVE VOLUME AND BASS - A106Pro mini speaker is conveniently small but able to releasing crystal clear sound with impressive bass and room-filling loudness through a high-performance driver and a passive subwoofer. Small, but such powerful Bluetooth speakers. Wireless streaming music or internet radio services such as Pandora and Spotify from your Smartphone, iPhone, or other audio device with Bluetooth.\nEASY TO CARRY - Weighing 6.2 ounces and measuringΦ1.89*H1.54 inches, along with the speaker, you will get a metal hook and a carrying case which allows you to take your music on the go, and also protect your EWA A106Pro portable speaker from damage. So it is perfect for outdoor, hiking, beach, dorm room, kitchen, bathroom, boat, golf car and more.\nLONG BATTERY LIFE - Built-in Lithium-Polymer battery guarantees 6 hours of play time, and up to 8 hours(at 50% volume). Just half an hour of charge time with 1A charger equals 2 Hours of play time.\nSIMPLE YET STYLISH DESIGN - Our vision was to make a small wireless speakers with bluetooth that is just a speaker, so you can use it anytime, anywhere. We gave up functions such as a microphone, 3.5mm jack and unnecessary buttons, leaving one silicone button (Hold to switch on/ off, one-tap to pause, double-tap or triple-tap to switch songs), a perfect gift.\nWHAT YOU GET - 1 EWA A106Pro Bluetooth speaker, 1 micro USB to USB charging cable, a user manual, 1 carrying case, 1 metal hook, 1-year warranty and a 30-day risk free guarantee. (If you're not completely thrilled with your A106, send it back for a full refund, no questions asked).",
+        "vector_score": 0.46792994290813045,
+        "final_score": 0.5737754800178456,
+        "ranking_features": {
+          "vector_score": 0.46792994290813045,
+          "title_overlap": 1.0,
+          "bullet_overlap": 0.5,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 1.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 1.0
+        }
+      },
+      {
+        "rank": 3,
+        "product_id": "B010OYASRG",
+        "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "product_brand": "Cambridge Soundworks",
+        "product_color": "Black",
+        "product_description": "",
+        "product_bullet_point": "HIGHER QUALITY CRYSTAL CLEAR STEREO SOUND - The OontZ Angle 3 is Designed and Engineered by Cambridge Sound Works in the USA for greater clarity sound, accurate mids and clear highs from dual precision acoustic stereo drivers; the bass output is enhanced by our proprietary passive bass radiator; unique triangular design and downward facing bass radiator further enhance the sound quality; the Higher Quality Crystal Clear Sound & Features distance it from the competition.\nLOUDER VOLUME - Surprisingly loud, the Volume Booster 10+ watt power AMP pumps out more volume and plays your music with no distortion, even at maximum volume; the louder volume makes the OontZ Angle 3 Portable Bluetooth Speakers the perfect speaker for any room and the ideal Outdoor Speakers.\nINCREDIBLE 100 FOOT BLUETOOTH RANGE - Play the OontZ Angle 3 Bluetooth Speakers up to 100 unobstructed feet away from your device; advanced antenna design with Bluetooth 5.0 provides greater wireless range and faster Bluetooth connection; connects easily with the Echo Dot, Echo Dot 3rd Gen, Echo, Echo Plus, iPhone 6, iPhone 7, iPhone 8, iPhone X, iPad, Samsung Galaxy 8, Samsung Galaxy 9, Samsung Note, Smartphone, Cellphone, Laptop, computer, Mac, and all other Bluetooth devices\nIPX5 WATER RESISTANT – The OontZ Angle 3 is totally Splashproof, Rainproof shower speaker, great Shower Speaker; with IPX5 certification the speaker can resist gentle water spray and splash but cannot be partially or fully submerged\nLONGER BATTERY PLAYTIME UP TO 14 HOURS - Play from morning till night; bigger 2500mAh rechargeable battery can play up to 14 hours at 2/3 volume; AUX IN Jack connect from TVs and non-Bluetooth devices with a 3.5mm Line-In cable for the Perfect Line-In Speaker; BUILT-IN Microphone for personal handsfree speakerphone calls from a Cellphone or iPhone; Light-weight just 10 oz, 5” long, 2.8” high",
+        "vector_score": 0.4853741544199117,
+        "final_score": 0.4473809540469691,
+        "ranking_features": {
+          "vector_score": 0.4853741544199117,
+          "title_overlap": 0.5,
+          "bullet_overlap": 0.75,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.75,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.75
+        }
+      },
+      {
+        "rank": 4,
+        "product_id": "B08336KZCL",
+        "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+        "product_brand": "Rokform",
+        "product_color": "Black",
+        "product_description": "<p>The ultimate easy to use golf speaker. A portable wireless golf speaker that instantly sticks to cart and other metal surfaces. This rugged iPX7 Waterproof & Dustproof wireless portable speaker is perfect to take on and off the course. The G-ROK will provide you with a 24-hour battery life, 30 Foot range of wireless quality sound and one heck of a powerful magnetic hold to your cart. This speaker is a must-have for all golfers!</p> <p> <ul> <li>Easy to use Magnetic Mounting</li> <li>iPX7 Waterproof and Dustproof with sealed closed</li> <li>Rugged Drop Resistant (5 ft)</li> <li>24 hours of play time</li> <li>Built-in speaker phone</li> <li>Wireless up to 30 ft</li> <li>Optional Micro SD Card stores up to 5,000 songs</li> </ul> </p>",
+        "product_bullet_point": "EASY TO USE: Instant Built-in Magnetic Mounting, nothing extra to lose or break\nWATERPROOF: iPX7 Waterproof and Dustproof for rain or shine use\nRUGGED: Drop resistant for worry free use\n24 HOUR BATTERY LIFE: Up to 6 rounds of Golf on a single charge at 60% Volume from the 3600mAh battery\nGREAT SOUND: 2x 8 Watt Drivers deliver clear crisp sound at any volume level",
+        "vector_score": 0.47479941131006925,
+        "final_score": 0.4111797939585243,
+        "ranking_features": {
+          "vector_score": 0.47479941131006925,
+          "title_overlap": 0.5,
+          "bullet_overlap": 0.25,
+          "description_overlap": 0.5,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.5,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.5
+        }
+      },
+      {
+        "rank": 5,
+        "product_id": "B085LB5Y8M",
+        "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+        "product_brand": "Techkey",
+        "product_color": "BT5.0",
+        "product_description": "",
+        "product_bullet_point": "Bluetooth 5.0 Dongle: Applies the latest Bluetooth 5.0+EDR adapter, Bluetooth low energy. The anti-interference ability has been increased, new technologies have been adopted to reduce the loss of transmission efficiency caused by interference in the 2.4 GHz band.\nFast and Further: Fast and further working distance than Bluetooth 4.0 Supports Bluetooth speakers, headphones, headsets, keyboards, mice, and more. Can work with 7 devices at the same time. Can work with Bluetooth printer and stereo headphone maximum transfer rate up to 3Mbpsand transmission distance up to 33ft/10M in open space. (NOTE: Operation range can be affected by physical obstructions and wireless interference)\nMini Size: Extremely compact USB adapter allows you to leave it on laptop or PC, no need to remove, without blocking surrounding USB ports, save space\nSpecifications: Bluetooth 5.0+ EDR, it is backward compatible with Bluetooth2.0/2.1/3.0/4.0/4.2 Dual-mode Bluetooth transfer, compatible Full-speed USB 2.0 interface, USB 1.1\nSystem Support: Only Win7/Win8/Win8. 1/Win10(need driver), （Not work with Mac OS, Linux，car stereo systems,xbox,ps4 or TVs） support Multi languages",
+        "vector_score": 0.46959878780752784,
+        "final_score": 0.39935957573263475,
+        "ranking_features": {
+          "vector_score": 0.46959878780752784,
+          "title_overlap": 0.5,
+          "bullet_overlap": 0.5,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.5,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.5
+        }
+      }
+    ]
+  }
+}

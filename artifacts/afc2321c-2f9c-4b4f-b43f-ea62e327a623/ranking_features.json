@@ -1,0 +1,65 @@
+{
+  "task_id": "afc2321c-2f9c-4b4f-b43f-ea62e327a623",
+  "name": "ranking_features",
+  "timestamp": "2026-06-15T07:30:33.287069",
+  "data": {
+    "query": "waterproof bluetooth shower speaker",
+    "features": [
+      {
+        "product_id": "B081VMTKXL",
+        "title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "brand": "Kaladior",
+        "vector_score": 0.5283,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.75,
+        "description_overlap": 0.75,
+        "query_coverage": 0.75,
+        "final_score": 0.5974
+      },
+      {
+        "product_id": "B07F9NGRKF",
+        "title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "brand": "EWA",
+        "vector_score": 0.4679,
+        "title_overlap": 1.0,
+        "bullet_overlap": 0.5,
+        "description_overlap": 0.0,
+        "query_coverage": 1.0,
+        "final_score": 0.5738
+      },
+      {
+        "product_id": "B010OYASRG",
+        "title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "brand": "Cambridge Soundworks",
+        "vector_score": 0.4854,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.75,
+        "description_overlap": 0.0,
+        "query_coverage": 0.75,
+        "final_score": 0.4474
+      },
+      {
+        "product_id": "B08336KZCL",
+        "title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+        "brand": "Rokform",
+        "vector_score": 0.4748,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.25,
+        "description_overlap": 0.5,
+        "query_coverage": 0.5,
+        "final_score": 0.4112
+      },
+      {
+        "product_id": "B085LB5Y8M",
+        "title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+        "brand": "Techkey",
+        "vector_score": 0.4696,
+        "title_overlap": 0.5,
+        "bullet_overlap": 0.5,
+        "description_overlap": 0.0,
+        "query_coverage": 0.5,
+        "final_score": 0.3994
+      }
+    ]
+  }
+}

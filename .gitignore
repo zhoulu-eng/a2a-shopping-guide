@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Data (heavy files ignored; small artifacts & metadata tracked)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Track small dataset summaries and eval sets
+!data/processed/esci_us_small/stats.json
+!data/processed/eval/*.jsonl
+!data/processed/eval/*.json
+
+# Artifacts (track reports + sample traces; keep large/transient outputs ignored)
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/eval_reports/
+!artifacts/candidate_pool_reports/
+!artifacts/filter_compare_reports/
+!artifacts/retrieval_compare_reports/
+!artifacts/index_build_reports/
+!artifacts/06821b49-e020-4397-9ca3-f9aa19109e40/
+!artifacts/3a85e6de-c5bc-4566-ada1-275f18de96cf/
+!artifacts/8c2ff5ae-742e-4fe2-a4fb-71bc69ccdd03/
+!artifacts/afc2321c-2f9c-4b4f-b43f-ea62e327a623/
+!artifacts/b1974f60-b8ad-4866-a359-f7298d6508c3/
+!artifacts/c0e120e0-d2cd-4321-b0ab-aec6553b14a0/
+!artifacts/e477f4aa-25f7-408d-a914-28de2c291e6c/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Qdrant local storage
+.qdrant/

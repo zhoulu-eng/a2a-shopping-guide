@@ -1,0 +1,21 @@
+{
+  "task_id": "06821b49-e020-4397-9ca3-f9aa19109e40",
+  "name": "planner_after_intent",
+  "timestamp": "2026-06-16T13:13:58.365326",
+  "data": {
+    "stage": "after_intent",
+    "planner_mode": "rule_based_decision_policy",
+    "should_continue": true,
+    "need_clarification": false,
+    "retrieval_top_k": 30,
+    "use_llm_judge": true,
+    "llm_judge_max_candidates": 8,
+    "enable_post_filter": true,
+    "has_hard_constraints": true,
+    "is_specific_product_query": true,
+    "decision_reasons": [
+      "query_has_hard_constraints",
+      "query_has_specific_product_intent"
+    ]
+  }
+}

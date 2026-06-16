@@ -1,0 +1,490 @@
+{
+  "task_id": "c0e120e0-d2cd-4321-b0ab-aec6553b14a0",
+  "name": "retrieval_result",
+  "timestamp": "2026-06-16T13:22:33.521466",
+  "data": {
+    "top_k": 30,
+    "results": [
+      {
+        "id": 6738,
+        "score": 0.5903740685491234,
+        "payload": {
+          "product_id": "B091T37BN9",
+          "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+          "brand": "Cordking",
+          "color": "Midnight Green",
+          "bullet": "【Silicone Case】for iPhone 11, Provide Multiple Color Choices. Support Wireless Charging\n【Full Body Covered】 1.2 mm Raised Lips to for iPhone 11 Screen and Camera, Soft Microfiber Lining Inside Will Not Scratch Your iPhone Like Other Cases\n【Excellent Grip】Unique Premium Silicone Material Offering Sleek but Not Slippery Grip\n【Slim & Perfect Fits】Precise Cutouts for Easy Access to All Ports, Not Interfere with Microphone Using; Slim and Add No Extra Bulk to Your iPhone\n【Lifetime Warranty 】Offers Lifetime Free Replacement for Your iPhone 11 Silicone Case. Your are always the First for us.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 2051,
+        "score": 0.5700343387607303,
+        "payload": {
+          "product_id": "B081T1SSQN",
+          "product_title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+          "brand": "LuGeKe",
+          "color": "Sword",
+          "bullet": "",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3181,
+        "score": 0.5689909421411932,
+        "payload": {
+          "product_id": "B08GYQ8BYM",
+          "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+          "brand": "LuckyLight",
+          "color": "Black",
+          "bullet": "MORE CHOICES: clear silicone case, protective case with anti-drop function, color-collision case with 7 colors available. Freeze beautiful moments is the coolest personalized gift for birthday, boyfriend/girlfriend, Mother's Day, Father's Day, Valentine's Day, Halloween, Christmas, wedding or anniversary\nMORE PERSONALIZED: upload image or add text (20 fonts & 50 colors for selection), then adjust to the right size and position, place the order until the preview is satisfied. If you don't how to operate, contact us to help you cover the entire case\nHIGHER QUALITY & CLEARER: Best industrial-grade Ricoh UV laser printer brings higher and richer color reproduction, anti-scratch and never fade, can print any customized picture or text. But the pixels of your picture cannot be too low, at least 800*800\nMUST KNOW: 2-5 days of production time and 7-10 days of delivery time. If not satisfied, we can provide an additional FREE customization opportunity. Any question please leave message to us after placing the order, we will definitely solve it perfectly for you",
+          "description": "<b> Q: Which iPhone model is it fit for?</b><br> A: It depends on the model you choose when customizing, we produce according to the model you ordered, so be sure to choose the correct model.<br><br><b>Q: What are the requirements for pictures?</b><br>A: Some important tips:<br>1. Upload higher pixel picture, not be lower than 800*800<br>2. Picture not be too dark or overexposed<br>3. Adjust to the right size and position, the important content should not be at the position of the camera<br>4. Place the order until the preview is satisfied<br>We have professional designers to process photos for you, to process the best results, and we will contact you if there is any problem.<br><br> <b>Q: How to custom a picture?</b><br>A: Select your corresponding phone model, then click \"Customize Now\", upload <b>image</b> with high pixel, then use the controls in the preview to rotate, scale, and add <b>text (20 fonts and 50 colors for selection) </b>, place the order after the preview is satisfied. If you don't how to operate, contact us to help you cover the entire case.<br><br><b>Q: What accessories are included?</b><br>A: In addition to your customized phone case, we also have a BIG BONUS for you: FREE tempered glass screen protector and FREE detachable phone lanyard for around the neck. <br><br><b>Q: How long will it take to receive the goods after I place an order?</b><br>A: 2-5 days of production time and 7-10 days of delivery time. <br><br><b>Q: What should I do if I find that the product is too different from what I expected?</b><br>A: If not satisfied, we can provide an additional FREE customization opportunity. <br><br><b>We hope to provide a better service, any question please leave message to us after placing the order, we will definitely solve it perfectly for you.</b><br>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 1534,
+        "score": 0.5611791592056026,
+        "payload": {
+          "product_id": "B07PMJW4BN",
+          "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+          "brand": "UNBREAKcable",
+          "color": "Clear",
+          "bullet": "【Kindly Note】- 1. Phones with large cases are not recommended in this waterproof phone pouch! 2. Easy to touch screen, but NOT for touch ID fingerprint. 3. Cell phone may suffer water pressure under certain water depth, which will impact the operation of the touchscreen. In this case, please take photos or record by volume buttons. 4. Fog inside the waterproof phone bag is normal.\n【Sensitive Touch & Crystal Clear Window】- Premium PVC material works well with all the HOME buttons, including iPhone 8/ 8 plus, but not for touch ID fingerprint. The transparent cover will not hinder the use of the camera. However, the mobile phone may be subject to water pressure under certain water depth, which will affect the operation of the touchscreen. In this case, please press the volume button to take a picture.\n【IPX8 Waterproof Phone Case】- With excellent water-resistant design up to about 100 feet (30 meters), this bag offers waterproof / snowproof / dirtproof protection for your phone. It is ideal for beach, swimming, rafting, surfing, fishing, sailing, diving, boating, canoeing, kayaking, snorkeling, skiing, water sports, hiking, camping, bath, spa, travel and other various indoor & outdoor activities. NOTE: Make sure this waterproof cell phone case is tightly sealed before underwater use.\n【Universality】- This universal waterproof case is applicable to cash, credit cards, etc., and also compatible with all large smart phones under 7 inches including iPhone 12 Pro Max,11, XS Max, XR, XS, X, 8 Plus, Samsung Galaxy S21, S20, Pixel, XiaoMi, HTC, Sony, etc..\n【Premium Materials】1. The top is made of harmless food-grade ABS material with tight leakproofness, which keeps you phone secure, makes the waterproof phone bag easy to be opened/closed; 2. The high quality and eco-friendly PVC material and touch sensitivity enable you to clearly use your mobile phone and answer the phone as usual; 3. The adjustable neck strap is made of high-quality nylon material, which can sustain at least 20kg of tension without worrying about breakage under normal use.",
+          "description": "<p><b>Universal Compatibility</b></p> <p>UNBREAKcable Universal Waterproof Case fits all large Smartphones under 6.6 inch, including:</p> <p><br></p> <p>iPhone XS Max,XR, XS, X, 8, 8 Plus, 7, 7 Plus, 6S 6,6S Plus, 6 plus, SE, 5s, 5, 5C, 4s,</p> <p>Galaxy Note 9,8, S10 Plus, S10, S10e, S9, S9 Plus, S8, S8 Plus, S7, S7 Edge, S6, S6 Edge plusS5, S4, S3,</p> <p>Google Pixel3, Pixel 3 XL, Pixel 2, Pixel 2 XL, Pixel, Pixel XL, ThinQ, G6 , Nexus 6, 6P,5, 4, Blackberry, </p> <p>Sony Xperia Z3, Z2, Z1, XiaoMi, Huawei Honor 5X, 6X, 8, Mate9, Mate 8,</p> <p>Huawei P30,P30 Lite,P30 Pro, P20, P20 Lite,P20 Pro, OnePlus 3T, OnePlus 3, OnePlus 2, etc..</p> <p><br></p> <p>Certificated IPX8 waterproof design, keeps your phone safe, intact and dry under extreme conditions. (Kindly note: The water pressure under certain water depth might affect the operation of touch screen, please press the volume button to take pictures in this case.)</p> <p><br></p> <p><b>Notes:</b></p> <p>1.Please conduct a safety test before use. Follow the using steps to insert one tissue into the waterproof bag and put it into water for 30 minutes.Then take it out to check whether the tissue is wet. Don’t use it if the tissue is wet and contact us immediately for replacement.</p> <p>2.Check the neck strap and the safety buckle of the waterproof case after each use.</p> <p>3.Try to avoid strong impact or touching sharp objects during use.</p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3189,
+        "score": 0.5577916874080666,
+        "payload": {
+          "product_id": "B07CYQQHZ4",
+          "product_title": "J.west iPhone 8 Plus Case/iPhone 7 Plus Case, Cute Ultra Thin [Tinfoil Series] Macaron Color Bling Lightweight Soft TPU Case Cover for iPhone 7 Plus / 8 Plus (Pink)",
+          "brand": "J.west",
+          "color": "Pink",
+          "bullet": "Compatible with iPhone 7 Plus & 8 Plus 5.5inch, NOT COMPATIBLE iPhone (4.7 inch)\nUltra-thin & Ultra-light: The ultra sim fit protective iPhone Xs Max case, You will feel nothing on your phone, But it did keep the protection of iPhone and give you the excellent grip\nProtect your phone from scratches, bumps and other daily damage\nMaterial: The case is made from Flexible Thermoplastic Polyurethane (TPU) and IMD (In-Mould-Decoration) Technology. Make the Print Vivid and Never Fade\nFits perfectly with iPhone 7 Plus & 8 Plus with precise cutouts for all buttons and ports, this case covers the whole bottom of the phone, give your device a full body around protection",
+          "description": "<b> iPhone 8 Plus Case, iPhone 7 Plus Case, J.west IMD Design Bumper Slim TPU Soft Rubber Cover Anti-Scratch Thin Back Protective Phone Case for iPhone 7 Plus / 8 Plus <br> </b> - Allowing full access to touchscreen, camera, buttons, and ports. Conveniently to access and remove. <br> - Material: Soft Silicone TPU Rubber Silicone. <br> - Protecting your device from scratches, dust, shock and fingerprint. <br> - Perfect cutouts allow you to maximize the functionality of your device. <br> - High Quality Material to use for a longer time,100% Brand New with High Quality. <br> <br> Package: <br> 1x IMD Soft case for iPhone 7 Plus / 8 Plus <br> <br> <br> Note: Accessory only, phone not included",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 1545,
+        "score": 0.551242542017579,
+        "payload": {
+          "product_id": "B07XG6Y847",
+          "product_title": "AirPods Case, Full Protective Silicone AirPods Accessories Cover Compatible with Apple AirPods 1&2 Wireless and Wired Charging Case(Front LED Visible),Sea",
+          "brand": "SATLITOG",
+          "color": "Sea",
+          "bullet": "100% SATISFACTION GUARANTEE:We promise to bring the best quality AirPods case to our customer,If you are not satisfied with our products,you can get returns and money back within 12 months.\nHIGH PREMIUM SILICONE:SATLITOG AirPods case is made of food grade silicone material, which is different from other ordinary silicone case. Even if it is used for a long time, it is still comfortable and does not age.\n360°FULL PROTECTIVE:SATLITOG AirPods case use the latest one-piece molding process and micro-matte technology on the surface, leaving no fingerprints,anti-fall and 100% dust-proof,which can be washed quickly.\nPERFECT FOR YOUR AIRPODS:The newly upgraded fitting technology, without gaps, and the bottom dust plug design, which is a wonderful design that is more convenient for your life,whether you are traveling or in sports.\nWHAT DO YOU GET:A cost-effective luxury package,you will get:1xAirPods case 1x Carabiner(NOT INCLUDE AIRPODS)",
+          "description": "<br><br><b>Key features:</b> <br>1.HIGH PREMIUM SILICONE:SATLITOG Airpods case is made of food grade silicone material, which is different from other ordinary silicone case. Even if it is used for a long time, it is still comfortable and does not age. <br>2.360°FULL PROTECTIVE:Our Airpods case use the latest one-piece molding process and micro-matte technology on the surface, leaving no fingerprints,anti-fall and 100% dust-proof,which can be washed quickly. <br>3.PERFECT FOR YOUR AIRPODS:The newly upgraded fitting technology, without gaps, and the bottom dust plug design, which is a wonderful design that is more convenient for your life, whether you are traveling or in sports. <br><br><b>Package include:</b> <br>1xAirpods case<br> 1xCarabiner <br>(Not include AirPods)",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 1533,
+        "score": 0.5450805269250912,
+        "payload": {
+          "product_id": "B07P868ZQP",
+          "product_title": "AirPods Case,SATLITOG Protective Silicone Cover Compatible with Apple AirPods 2 and 1(Red)",
+          "brand": "SATLITOG",
+          "color": "Red",
+          "bullet": "100% SATISFACTION GUARANTEE:We promise to bring the best quality AirPods case to our customer,If you are not satisfied with our products,you can get returns and money back within 12 months.\nHIGH PREMIUM SILICONE:Airpods case is made of food grade silicone material, which is different from other ordinary silicone case. Even if it is used for a long time, it is still comfortable and does not age.\n360°FULL PROTECTIVE:Airpods case use the latest one-piece molding process and micro-matte technology on the surface, leaving no fingerprints,anti-fall and 100% dust-proof,which can be washed quickly.\nPERFECT FOR YOUR AIRPODS:The newly upgraded fitting technology, without gaps, and the bottom dust plug design, which is a wonderful design that is more convenient for your life, whether you are traveling or in sports.\nWHAT DO YOU GET:A cost-effective luxury package,you will get:1xAirpods case 1x Carabiner(NOT INCLUDE AIRPODS)",
+          "description": "<br><br><b>No worry after sales in TASO Pro</b> <br>-Only after purchasing our products, you will enjoy up to <b>12 months</b> of after-sales protection, unconditional returns and full refunds. <br><br><b>Key features:</b> <br>1.HIGH PREMIUM SILICONE:TASO Pro Airpods case is made of food grade silicone material, which is different from other ordinary silicone case. Even if it is used for a long time, it is still comfortable and does not age. <br>2.360°FULL PROTECTIVE:Our Airpods case use the latest one-piece molding process and micro-matte technology on the surface, leaving no fingerprints,anti-fall and 100% dust-proof,which can be washed quickly. <br>3.PERFECT FOR YOUR AIRPODS:The newly upgraded fitting technology, without gaps, and the bottom dust plug design, which is a wonderful design that is more convenient for your life, whether you are traveling or in sports. <br><br><b>Package include:</b> <br>1xAirpods case<br>1xCarabiner <br>(Not include AirPods)",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 2506,
+        "score": 0.5424912437341192,
+        "payload": {
+          "product_id": "B075R8Y2FZ",
+          "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+          "brand": "TORRAS",
+          "color": "Clear Back&Black Frame",
+          "bullet": "⭐[Flawless Clear with Slim Profile] Compatible for iPhone 7 Plus and iPhone 8 Plus(5.5\"), the transparent back fully showcases the beautiful color of your new phone without obscure, fit snugly and add zero bulk\n⭐[100% Long-lasting Clarity] The iPhone 7 Plus clear case is made of high quality Germany imported silicone material to ensure non-yellow durability, the clear back shows NO ripple marks(wet look) due to advanced Mirco-dot technology, your phone always look clean and clear\n⭐[Effective Shockproof Protection] With the tested shock-aborption technology, the iPhone 8 plus clear case use cushioned air corner to absorb most of impact when phone drops, greatly reduce the chance of breaking phone, raised lips keep camera and screen safe\n⭐[Materials Care for Your Health] This phone case for iPhone 7plus/8plus adopts premium DE odor-free Bayer TPU material, not only for protecting your phone but health from the inferior, especially you're using phone everyday\n⭐[Non-slip Grip] Rubberized bumper provides nice grip and all buttons are easy to access, the phone case remains thin fit design and it's soft to install and remove, also protect your phone from scratch and dust",
+          "description": "<b>Some Questions&Answer that may help you：</b> <p><b><i>Q1: How this case compatible with iphone 7 plus and iPhone 8 plus at the same time? are they same size?</i></b><p> Yes, both of them are 5.5 inches and this case is seamlessly fit with them. It has all the cutouts you need, and pronounced button covers that are always easy to find and that feel responsive. <p><b><i>Q2: Is it easy to yellow?</i></b><p> No, the case adopts Germany imported TPU material and coating helps prevent the case from yellowing over time, you phone will always keep new, clean and stunning. <p><b><i>Q3: Does the front screen is protected in case my phone falls face to the ground?</i></b><p> Of course. There are raised lips around the front screen and camera to prevent it from touching anything when placed face down. Plus, the case using X-SHOCK patented technology which acts as a great impact absorber for drops and falls. <p><b><i>Q4: How the grip of the case?</i></b><p> This crystal clear case is made of flexible TPU material to offer comfortable grip, unlike hard shell, it has 'soft touch' to enhance the grip when using phone. <p><b><i>Q5: Can I still insert a magnet inside the case and will it fit or make it bulky at the back?</i></b><p> Yes, the soft TPU iPhone 8 plus case is flexible, there is no problem if you put a metal sheet between the case and the phone to use your magnetic car mount. <p><b><i>Q6: Does this case work with wireless charger?</i></b><p> Yes, you don't need to take the case off when using wireless charger.",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 9633,
+        "score": 0.5357934124849539,
+        "payload": {
+          "product_id": "B07DBXZZN3",
+          "product_title": "Anker Wireless Charger, 313 Wireless Charger (Stand), Qi-Certified for iPhone 12, 12 mini, 12 Pro Max, SE, 11, 11 Pro, 11 Pro Max, XR, XS Max, 10W Fast-Charging Galaxy S20, S10 (No AC Adapter)",
+          "brand": "Anker",
+          "color": "Black",
+          "bullet": "The Anker Advantage: Join the 55+ million powered by our leading technology\nA Galaxy of Speed: A high-efficiency chipset provides 10W high-speed charging for Samsung Galaxy. iPhones get a boosted 5W charge at 10% faster than other wireless chargers\nFlip It: Charge in landscape orientation while watching videos or portrait mode for messaging and facial recognition\nCase Friendly: Don't fumble with your phone case. PowerWave charges directly through protective cases. Rubber/plastic/TPU cases less than 5 mm thick only. Magnetic and metal attachments or cards will prevent charging\nWhat You Get: Anker 313 Wireless Charger (Stand) / PowerWave Stand, 4 ft Micro USB Cable, welcome guide, worry-free 18-month warranty, and friendly customer service",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3190,
+        "score": 0.5310066978060493,
+        "payload": {
+          "product_id": "B07BDJ52BF",
+          "product_title": "YOUMAKER Case for iPhone 8 Plus & iPhone 7 Plus, Full Body with Built-in Screen Protector Heavy Duty Protection Shockproof Slim Fit Cover for Apple iPhone 8 Plus 5.5 Inch - Blue",
+          "brand": "YOUMAKER",
+          "color": "Blue",
+          "bullet": "For iPhone 8+ Plus Case & iPhone 7+ Plus Case: Compatible with iPhone 8 Plus (2017) & iPhone 7 Plus (2016) 5.5 inch, not fit for other phone device\nFor Phone Case iPhone 8+ Plus: Premium materials provide great texture while maintaining shockproof functionality\nFor iPhone 8plus Phone Case: Front cover is coming with a built-in screen protector\nCase for iPhone 8 Plus: Vivid metallic painting bloom aestheticism of iPhone 8 Plus\nFor iPhone Case 8 Plus: Lightweight and accurate ports design offers improved functionality",
+          "description": "<b>YOUMAKER, Your Wise Maker</b><br>Functionality, style, and quality, YOUMAKER is committed to bringing the most comprehensive user experience with the most dedicated passion. Our tablet and cell phone cases are proved to be one of the most popular digital device partners with the best affordability by the market. YOUMAKER is never going to hesitate with improvisation and innovation and always consider your concerns at the first place. We are pleasant to let the products do the talking and grateful to serve our dearest customers as always.<br>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3193,
+        "score": 0.5282302472156191,
+        "payload": {
+          "product_id": "B01MCRI209",
+          "product_title": "LONTECT for iPhone 7 Plus Case Hybrid Heavy Duty Shockproof Full-Body Protective Case with Dual Layer [Hard PC+ Soft Silicone] Impact Protection for Apple iPhone 7 Plus - Black",
+          "brand": "LONTECT",
+          "color": "Black",
+          "bullet": "Specially designed for Apple iPhone 7 Plus with 5.5 inches display, please kindly attention that this case without a built-in screen protector\n3in1 Design: Plastic Back Cover + Plastic Bumper + TPU inner frame Maximum Protect Your phone from Drop and Scratch Protection\nSilicone case provide full corner drop protection and PC case protects case from scratch and fingerprint\nFull degree of protection: covers all four corners and includes raised edges and a PC&silicon lip to keep the screen from scratching or touching the ground\nPrecise cut and design; Easy access to all ports, sensors, speakers, cameras and all features",
+          "description": "This 3-layer case is made of hard pc+ soft silicone. A soft silicone inner case tightly grips to your phone while absorbing shocks and bumps. Simple Snap-On design polycarbonate hard-shell case perfectly secure your device and easy access to all buttons, sensors, and ports. Package: 1x hybrid case for apple iPhone 7 Plus. Please note: Accessory only, phone not included how to install? 1.Put your phone inside the silicone layer case. 2.Put the silicone layer case into the back cover 3.Snap the plastic bumper on the silicone back cover.",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3182,
+        "score": 0.5276054571158358,
+        "payload": {
+          "product_id": "B07TB7C24Z",
+          "product_title": "NEWDERY Battery Case for iPhone 6 Plus, 6s Plus, 7 Plus, 8 Plus, 5000mAh Charging Case Extended Battery Pack Protective Charger Case for iPhone 7 Plus 8 Plus 5.5 inches",
+          "brand": "NEWDERY",
+          "color": "Black",
+          "bullet": "【 COMPATIBILITY】: NEWDERY Battery Case compatible with iPhone 6 Plus, 6s Plus, 7 Plus, 8 Plus (5.5 inches). You can power your extended case and iPhone simultaneously with original iPhone charging cable. NOT work on iPhone6/6s/ 7/8/SE. NOT support Wireless Charge.\n【ADD MORE 100% BATTERY LIFE】Built-in 5000Amh battery adds more than 100% battery life to your iPhone 7Plus/8Plus/6Plus/6sPlus. Say goodbye to low battery anxiety and awkward moments.\n【LISTEN, DATA-SYNC, CAR CHARGE】: Support for Ear Pods, AirPods and Bluetooth Headset for audio activities. What's more, NEWDERY Backup Charger Case allows you transfer data without remove the case. Also Compatible with Car Charge. NOT Support CarPlay.\n【360° PROTECT YOUR IPHONE】: NEWDERY smart charger case is not only a portable power bank, but also a protective case for cellphone from scratches and daily wear and tear. Raised bezels help you to protect the screen to some extent. And its advanced chips protect your smartphone from overheating, short-circuit and overcharging.\n【100% SATISFACTION GUARANTEED】: 12-month money back warranty ensures you are protected for the life of iPhone 7 Plus/8 Plus/6 Plus/6s Plus external battery cover. NOTICE: Following the instructions, be sure to install and remove the battery case as noted.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3194,
+        "score": 0.5211077892000539,
+        "payload": {
+          "product_id": "B01LYMRRTW",
+          "product_title": "Dimaka iPhone 7 Plus Case, iPhone 8 Plus Case for Girls, Vintage Pattern Case [Floral Cover] 2 Layer Parts Hybrid Cover for iPhone 7 Plus and iPhone 8 Plus (Obsession Camellia)",
+          "brand": "Dimaka",
+          "color": "white/Obsession Camellia",
+          "bullet": "Only Compatible with Apple iPhone 7 Plus (2016) and iPhone 8 Plus (2017), the big one\n[Double Coverage, Max Protection] - One soft full coverage [TPU] cushion interior case provides shock proof ability + One premium hard [PC] backcover protect your phone from sharp stab-like damage\n[Fashion and Function, Have both ] - One soft [TPU] layer is honeycomb designed, in order to loss the weight without reduce the protection + One hard [PC] layer is printed with different stylish pattern, gives specail uniqueness and personality to your cell phone\n[Edge Saver] - The front side of soft [TPU] has a raised Lip Rim that gives extra protection for screen, 100% screen safe if work with a good quality tempered glass\n[Easy Use] designed to be easily accessible and comfortable to use raised a complete protection for edges, construct with enclosed buttons to prevents holes from dust and lengthen the buttons lifespan (volume and charging ports might not compatible for non-apple accessories); Snug Fit, not bulky, easy to put it on and detach",
+          "description": "<b>Dimaka</b> is <b>legitimate US Trademark</b> . <br> Dimaka Direct is the only Trusted Seller on Amazon. <br> <br> <b>Design to Fits All</b> <br> One Dimaka Hybrid Case = One Ink Print Pattern Covre + Full Corner Covered/Rounded Edges TPU Bumper. Designed to work with all models of the iPhone 7 Plus and iPhone 8 Plus. Soft inner TPU and hard Polycarbonate outer shell dual layer case offers excellent shock absorption and abrasion resistance while maintaining a thin form factor and providing an extraordinary looking <br> <br> <b>Quality Soft TPU and Glossy Printed Cover </b> <br> Solid TPU casing couples with a durable, high-grade TPU Inner case provides comprehensive protection; Printed Pattern Cover gives outstanding grabbing Feel for your iPhone 7 Plus. We understand your love towards the most precious iPhone. And we are equally passionate to build cases for them to extend your care towards them. Outer PC Shell is made by premium plastic with outstanding artwork on it. Every pattern is a high resolution image choosen by professionals. Wide variety of trendy patterns is available for every gender and generation. <br> <br> <b>Trusted Protection </b> <br> Featuring all-corner protection, sides and a raised TPU lip to protect the screen. The Dimaka print pattern hybrid case is made to protect against life's not-so-expected moments for your iphone 7 Plus/ 8 Plus.",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3192,
+        "score": 0.5194567444969511,
+        "payload": {
+          "product_id": "B06WVFM7MV",
+          "product_title": "Crave iPhone 8 Plus Case, iPhone 7 Plus Case, Dual Guard Protection Series Case for Apple iPhone 8/7 Plus (5.5 Inch) - Slate",
+          "brand": "Crave",
+          "color": "Slate",
+          "bullet": "ADVANCED DUAL LAYER PROTECTION: The Crave Dual Guard Apple iPhone 8 / 7 Plus Case is designed with dual layer technology that protects your cellphone from drops and shocks with a layer of high-grade polycarbonate (PC) and one of thermo polyurethane (TPU).\nSLIM, COMPACT FIT: Protecting your phone doesn’t mean having to add unnecessary bulk to your pocket or purse. Our iPhone 8 / 7 Plus Case is slim and lightweight, while still providing superior phone protection and control.\nENHANCED RUBBER PROTECTION: We designed the Crave Dual Guard to not only be more durable than your average iPhone case, but to also give your fingers and hands more tactile control while making calls, texting or reading the news.\nIMPROVED PERIPHERAL ACCESS: Whether you choose the iPhone 7 Case or 7 Plus Case, you’ll still be able to easily access the headphone port, power button, volume control and both front and rear-facing cameras.",
+          "description": "<p><b> The perfect balance of protection and style for your phone begins with the Crave Dual Guard. </b></p> <p>Keeping your phone in perfectly working order can be difficult when you have a habit of dropping your phone or letting your kids play with it at dinner. Either way, you’re just asking to use the protection plan and get a refurbished phone in its place. That’s why you need to keep it from ever getting that far with ultimate protection from the <b>Crave Dual Guard Apple iPhone Case</b> designed for the iPhone 7 Plus and 8 Plus.</p> <p>Sporting a compact, dual layer design that offers both, polycarbonate and thermos polyurethane protection, the Crave Dual Guard is the best iPhone case for protecting your phone against drops, shock damage, scratches, dirt, dust and every day life. So get the iPhone Case that matches your needs and enjoy premium TPU durability without sacrificing function, style or size. </p> <p><b>Product Features: </b></p> <ul> <li> Dual Layer TPU/PC Protection </li> <li> Improved Shock Absorption </li> <li> Scratch Resistance </li> <li> Increased Crave Grip Control </li><li> Improved Peripheral Accessibility </li> </ul> <p><b>To receive a lifetime warranty, items must be purchased through Crave USA or Value Gadgets, as they are authorized sellers. All other sellers offer counterfeit goods with no warranty.</b></p> <p><b>Click “Add to Cart” now to get a premium iPhone 8 / 7 Plus case from Crave.</b></p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 2445,
+        "score": 0.515391179063992,
+        "payload": {
+          "product_id": "B08XQ41Z1H",
+          "product_title": "WZK Colorful 6 Pack iPhone Charger, 2.9/2.9/6/6/10/10 FT [Apple MFi Certified] Lightning Cable Compatible iPhone12 11 Pro Max XR XS X More Series",
+          "brand": "WZK",
+          "color": "Colorful",
+          "bullet": "High-quality Raw Materials: multiple copper wires constitute the input to ensure peak current, nylon protection enhances stress points, and multiple folds are still durable.\nIf you have any questions about the product, please contact us immediately and we will answer you within 24 hours.\nConvenient to Charging: Fits perfectly to your charging port, no need to remove the phone case, solve tedious troubles, and charge when you want to charge all the time.\nMultiple Enjoyment: Compatible with iPhone 12/11 series/8/7/6/5/Plus series/iPad series, suitable for all iOS versions.\nData Transmission: Built-in four-core copper coins enhance the charging and data transmission speed of iphone products, and the transmission speed is up to 480 mb/s.",
+          "description": "<p><b>Brand:</b> WZK</p> <p><b>Size: </b>2.9/2.9/6/6/10/10 FT</p> <p><b>Convenience</b></p> <p>Fit to your charging port, no need to take off the phone case, solve the cumbersome trouble, when you want to always charge when charging.</p> <p>Various sizes are easy to carry, suitable for various venues, office, room, sofa, travel and so on can be charged at any time.</p> <p><b>Charging Swiftly and Transmitting Quickly </b></p> <p>With the connection of our charging cords, your device can be fully charged in just few hours by your charger or computer. To save your precious time is our ultimate goal.</p> <p>The remarkable quality of our charging cable is fortified by its durable nylon and double-braided layer. Since the cord has shown its outstanding performance in our bending test, you do not have to worry about its times of bending.</p> <p><b>☏ Service: </b></p>Our friendly and reliable customer service will respond to you within 24 hours ! you can purchase with confidence,and every sale includes a 180-day Service to prove the importance we set on quality.</p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3184,
+        "score": 0.5144411670252262,
+        "payload": {
+          "product_id": "B07MNW6Y9C",
+          "product_title": "QLTYPRI iPhone 7 Plus 8 Plus Case, Premium PU Leather Cover TPU Bumper with Card Holder Kickstand Hidden Magnetic Adsorption Shockproof Flip Wallet Case for iPhone 7 Plus 8 Plus - Blue",
+          "brand": "QLTYPRI",
+          "color": "Blue",
+          "bullet": "COMPATIBLE MODEL - Specially designed for iPhone 7 Plus/8 Plus (5.5 inch). Please choose the right size of your phone before purchase, pictures are only for reference.\nPREMIUM MATERIALS - Made from high quality PU leather and soft TPU inner shell, providing a high quality experience and comfortable touch feeling. Reinforced stitching and 100% handmade craftsmanship makes it even more durable and shockproof.\n360 DEGREE PROTECTION - Covers all sides and corners of your phone, absorbing the impact of the falling perfectly. With Hidden Magnetic Adsorption the case closes securely to protect the screen from scratching or other damage.\nMULTI FUNCTION - The wallet case with light, thin and classic Design includes 2 Card Holder, 1 clear ID / Family Photo Windows and 1 cash pocket that you can carry around your ID, credit cards and cash. Stand function perfects for video chatting and movie watching\nPRECISE CUT-OUTS - Precise cut out for all features, speaker, charging port and camera. The case does not impede the use of any of the function that you don't need to remove it when using your phone.",
+          "description": "<p><b>Design</b></p> <p>- With a simple color designing looks retro and vintage, which also makes your phone classic and stylish. </p> <p>- Precise cut out, better protect your phone from dust, scratches, bumps and other daily damages. </p> <p>- The leather case with 3 card slots and 1 cash pocket is convenient for you to put your card or cash in. One of the card slot is transparent that you can put in a photo. </p> <p>- This durable case with hidden magnetic adsorption designing provides a secure protection to your cellphone, which assures that your phone won't drop from the case. </p> <p><b>Material</b></p> <p>- This case is made from durable PU leather and soft TPU inner shell, providing a full-body protection, effectively protects your cell phone against scratches, damage, dust and dirt. Easy to install and remove</p> <p><b>Package Include</b></p> <p>- 1 x Phone case</p> <p><i><b>A nice gift for men, women, friends and yourself!</b></i></p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3183,
+        "score": 0.5134781372383999,
+        "payload": {
+          "product_id": "B07QDXRY1V",
+          "product_title": "kwmobile Crossbody Case Compatible with Apple iPhone 7 Plus / 8 Plus - Case Clear TPU Phone Cover w/Lanyard Cord Strap - Transparent/Black",
+          "brand": "kwmobile",
+          "color": "transparent / black",
+          "bullet": "COMPATIBILITY: Compatible with Apple iPhone 7 Plus / 8 Plus\nCONVENIENT STRAP: Wear this lanyard case around your neck or crossbody so your phone is always safely with you\nTRANSPARENT TPU: The case is made of soft, protective plastic to guard your phone from bumps and scratches\nHANGS STRAIGHT: With two connection points on the case, it's more stable than traditional lanyard straps\nNOTE: This cell phone case is not a toy; the long strap is a strangulation risk for young children",
+          "description": "kwmobile stands for modern, practical and affordable gadgets for smartphones, tablets and other electronic devices. We offer the perfect accessories for a variety of manufacturers' brands and models.<ul></ul><ul></ul><b>Details</b><ul></ul><ul><li>COMPATIBILITY: Compatible with Apple iPhone 7 Plus / 8 Plus</li><li>CONVENIENT STRAP: Wear this lanyard case around your neck or crossbody so your phone is always safely with you</li><li>TRANSPARENT TPU: The case is made of soft, protective plastic to guard your phone from bumps and scratches</li><li>HANGS STRAIGHT: With two connection points on the case, it's more stable than traditional lanyard straps</li><li>NOTE: This cell phone case is not a toy; the long strap is a strangulation risk for young children</li></ul><b>Scope of Delivery</b><ul></ul><ul><li>1x Neck Case Compatible with Apple iPhone 7 Plus / 8 Plus</li></ul>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3449,
+        "score": 0.5071787657887075,
+        "payload": {
+          "product_id": "B08P2DPKSQ",
+          "product_title": "NZND Case for Samsung Galaxy A71 5G with Built-in Screen Protector, (Not Fit A71 5G UW Verizon) Full-Body Protective Shockproof Bumper Cover, Impact Resist Durable Case -Flower Design Plum Blossom",
+          "brand": "NZND",
+          "color": "Plum Blossom",
+          "bullet": "【COMPATIBILITY】Compatible with Samsung Galaxy A71 (5G, 2020 Release Only). [Not Fit A71 5G UW Verizon]. Email us first if there is any problems.\n【BUILT-IN SCREEN PROTECTOR】 The built-in screen protector is scratch resistant, but does not affect the sensitive screen response function.\n【WIRELESS CHARGING COMPATIBLE】 The specially designed thin back cover ensures a normal wireless charging without the hassle of repeatedly removing and installing the phone case.\n【ALL-ROUND PROTECTION】TPU shock absorption and raised four surrounding corners protecting your cell phone so it will not be affected by a fall. Deep camera cutout protects the camera from scratches while preserving the complete flash function. 360 degree full-body rugged protection, Scratch resistant & Anti- falls provided by premium PC + TPU materials, reduce shock and provide ultimate protection for your Phone.\n【MONEY BACK GUARANTEE】Buy with confidence with our 7-Day Money Back Guarantee with No Questions Asked and 30-Day Warranty, (NZND Industries Inc) provides professional nationwide shipping and services. Your buying experience and satisfaction are protected and guaranteed with our professionalism.",
+          "description": "Full-Body All-Around Protection case with reinforced TPU rubberized bumper for maximum protection and special design. Contact us through message or contact us form through Amazon if you have any questions before buying.",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3185,
+        "score": 0.5064259363448176,
+        "payload": {
+          "product_id": "B07LB167FQ",
+          "product_title": "TopSZ Yellow Pikacu Case for iPhone 8 Plus/7 Plus 5.5\", Silicone 3D Cartoon Animal Cover,Kids Girls Teens Boys Animated Cool Fun Cute Kawaii Soft Rubber Funny Character Cases for iPhone 8Plus 7Plus",
+          "brand": "TopSZ",
+          "color": "iPhone 8 Plus/7 Plus 5.5\"",
+          "bullet": "❤Super Cute ❤The super cute pikachu animated design protective phone Shell will make your iPhone 7Plus / 8Plus 5.5\" look pretty and colorful, fashionable. You‘ll get highly of compliments from girls, women & children.\n❤2 Layer Protective Shockproof❤ This cute shockproof pika case was made form soft silicone TPU bumper with shock absorbing give your iPhone 7 Plus/ 8 Plus 5.5\" multifaceted protection.\n❤Protection of Screen and Camera❤ This Silicone character skin is soft and raised bezels lift screen,camera off flat surfaces. Specifically designed for your phone.\n❤Environmentally Friendly Materials❤ The case is so cartoon animated character and made from Flexible high quality organic silicone material. Good Material and Technology ensures that the printing is vivid and does not fade away.\nIf you have any questions, please feel free to contact us, we will reply you within 24 hours.",
+          "description": "<b> Feature: <br></b> 1.The iPhone 7 Plus / 8 Plus 5.5\" case is pretty, beautiful adorable cartoon style, which is perfect selection for yourself or your kids, girls or boys. this Protective phone shell would get lots of compliments for the case everywhere. <br> 2.The iPhone 7Plus / 8Plus 5.5\" case is soft silicone material. It is a little big, which is convenient to you install and carry, It's very shockproof as it's made from soft silicone,so you don't have to worry about phone broken when it drop to floor. <br> 3.The iPhone 7 Plus / 8 Plus 5.5\" case all cutouts and buttons are precisely designed to access all your device's features. <br> <br> <b> Seller Services: <br></b> If you find it the wrong size can be all refunds or free replacement at any time. <br> If you have any questions, we will try my vest to solve your issue at first time. <br> <br> <b> Package: <br></b> 1X3D Cartoon Cute Case <br>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3460,
+        "score": 0.5032286799623403,
+        "payload": {
+          "product_id": "B08GLPWPM8",
+          "product_title": "Galaxy A71 5G Case, for Samsung Galaxy A71 5G Case, Thybx [Drop Protection] Full Body Shock Dust Absorbing Grip Plastic Bumper TPU 3-Layers Durable Solid Phone Sturdy Hard Cases Cover [Wine Red]",
+          "brand": "Thybx",
+          "color": "Wine Red/Pink",
+          "bullet": "[Compatible Models] Thybx [Drop Protection] Series Case Compatible with Samsung Galaxy A71 5G (6.7 inch display) Perfectly Fit AT&T Sprint T-mobile Tracfone, MetroPCS, Virgin, Boost International unlocked Cricket U.S. Cellular Straight Talk All Carriers.\n[Full Body Protection] Combine Plastic + TPU 3 in 1 Heavy Duty Design, shock/ drop absorbing when your phone is dropping on the ground, Raised Lip For Screen Protection ,Avoid Your Phone's Screen Touch The Table Directly.[Screen Protector NOT included]\n[Easily Access] Full access to user interface, camera lens, headphone jack, speakerphone and microphone,port plug allow for easy access while keeping out dust and debris for your charge port.\n[Frame Grip] Ergonomic Grip Designed on Frame For a Secure Yet Comfortable Grip Of Phone.\n[Wireless Charging Available] Can do Wireless Charging with the case if your phone have wireless charging function.Please make sure your phone with the case at the right position on wireless charger.",
+          "description": "Features:<br> <br> 1.high quality case for Samsung Galaxy A71 5G<br> 2.Special 3-Piece combo design, back skin , Inner layer is make by rigid plastic. Outer make by soft TPU silicone rubber Material<br> 3.Perfect dress up kit for your cell phone<br> 4.Precision cut out for your buttons, ports, camera and flash.Full access to user interface, camera lens, headphone jack, speakerphone and microphone<br> 5.Easy, snap on/off installation<br> 6.Charging:Wirless Charging is available when the case on if your phone support wireless charging<br> 7.Material: Plastic PVC + TPU Silicone<br> 8.Compatible with: For Samsung Galaxy A71 5G all carriers<br> <br> <br> Package Includes:<br> 1 x Thybx Case <br>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3186,
+        "score": 0.4982203734835057,
+        "payload": {
+          "product_id": "B07KPX9MYK",
+          "product_title": "Ruky iPhone 7 Plus Case, iPhone 8 Plus Glitter Case, Gradient Quicksand Series Bling Liquid Floating TPU Bumper Cushion Women Girls Case for iPhone 6 Plus 6s Plus 7 Plus 8 Plus, Gradient Teal",
+          "brand": "Ruky",
+          "color": "Gradient Teal",
+          "bullet": "[Compatible with iPhone 6 Plus/6s Plus/7 Plus/8 Plus] This iPhone 6 Plus/6s Plus/7 Plus/8 Plus glitter liquid Case with precise cutouts for all buttons and ports. Supports wireless charging without taking off your phone case.\n[Beauty&Luxury Bling Glitter Liquid Case] This glitter liquid design not only make your iPhone 6 Plus/6s Plus/7 Plus/8 Plus beauty but also more interesting to play, the bling love heart sequins could flow freely inside and change its color with floating up and down, give your loved one a big smile on her face.\n[Shock Absorption TPU Bumper Cushion] Bling iPhone 6 Plus/6s Plus/7 Plus/8 Plus glitter case are made of premium flexible TPU material, bendable and Anti-slip silicone bumper with [Shock Reduction] Reinforced Corner design give your phone strong protective and more comfortable grip.\n[Leak-Worry-Free Design] Soft TPU cover is flexible and bendable from cracking preventing leakage, and the liquid in this case is white mineral oil, which has passed SGS testing, non-toxic and eco-friendly, don't harm your body.\n[Ruky Customer Service] We provide Lifetime Friendly Customer Service. Please feel free to contact with us if any problem or suggestions.",
+          "description": "<br><b> Ruky Gradient Quicksand Series -- iPhone 6 Plus/6s Plus/7 Plus/8 Plus Glitter Liquid Phone Case for Girls Women</b><br> <br> 1.Combination of Glitter Liquid Design and hanging dying technology, Fashion and shiny appearance make your iPhone 6 Plus/6s Plus/7 Plus/8 Plus more attractive and fun to play with.<br> <br> 2.Slim design and perfect fit that adds minimum bulk to your iPhone 6 Plus/6s Plus/7 Plus/8 Plus. The Ruky shining case will give you a sense of comfortable and make your phone more fashionable at the same time.<br> <br>3.Precisely cutouts for speakers,charging ports,camera and buttons. Perfect dressing-up kit for your iPhone 6 Plus/6s Plus/7 Plus/8 Plus. <br> <br>4.Flowing liquid case with bling sequins shiny glitters can attract your friends attention, the glitters and sequins could flow freely inside your case, funny to play. <br> <br>5.The material of this case is safe, non-toxic and eco-friendly, it pass the SGS Testing and it is not harmful to you. <br> <br><b> 6.You will get:</b><br> <br> 1 x 6 Plus/6s Plus/7 Plus/8 Plus Glitter Case",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3195,
+        "score": 0.4974316945609719,
+        "payload": {
+          "product_id": "B07KMCK7F2",
+          "product_title": "Battery Case for iPhone 8 Plus/7 Plus/6s Plus/6 Plus, 8000mAh Ultra-Slim Portable Charger Case Rechargeable Battery Charging Case Compatible with iPhone 6 Plus/6s Plus/7 Plus/8 Plus (5.5 inch)-Black",
+          "brand": "SNSOU",
+          "color": "Black",
+          "bullet": "☀Extend 240%+ Battery Life To Your Phone: 10000 mAh extra battery power offers you 55 hours music time, 22 hours phone talk, 12 hours video time, 18 hours website browsing. Zero chance to face awkward moment. No need to worry about missing an important call. (NOTE: NOT SUPPORTED WIRELESS CHARGING)\n☀Rubberized Design Fits Your Hand: Raised rubber bezel surrounding the phone's screen gives your iPhone maximum protection, avoids from scratching, bumping. In addition, with precise camera and audio hole dimension, do not worry about blocking the camera hole and affect the quality of music play.(headphones Compatible)\n☀Simple Installation & LED Indicator Lights: All-in-One charging case makes installation and carry much easier and safer. Only need to slide your phone into the bottom of case tightly, long pressing for 3 seconds to start charging. Besides, it's convenience to track how muh power left through clicking back button. (0%-25%-50%-100%)\n☀Advanced Sync Tech & No Extra Spending On Cables: SNSOU iPhone battery case is compatible with all iPhone original charging cables(5V 1A) and headphones. You can sync to your MacBook, PC or laptop without removing the battery case. One iPhone original charging cable fulfills sync & charge, no more spending.\n☀100% Satisfaction Guarantee: If you met any problems during using our battery case, contacts us firstly. We will offer effective and helpful technical support to you. You also have 12 months money back warranty. Start your Risk-free purchase by clicking Add to Cart button.",
+          "description": "<b>Important Note:</b><br> ONLY compatible with iPhone 8 Plus/7 Plus/6s Plus/6 Plus (5.5 inch)<br> <br> Not compatible with iPhone 8/7/6s/6.<br> <br> Wireless charging is NOT supported<br> <br> This case is not designed to provide screen protection.<br> <br> This battery case is not automatic, press the back power button for 3 seconds to start charging.<br> <br> Not supported Car Charger, high Voltage or Quick Charge deployed adapters.<br> <br> Please use your phone original charging cable and wall adapter (5V/1A only) to charge the battery case.<br> <br> <b>Headphone compatible</b><br> ●iPhone lighting headphone<br> ●Apple AirPods<br> ●Other bluetooth headset<br> <br> <b>Sync &Charging</b><br> ●Advanced Sync-through Technology<br> ●Support Lightning Cable<br> ●Full Support with iOS versions<br> <br> <b>Max protection</b><br> ●Unique raised bezel design<br> ●It is hard to break off the top part, which is made of rubber improved material.<br> ●Full Edge Protection,Full protection to corners and sides, against from drops and impacts.<br> <br> <b>Package Include:</b><br> 1 x 10000mAh Battery Case for iPhone 8 Plus/7 Plus/6s Plus/6 Plus<br> 1 x User Manual<br> [Not included Cable ]<br> <br> <b>Warnings For Optimal & Safe Usage</b><br> 1.Batteries are sensitive and should not be left in the sun. <br> 2.You had better use your original stock cable or a third-party-certified lightning cable for charging the battery case.<br> 3.Please do not wiggle the lightning port when you plug or unplug the cable. <br> <br>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3187,
+        "score": 0.4950501381487983,
+        "payload": {
+          "product_id": "B087JPY57L",
+          "product_title": "Huakay iPhone 7 Plus Waterproof Case, iPhone 8 Plus Waterproof Case Full Body Shockproof Sandproof Dirtproof IP68 Underwater Outdoor Waterproof Case for iPhone 7plus/8 Plus(Black/Clear)",
+          "brand": "Huakay",
+          "color": "Black/Clear",
+          "bullet": "√【IP68 Waterproof】: Compatible with iPhone 7 plus and iPhone 8 plus. Fully sealed body designed to be waterproof for any underwater activities and support taking photos and videos underwater, can submerged underwater for 6.6ft/1 hour, perfect suit for outdoor water sports and daily use.\n√【Full Body Protect】: A tight body with shock-absoption corner makes this case shockproof dustproof sandproof, protect your iPhone 7 plus /iPhone 8 plus in all weather conditions.\n√【Support All Functions】: iPhone remains good sound quality with case on when calling, listening music etc. clear back will not block wireless charging so you can charge your iphone wirelessly without removing the case.\n√【Slim & Light】: Comparably slimmer and lighter body make sure a easy handing and grip, not bluky design suit both for men and women.\n√【Safe Purchase】: Huakay provides 1 year warranty and 24/7 service, please review the user manual to ensure correct installation to make sure the case fully sealed. Contact us first if there's any problems.",
+          "description": "<p> Huakay Full Body Shockproof Sandproof Dirtproof IP68 Underwater Outdoor Waterproof Case for iPhone 7 plus/8 plus(Black/Clear)<br></p><p><b>*Key Outstanding Features</b></p><p>1.2020 new Design IP68 standard waterproof case, sandproof/shockproof/snowproof/dustproof.</p><p>2. Clear back shows original iPhone Colors, also not block the wireless charging feature without removing this case.</p><p>3.Case built-in scratch-resistant screen protector with high touch sensitivity. Can use the camera well and shoot good-looking photos and videos in high definition.</p><p>4.Precise shape for iPhone 7 plus/iPhone 8 plus, all buttons and controls such as front camera, camera, power button, volume button and charging jack, works great without any problems.</p><p><b>*How To Install</b></p><p>Step 1: Place the phone in the case, then press the mute button to fit the iPhone mute button, then install the case from the silent side and make sure it is fully sealed before loading it into the phone screen.</p><p>Step 2: Connect the back of the phone case to the back of the iPhone. The camera window must align with and hold the iPhone camera.</p><p><b>*Huakay Warm Note</b></p><p>1.Before inserting the phone, follow the user's manual for a waterproof test - test the water resistance with a paper towel. Make sure all holes and seams are sealed.</p><p>2.In order to make the phone shell waterproof better, the effect of the volume may not be as good as expected, but it will not affect the use.</p><p>*Huakay Warranty</p><p>Huakay Commit to offer best aftersales service, We provide you a one-year warranty to ensure you have confidence in buying Huakay products. If you have any questions about the product, please feel free to contact us.</p><p><b>*Package Included</b></p><p>1* Waterproof Case for iPhone 7 plus/ iPhone 8 plus</p><p>1* Cleaning Cloth </p><p>1* Lanyard </p><p>1* User Manual</p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 4995,
+        "score": 0.4909431266561239,
+        "payload": {
+          "product_id": "B094D9RZVX",
+          "product_title": "iPhone Fast Charger Cable, 【Apple MFi Certified】iPhone Charging Cord 2-Pack 4.9FT/1.5M USB Type C to Lightning Cable for iPhone 12/12 PRO/Max/11/11Pro/XS/Max/XR/X/8/8Plus iPad/iPad Mini",
+          "brand": "Clugbot",
+          "color": "",
+          "bullet": "【Apple MFi Certified Lightning Cable】 With the Apple MFi Chip, the USB-C to lightning cable cord equips automatic chip recognition function. The Apple MFi Certification ensures 100% flawless. compatibility with Apple devices. No more trigger warning messages.\n【Wide Compatibility】USB-C to Lightning cable needs to work with the USB-C wall adapter to achieve fast charging, compatible with iPhone 12/12 Mini/12 Pro/ 12 Pro Max/ 11/ 11 Pro/ 11 Pro Max/ iPhone XS / XS Max /iPhone X/ XR/ iPhone 10/ iPhone 8 / 8 Plus/ iPhone 7 / 7 Plus/ iPhone 6/ 6s / 6 Plus /6s Plus/ iPhone 5s / 5c / 5 / SE, iPad, iPod.\n【Safe Fast Charging and Data Transfer】The data transfer rates up to 480Mbps. Fast transfer movies, music, and more between your USB-C equipped Mac and Lightning-enabled iPhone, iPad, and iPod.\n【Premium& Durable】4.9 Ft/1.5m iPhone charging cable to meet all your charging need, built-in overvoltage protection and is tested for up 15,000 bends, strict quality testing ensure your Apple devices are charged safely.The USB-C power adapter cable can quickly charge your device, the charging speed is increased by 60%.\n【What You Get】- 2 x USB C to Lightning Cable（4.9 Ft/1.5m ）. If you have any questions, please feel free to contact us.",
+          "description": "2CABLE",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3180,
+        "score": 0.4909366161349985,
+        "payload": {
+          "product_id": "B08H84T4V3",
+          "product_title": "Battery Case for iPhone 8 Plus/7 Plus,U-good Ultra Slim/Lightweight 4200mAh Portable Charging Case Rechargeable Charger Case for iPhone 8 Plus/7 Plus(5.5 inch) Extended Battery Pack (Black)",
+          "brand": "U-good",
+          "color": "Black",
+          "bullet": "➤ 【Important Notice】: This battery charging case ONLY fit iPhone 7 Plus/8 Plus(5.5 inch). Come with a screen protector.Long-press its back power button 2 seconds to Start/Stop charging; Short-press once to check case’s battery level ONLY(Won’t charge) through the back 4 LED battery level lights. Support iPhone charging cable.\n➤ 【Add 100% Extra Battery Life】: Built-in 4200mAh thin but powerful Class A Li-polymer battery cell,this iPhone 7 Plus/8 Plus extended battery case double your iPhone’s battery life,never worry your iPhone run out of battery,a Must have for playing mobile game,travelling,camping,business trip and other indoor/outdoor activities.\n➤ 【True Ultra Slim,Lightweight,Support Headphone】:Thickness 14.4mm,weighs 95g only,maybe the Slimmest & Lightest iphone 7 Plus/8 Plus charging case on the market,NOT bulky!Support wired headphone,Airpods and Bluetooth headphone,charge and listen to music simultaneously. When you plug iPhone charging cable into this charging case with phone inside,it will charge Phone first until fully charged,then begin to charge the battery case.\n➤ 【Charging Safely,Max Protection,SYNC】: Ugood Battery case uses premium polymer batteries(UL2056,UN38.3 certificated),hard plastic housing and smart chips to ensure safe charging,prevent your iPhone from short-circuiting, overheating and over-charging/discharging. Hard-shell design and a free glass screen protector can max protect your iPhone from daily scratch. SYNC your iPhone to Macbook/PC/Laptop without removing this case charger.\n➤ 【What you Get】: 1 x Battery case for iPhone 7 Plus/8 Plus, 1 x Glass screen protector, 1 x Top cover, 1 x User Manual.",
+          "description": "<b>U-good True Ultra Slim/Lightweight Battery Case with a Glass screen protector, Charge&Protect your iPhone 7 Plus/8 Plus</b><br><br><b>How to use?</b> Remove case's top piece and slide in iphone to connect case’s bottom charger tightly,cover the top piece and Long press the back power button 2 seconds to Start /Stop charging; Short press power button once to check battery level Only(Won’t start charging).<br><br><b>Why You Choose Our Battery Case:</b><br> 1.►Endurable 4200mah battery, double battery life of your iPhone 7 Plus/8 Plus <br> 2.►Ultra Slim 14.4mm & Lightweight 3.2oz ,may be the slimmest/lightest on market),Not bulky!<br> 3.►Support iPhone wired headphone and Airpod,just plug in your headphone to Enjoy music/Make a call.<br> 4.►Safe Charging. Built-in smart chipset to prevent short circuit and over-charge.<br> 5.►Heavy duty protection level,Hard-shell design max protect your iphone from scratch and bump.<br> 6.►Charge and SYNC iPhone to PC,Macbook or Laptop at same time through iphone charging cable.<br> 7.►Equipped with 4 LED lights to check power level by short-press once the power button<br> 8.►Full Support with any iOS versions and all future updates. No “chin” design,Not bulky like the others.<br><br><b> NOT Support:</b>Wireless charging / CarPlay / Power splitter dongle / High voltage or Quick charge adapters<br><br><b>【Important Note】</b><br>1. We recommend that you use original iPhone charger/cord to charge this battery case<br> 2.Please don't use the case in bad/wet weather long time,charging malfunction may happen<br>3.If it doesn't charge your phone or headphone doesn’t work with this battery case,please clean phone’s charging port dust,or send us email via amazon directly.<br><br> <b>What's in the Box :</b><br> 1x Battery Case for iPhone 7 Plus/8 Plus<br> 1x Glass screen protector(Gift)<br> 1x Top cover(Gift)<br> 1x User manual",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3188,
+        "score": 0.4897664658814442,
+        "payload": {
+          "product_id": "B07JBYNNFH",
+          "product_title": "Caka iPhone 7 Plus Case, iPhone 8 Plus Glitter Case for Women Girls Bling Flowing Floating Liquid Sparkle TPU Black Case for iPhone 6 Plus 6S Plus 7 Plus 8 Plus (5.5 inch) (Blue Purple)",
+          "brand": "Caka",
+          "color": "Multi-Colored",
+          "bullet": "[Compatible with iPhone 6Plus/6SPlus/7Plus 5.5 inch, will NOT fit iPhone 6/6S/7 4.7 inch.]The liquid is WHITE MINERAL OIL , which is harmless to our skin.\n[Made of high grade soft TPU material]: iPhone 7 Plus glitter case which is safe and protective, light weight which fits your phone perfectly.\n[You can access all buttons with the case]:perfect cutouts and slim design allow you to maximize the functionality of your iPhone 6Plus/6SPlus/7 Plus.\n[Liquid case for iPhone 6Plus/6SPlus/7 Plus]:liquid can move freely, just like the stars floating in the water, will make much fun to you and your friends or family.\n[Perfect as a gift for your daughter,granddaughter,girlfriend,wife,friends on her birthday or a holiday.she will love it.]",
+          "description": "<b>Package:</b><br> iPhone 7 Plus Glitter Case * 1<br> iPhone 7 Plus Screen Protector * 1<br><br> <b>Note:</b><br> 1.WILL NOT FIT iPhone 6/6S/7 (4.7 inch).<br> 2.Made of high grade soft TPU material,which is beautiful and protective.<br> 3.The Edge of this case is higher than the phone surface.<br> Keep your screen protected with front raised edges that protect your screen when placed face down and wraparound shock resistant bumpers that protect against sudden drops and falls.<br><br> <b>Compared with a Hard Glitter Case</b><br> <b>Advantage</b><br> 1.Easy to remove.<br> 2.Protect the screen.<br> 3.More lighter.<br><br> <b>Warranty:</b><br> 180 days Caka Guarantee Warranty with Amazon 30 days Full Refund Guarantee.Please feel free to contact us we will response in 24 huors.<br><br> <b>Let your iPhone looks more beautiful,excellent and attractive especially under light.You will be the focus of the crowd.Caka [Starry Night Series] Case- Hope you can love it. </b><br>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iPhone 12 case"
+      },
+      {
+        "id": 3446,
+        "score": 0.4877258435688114,
+        "payload": {
+          "product_id": "B094XYSR64",
+          "product_title": "Jeylly for Samsung Galaxy A71 5G UW (Verizon) Case [Not Fit A71 4G/5G], Full Body 2 in 1 Soft TPU Bumper Anti Scratch Non Slip Colorful Oil Painting Watercolor Protective Girls Case Cover, Blue/Purple",
+          "brand": "Jeylly",
+          "color": "Blue Purple",
+          "bullet": "[Compatibility]: Specially designed for Samsung Galaxy A71 5G UW Version 6.7 inch 2020. Not compatible with Samsung Galaxy A71, Samsung Galaxy A71 5G. The package comes with 2pack Tempered Glass Screen Protector and 2pack Camera Screen Protector.\n[Stylish & Slim Design]: Oil painting watercolor pattern adds beauty, elegance, personality to your mobile phone, stand out in a crowd. Bright colors match with chic pattern make your phone more attractive, vivd. The back panel is made of matte, which is more non slip, anti-yellow. Light weight design can be easily carried and slid in or out of pockets or bags.\n[360 Full Protection]: Made of flexible TPU and sturdy PC, this 2 in 1 case can be completely covered Samsung Galaxy A71 5G UW phone, protect your phone agaisnt accidental shocks, falls. The protecive phone case features 4 built-in corners airbags to withstand 8ft drop test and absorb impact.\nCamera & Screen Protection: 1.23mm raised bezels protects phone's camera from scratches, falls. Raised 1.25mm higher than screen against scratches or accidental drops when your phone is facing down. The tiny design adds extra comprehensive protection for Samsung Galaxy A71 5G UW.\n[Precise Cutouts & Wireless Charging]: Accurate cutouts easy to access all buttons, speaker, earphone, charging port, camera at the large cutouts. The slim design supports wireless charging and no need to take off the phone shell.",
+          "description": "<p><b>Color: Blue/Purple</b></p><p><b>Compatible Models:</b></p><p><i>SAMSUNG GALAXY A71 5G UW 6.7 INCH 2020</i></p><p>In order to provide better meet your demand and save your shopping time, our case is equipped Tempered Glass screen protector and camera lens protector.</p><p><b>Product Feature:</b></p><p><b>Watercolor Oil Painting Design: </b>Through the combination of multiple colors give the case more stylish, cute and vibrant.Oil painting texture makes phone more beautiful and eye-catching in a crowd. Watercolor design adds stylish color, perfect gifts for women girls.</p><p><b>Dual Layer Structer: </b>Front frame bumper adds another level of protection for Samsung Galaxy A71 5G UW and can protect your screen from scratches, bumps. Anti-scratch back cover protect your phone from srapes, cracks.</p><p><b>Screen and Camera Protection: </b>The raised lip to protect screen and camera, which can prevent your phone scratches and damage.</p><p><b>Wireless Charging: </b>Slim and lightweight design allows use wireless charging and not need to take off the case.</p><p><b>Worry-free Service: </b>We create a worry-free shopping experience for you. if you have any questions or concern, please contact us. We will reply you and provide satisfied solution. Let you have happy shopping experience.</p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3452,
+        "score": 0.48383087778665584,
+        "payload": {
+          "product_id": "B08MB4XN4M",
+          "product_title": "Banzn Case for Samsung Galaxy A71 5G, Premium Leather Slim Stylish Elegant Soft Grip Shockproof Anti-Scratch Protection Cover Cases for Samsung Galaxy A71 5G (6.7\") 2020 (Red)",
+          "brand": "Banzn",
+          "color": "Red",
+          "bullet": "Mobile phone shell designed for Samsung Galaxy A71 5G (6.7\") 2020 in classic retro business style is suitable for both men and women.It is constructed out of 3 premium material: high-end leather, soft TPU Bumper and sturdy internal PC matte shell, which enables a stylish, sophisticated appearance and luxury sense.(Not For Samsung Galaxy A71 4G (2020) and A71 5G (2020) UW versions)\nThe slim shape, soft frame and non-slip design of this phone case offers an excellent grip while preserving comfortable and perfect feel to the touch. The 1.0 mm thick elastic cushioning layer on the back has excellent impact resistance, also posses great comfort and soft hand feeling, providing the ideal protection to your cell phone.\nIn order to provide extra protection for the fragile camera and screen, we designed a raised lip of about 1.7mm around the camera and a 1.0mm high raised lip around the screen. Which also ensures all-round protection for your phone from scratches and unwanted filth.\nAll the cut-outs on this phone case are precisely designed and manufactured, which will not affect any function of the phone and allows for you to have easy access to your camera, speaker, side buttons while offering full protection. The matte surface finish of the inner case can quickly dissipate the heat generated by the cell phone when using.\n[30-day Money Back Guarantee]: BANZN phone case with 30-Day money back/ 365-day quality warranty, you will never lose your money",
+          "description": "<b>Product Features</b><br><br>● Banzn phone case provides reliable protection for the minimalist.<br><br>This cell phone protective case in classic retro business style with premium PC hard backing that’s perfectly connected by High-grade leather for a slim fit and light weight result feels great to the touch and can effectively reduce fingerprints or grease.<br><br><b>Product Features:</b><br>1.Slim, light weight and drop-proof, offering good protection for the cell phone.<br>All cut-outs are precisely designed and cut while providing full protection to the camera, speaker and side buttons.<br>3.The expanded charging port access fits most charging cables.<br>4.Raised lips around the back camera, ports and screen prevent those fragile parts from unwanted damages, bumps and scratches when the device dropped.<br><br><b>MAINTENANCE.</b><br>1. Wipe the product clean with a thin cloth damped with water when it gets dirty. Please do not immerse it in water for a long time.<br>2. Keep away from oil, alcohol, acid and other chemicals.<br>3. Frequent using ensures long service life. The product can get brittle if not in use for a long time.<br>4. Avoid long time exposure to the sun or high temperature.<br><br><b>Compatibility: Specialist design for Samsung Galaxy A71 5G (6.7\") 2020</b>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3450,
+        "score": 0.4835351930586692,
+        "payload": {
+          "product_id": "B08MZ9S7D6",
+          "product_title": "NZND Case for Samsung Galaxy A71 5G with Tempered Glass Screen Protector [Not Fit A71 4G/A71 5G UW Verizon], Glitter Sparkle Bling Leather Shockproof Protective, Girls Women Kids Cute Case -Rose Gold",
+          "brand": "NZND",
+          "color": "Rose Gold",
+          "bullet": "Specially Designed for Samsung Galaxy A71 5G (2020 Release Only). [Not Fit A71 5G UW Verizon / A71 4G Version]. Email us first if there is any problems.\nHigh quality soft TPU (Thermoplastic polyurethane) material is selected in making this beautiful case. It flexible and bendable for long lasting day to day use. Ultra slim soft profile made with soft flexible material. Combines PU leather and sparkle glitters that add more definition for an enhanced look.\nSilicone technology provides shock absorption and protection from accidental fall or unwanted scratches while offering extra grips.\nLight weigh and stylish design that adds no weight or bulk to your phone while making it look as astonishing as it can be. Precise cut openings allow full access to all buttons and ports featuring raised bezel to lift screen and camera off flat surface.\nBuy with confidence with our 7-Day Money Back Guarantee with No Questions Asked and 30-Day Warranty, We provides professional nationwide shipping and services. Your buying experience and satisfaction are protected and guaranteed with our professionalism.",
+          "description": "Here at NZND, our design team works day and night to explore new elements and materials to making a design from scratch to an actual product. Leather cases are popular, so are glittered cases. Why not making them into one, so we thought? So here it is, the case that combines the two most popular elements that everyone's searching for. Don't hesitate to contact us if you have any questions before buying or after you receive your product. Our excellent customer service team is here for you 24/7.",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      },
+      {
+        "id": 3445,
+        "score": 0.4814868617662511,
+        "payload": {
+          "product_id": "B08J3MZN2T",
+          "product_title": "Bnuoda Galaxy A71 5G Case, Heavy Duty Shockproof Cover Full-Body Armor Protective Defender Case for Samsung Galaxy A71 5G US Version NOT Compatible with The UW Version and International Version",
+          "brand": "Bnuoda",
+          "color": "Wine",
+          "bullet": "Compatibility:Compatible with Samsung Galaxy A71 5G US Version Olny. NOT Compatible with Galaxy A71 5G UW Version and International Version.\n363 degree Full-body Heavy Duty Protection: Flexible durable TPU and hard PC hybrid design, rugged heavy duty protection provides accidental drops, shocks and bumps. Added drop-defense at each corner and a raised edge to protect the screen\nCertified Drop Protection: Safely guard your phone from serious drops, dirt, scrapes and bumps, absolutely the BEST case for durability and protection\nAllow easy access to all features of the phone without removing the case, and with Anti-dust pluggy for protecting the charging port from dust and debris. Support Wireless Charging, no need to take off the phone case, it does not affect the wireless charging ability of the Samsung Galaxy A71 5G\nCARE-FREE WARRANTY : Please feel free to contact us if any problem.The phone case enjoys 24-hour online service and 3-month worry-free warranty",
+          "description": "<b> 360°Protection</b><br> Tri-Layer design offers full body rugged protection 360 degree, extra raised bezel and corners protect the phone against shocks or drops. Shockproof/Drop/Scratch/Dust proof. <br><br> <b> Hard Back</b><br><br> The hard back is made of high quality hard PC + TPU material. The case provides better shock-absorbing, tear-resistant, skid-proof, anti-scratch, and anti-fingerprints protection, TPU inner shell effective shock absorption, for the mobile phone to provide double protection. <br><br> <b> Support all ports & buttons</b><br><br> Full access to all ports and buttons, headphone jack, charging port, camera, speakers, microphone. <br><br> <b> COMPATIBILITY</b><br><br> Samsung Galaxy A71 5G US Version. <br><br> <b> Notes: </b><br><br> Please follow the instruction to install the Samsung Galaxy A71 5G US Version case, it is key to successful protection. <br><br> The screen protector is not built in, it will not affect the fingerprint ID. <br><br> Package Includes: <br><br> 1x Case for Samsung Galaxy A71 5G US Version",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "iphone 12 phone case"
+      }
+    ]
+  }
+}

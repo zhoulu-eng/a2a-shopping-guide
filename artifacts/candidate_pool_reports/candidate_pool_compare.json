@@ -1,0 +1,4377 @@
+{
+  "generated_at": "2026-06-15T13:17:33.976317+00:00",
+  "project_root": "D:\\a2a-shopping-guide",
+  "config": {
+    "display_top_k": 5,
+    "pool_sizes": [
+      20,
+      50,
+      100
+    ],
+    "max_pool_size": 100,
+    "bm25_index_dir": "D:\\a2a-shopping-guide\\data\\processed\\bm25_index",
+    "report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\candidate_pool_compare.json"
+  },
+  "dense_collection_info": {
+    "collection_name": "products_dashscope_v4_1024_10k",
+    "vector_size": 1024,
+    "qdrant_mode": "local",
+    "qdrant_path": ".qdrant",
+    "points_count": 10000,
+    "status": "green"
+  },
+  "bm25_metadata": {
+    "num_products": 10000,
+    "index_type": "BM25Okapi",
+    "tokenizer": "simple_regex_english_numeric",
+    "text_priority": "product_text_then_fallback_fields"
+  },
+  "query_reports": [
+    {
+      "query": "waterproof bluetooth shower speaker",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "waterproof bluetooth shower speaker",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 4022,
+              "score": 0.032266458495966696,
+              "product_id": "B010OYASRG",
+              "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+              "product_brand": "Cambridge Soundworks",
+              "dense_rank": 1,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1538,
+              "score": 0.032018442622950824,
+              "product_id": "B081VMTKXL",
+              "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+              "product_brand": "Kaladior",
+              "dense_rank": 4,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4453,
+              "score": 0.03200204813108039,
+              "product_id": "B07F9NGRKF",
+              "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+              "product_brand": "EWA",
+              "dense_rank": 3,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9636,
+              "score": 0.031754032258064516,
+              "product_id": "B07HKQ6YGX",
+              "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+              "product_brand": "JBL",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2413,
+              "score": 0.030536130536130537,
+              "product_id": "B08336KZCL",
+              "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+              "product_brand": "Rokform",
+              "dense_rank": 5,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4022,
+              "score": 0.032266458495966696,
+              "product_id": "B010OYASRG",
+              "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+              "product_brand": "Cambridge Soundworks",
+              "dense_rank": 1,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1538,
+              "score": 0.032018442622950824,
+              "product_id": "B081VMTKXL",
+              "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+              "product_brand": "Kaladior",
+              "dense_rank": 4,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4453,
+              "score": 0.03200204813108039,
+              "product_id": "B07F9NGRKF",
+              "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+              "product_brand": "EWA",
+              "dense_rank": 3,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 9636,
+              "score": 0.031754032258064516,
+              "product_id": "B07HKQ6YGX",
+              "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+              "product_brand": "JBL",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2413,
+              "score": 0.030536130536130537,
+              "product_id": "B08336KZCL",
+              "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+              "product_brand": "Rokform",
+              "dense_rank": 5,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 11,
+          "filtered_count": 9,
+          "filter_reason_counts": {
+            "missing_required_term:speaker": 9
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 11,
+            "filtered_count": 9
+          },
+          "constraints": {
+            "query": "waterproof bluetooth shower speaker",
+            "core_product_terms": [
+              "speaker"
+            ],
+            "required_terms": [
+              "speaker"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "bluetooth": true,
+              "waterproof": true
+            },
+            "soft_terms": [
+              "bluetooth",
+              "waterproof",
+              "shower"
+            ],
+            "notes": [
+              "matched_rule: speaker"
+            ]
+          }
+        },
+        {
+          "query": "waterproof bluetooth shower speaker",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 4022,
+              "score": 0.032266458495966696,
+              "product_id": "B010OYASRG",
+              "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+              "product_brand": "Cambridge Soundworks",
+              "dense_rank": 1,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1538,
+              "score": 0.032018442622950824,
+              "product_id": "B081VMTKXL",
+              "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+              "product_brand": "Kaladior",
+              "dense_rank": 4,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4453,
+              "score": 0.03200204813108039,
+              "product_id": "B07F9NGRKF",
+              "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+              "product_brand": "EWA",
+              "dense_rank": 3,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9636,
+              "score": 0.031754032258064516,
+              "product_id": "B07HKQ6YGX",
+              "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+              "product_brand": "JBL",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2413,
+              "score": 0.030536130536130537,
+              "product_id": "B08336KZCL",
+              "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+              "product_brand": "Rokform",
+              "dense_rank": 5,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4022,
+              "score": 0.032266458495966696,
+              "product_id": "B010OYASRG",
+              "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+              "product_brand": "Cambridge Soundworks",
+              "dense_rank": 1,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1538,
+              "score": 0.032018442622950824,
+              "product_id": "B081VMTKXL",
+              "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+              "product_brand": "Kaladior",
+              "dense_rank": 4,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4453,
+              "score": 0.03200204813108039,
+              "product_id": "B07F9NGRKF",
+              "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+              "product_brand": "EWA",
+              "dense_rank": 3,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 9636,
+              "score": 0.031754032258064516,
+              "product_id": "B07HKQ6YGX",
+              "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+              "product_brand": "JBL",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2413,
+              "score": 0.030536130536130537,
+              "product_id": "B08336KZCL",
+              "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+              "product_brand": "Rokform",
+              "dense_rank": 5,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 19,
+          "filtered_count": 31,
+          "filter_reason_counts": {
+            "missing_required_term:speaker": 31
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 19,
+            "filtered_count": 31
+          },
+          "constraints": {
+            "query": "waterproof bluetooth shower speaker",
+            "core_product_terms": [
+              "speaker"
+            ],
+            "required_terms": [
+              "speaker"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "bluetooth": true,
+              "waterproof": true
+            },
+            "soft_terms": [
+              "bluetooth",
+              "waterproof",
+              "shower"
+            ],
+            "notes": [
+              "matched_rule: speaker"
+            ]
+          }
+        },
+        {
+          "query": "waterproof bluetooth shower speaker",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 4022,
+              "score": 0.032266458495966696,
+              "product_id": "B010OYASRG",
+              "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+              "product_brand": "Cambridge Soundworks",
+              "dense_rank": 1,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1538,
+              "score": 0.032018442622950824,
+              "product_id": "B081VMTKXL",
+              "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+              "product_brand": "Kaladior",
+              "dense_rank": 4,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4453,
+              "score": 0.03200204813108039,
+              "product_id": "B07F9NGRKF",
+              "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+              "product_brand": "EWA",
+              "dense_rank": 3,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9636,
+              "score": 0.031754032258064516,
+              "product_id": "B07HKQ6YGX",
+              "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+              "product_brand": "JBL",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2413,
+              "score": 0.030536130536130537,
+              "product_id": "B08336KZCL",
+              "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+              "product_brand": "Rokform",
+              "dense_rank": 5,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4022,
+              "score": 0.032266458495966696,
+              "product_id": "B010OYASRG",
+              "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+              "product_brand": "Cambridge Soundworks",
+              "dense_rank": 1,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1538,
+              "score": 0.032018442622950824,
+              "product_id": "B081VMTKXL",
+              "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+              "product_brand": "Kaladior",
+              "dense_rank": 4,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4453,
+              "score": 0.03200204813108039,
+              "product_id": "B07F9NGRKF",
+              "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+              "product_brand": "EWA",
+              "dense_rank": 3,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 9636,
+              "score": 0.031754032258064516,
+              "product_id": "B07HKQ6YGX",
+              "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+              "product_brand": "JBL",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2413,
+              "score": 0.030536130536130537,
+              "product_id": "B08336KZCL",
+              "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+              "product_brand": "Rokform",
+              "dense_rank": 5,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 27,
+          "filtered_count": 73,
+          "filter_reason_counts": {
+            "missing_required_term:speaker": 73
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 27,
+            "filtered_count": 73
+          },
+          "constraints": {
+            "query": "waterproof bluetooth shower speaker",
+            "core_product_terms": [
+              "speaker"
+            ],
+            "required_terms": [
+              "speaker"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "bluetooth": true,
+              "waterproof": true
+            },
+            "soft_terms": [
+              "bluetooth",
+              "waterproof",
+              "shower"
+            ],
+            "notes": [
+              "matched_rule: speaker"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "lawn mower tire replacement",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "lawn mower tire replacement",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 5,
+              "score": 0.03278688524590164,
+              "product_id": "B077QMNXTS",
+              "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+              "product_brand": "MaxAuto",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 7385,
+              "score": 0.031754032258064516,
+              "product_id": "B08HJ1345W",
+              "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+              "product_brand": "DOUBLE BRIDGE",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1,
+              "score": 0.03125763125763126,
+              "product_id": "B08L3B9B9P",
+              "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+              "product_brand": "MaxAuto",
+              "dense_rank": 5,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 7,
+              "score": 0.030776515151515152,
+              "product_id": "B06XX6BM2R",
+              "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+              "product_brand": "MARASTAR",
+              "dense_rank": 4,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 8,
+              "score": 0.03036576949620428,
+              "product_id": "B01DBGLLUC",
+              "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack",
+              "product_brand": "MARASTAR",
+              "dense_rank": 3,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 5,
+              "score": 0.03278688524590164,
+              "product_id": "B077QMNXTS",
+              "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+              "product_brand": "MaxAuto",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7385,
+              "score": 0.031754032258064516,
+              "product_id": "B08HJ1345W",
+              "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+              "product_brand": "DOUBLE BRIDGE",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1,
+              "score": 0.03125763125763126,
+              "product_id": "B08L3B9B9P",
+              "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+              "product_brand": "MaxAuto",
+              "dense_rank": 5,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7,
+              "score": 0.030776515151515152,
+              "product_id": "B06XX6BM2R",
+              "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+              "product_brand": "MARASTAR",
+              "dense_rank": 4,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 8,
+              "score": 0.03036576949620428,
+              "product_id": "B01DBGLLUC",
+              "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack",
+              "product_brand": "MARASTAR",
+              "dense_rank": 3,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 9,
+          "filtered_count": 11,
+          "filter_reason_counts": {
+            "missing_required_term:tire": 9,
+            "hit_forbidden_term:tire spoon": 2,
+            "hit_forbidden_term:motorcycle": 2,
+            "hit_forbidden_term:dirt bike": 2,
+            "hit_forbidden_term:tire changing tool": 1
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 9,
+            "filtered_count": 11
+          },
+          "constraints": {
+            "query": "lawn mower tire replacement",
+            "core_product_terms": [
+              "tire"
+            ],
+            "required_terms": [
+              "tire"
+            ],
+            "forbidden_terms": [
+              "tire spoon",
+              "tire iron",
+              "tire changing tool",
+              "motorcycle",
+              "dirt bike"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "lawn",
+              "mower",
+              "replacement"
+            ],
+            "notes": [
+              "matched_rule: lawn_mower_tire"
+            ]
+          }
+        },
+        {
+          "query": "lawn mower tire replacement",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 5,
+              "score": 0.03278688524590164,
+              "product_id": "B077QMNXTS",
+              "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+              "product_brand": "MaxAuto",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 7385,
+              "score": 0.031754032258064516,
+              "product_id": "B08HJ1345W",
+              "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+              "product_brand": "DOUBLE BRIDGE",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1,
+              "score": 0.03125763125763126,
+              "product_id": "B08L3B9B9P",
+              "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+              "product_brand": "MaxAuto",
+              "dense_rank": 5,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 7,
+              "score": 0.030776515151515152,
+              "product_id": "B06XX6BM2R",
+              "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+              "product_brand": "MARASTAR",
+              "dense_rank": 4,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 8,
+              "score": 0.03036576949620428,
+              "product_id": "B01DBGLLUC",
+              "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack",
+              "product_brand": "MARASTAR",
+              "dense_rank": 3,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 5,
+              "score": 0.03278688524590164,
+              "product_id": "B077QMNXTS",
+              "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+              "product_brand": "MaxAuto",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7385,
+              "score": 0.031754032258064516,
+              "product_id": "B08HJ1345W",
+              "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+              "product_brand": "DOUBLE BRIDGE",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1,
+              "score": 0.03125763125763126,
+              "product_id": "B08L3B9B9P",
+              "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+              "product_brand": "MaxAuto",
+              "dense_rank": 5,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7,
+              "score": 0.030776515151515152,
+              "product_id": "B06XX6BM2R",
+              "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+              "product_brand": "MARASTAR",
+              "dense_rank": 4,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 8,
+              "score": 0.03036576949620428,
+              "product_id": "B01DBGLLUC",
+              "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack",
+              "product_brand": "MARASTAR",
+              "dense_rank": 3,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 21,
+          "filtered_count": 29,
+          "filter_reason_counts": {
+            "missing_required_term:tire": 27,
+            "hit_forbidden_term:tire spoon": 2,
+            "hit_forbidden_term:motorcycle": 2,
+            "hit_forbidden_term:dirt bike": 2,
+            "hit_forbidden_term:tire changing tool": 1
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 21,
+            "filtered_count": 29
+          },
+          "constraints": {
+            "query": "lawn mower tire replacement",
+            "core_product_terms": [
+              "tire"
+            ],
+            "required_terms": [
+              "tire"
+            ],
+            "forbidden_terms": [
+              "tire spoon",
+              "tire iron",
+              "tire changing tool",
+              "motorcycle",
+              "dirt bike"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "lawn",
+              "mower",
+              "replacement"
+            ],
+            "notes": [
+              "matched_rule: lawn_mower_tire"
+            ]
+          }
+        },
+        {
+          "query": "lawn mower tire replacement",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 5,
+              "score": 0.03278688524590164,
+              "product_id": "B077QMNXTS",
+              "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+              "product_brand": "MaxAuto",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 7385,
+              "score": 0.031754032258064516,
+              "product_id": "B08HJ1345W",
+              "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+              "product_brand": "DOUBLE BRIDGE",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1,
+              "score": 0.03125763125763126,
+              "product_id": "B08L3B9B9P",
+              "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+              "product_brand": "MaxAuto",
+              "dense_rank": 5,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 7,
+              "score": 0.030776515151515152,
+              "product_id": "B06XX6BM2R",
+              "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+              "product_brand": "MARASTAR",
+              "dense_rank": 4,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 8,
+              "score": 0.03036576949620428,
+              "product_id": "B01DBGLLUC",
+              "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack",
+              "product_brand": "MARASTAR",
+              "dense_rank": 3,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 5,
+              "score": 0.03278688524590164,
+              "product_id": "B077QMNXTS",
+              "product_title": "MaxAuto 2 Pcs 16x6.50-8 Lawn Mower Tire for Garden Tractors Ridings, 4PR, Tubeless",
+              "product_brand": "MaxAuto",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7385,
+              "score": 0.031754032258064516,
+              "product_id": "B08HJ1345W",
+              "product_title": "DOUBLE BRIDGE 2 Pack 4.80/4.00-8 Flat Free Tire,Rib Pattern Tread,Angled Grease Fitting,4\" Offset hub with Steel Rim,3/4\" Ball Bearing,PU Wheel",
+              "product_brand": "DOUBLE BRIDGE",
+              "dense_rank": 2,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1,
+              "score": 0.03125763125763126,
+              "product_id": "B08L3B9B9P",
+              "product_title": "MaxAuto 2-Pack 13x5.00-6 2PLY Turf Mower Tractor Tire with Yellow Rim, (3\" Centered Hub, 3/4\" Bushings )",
+              "product_brand": "MaxAuto",
+              "dense_rank": 5,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7,
+              "score": 0.030776515151515152,
+              "product_id": "B06XX6BM2R",
+              "product_title": "MARASTAR 21446-2PK 15x6.00-6\" Front Tire Assembly Replacement-Craftsman Mower, Pack of 2",
+              "product_brand": "MARASTAR",
+              "dense_rank": 4,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 8,
+              "score": 0.03036576949620428,
+              "product_id": "B01DBGLLUC",
+              "product_title": "15x6.00-6\" Front Tire Assembly Replacement for 100 and 300 Series John Deere Riding Mowers - 2 pack",
+              "product_brand": "MARASTAR",
+              "dense_rank": 3,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 30,
+          "filtered_count": 70,
+          "filter_reason_counts": {
+            "missing_required_term:tire": 68,
+            "hit_forbidden_term:motorcycle": 5,
+            "hit_forbidden_term:tire spoon": 2,
+            "hit_forbidden_term:dirt bike": 2,
+            "hit_forbidden_term:tire changing tool": 1
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 30,
+            "filtered_count": 70
+          },
+          "constraints": {
+            "query": "lawn mower tire replacement",
+            "core_product_terms": [
+              "tire"
+            ],
+            "required_terms": [
+              "tire"
+            ],
+            "forbidden_terms": [
+              "tire spoon",
+              "tire iron",
+              "tire changing tool",
+              "motorcycle",
+              "dirt bike"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "lawn",
+              "mower",
+              "replacement"
+            ],
+            "notes": [
+              "matched_rule: lawn_mower_tire"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "running shoes women lightweight",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "running shoes women lightweight",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 4399,
+              "score": 0.03252247488101534,
+              "product_id": "B07RK8CPCW",
+              "product_title": "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+              "product_brand": "New Balance",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4429,
+              "score": 0.031544957774465976,
+              "product_id": "B07BL2PRM4",
+              "product_title": "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 6,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4397,
+              "score": 0.029850746268656716,
+              "product_id": "B07QV85YN2",
+              "product_title": "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+              "product_brand": "CAMEL CROWN",
+              "dense_rank": 7,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4414,
+              "score": 0.0288981288981289,
+              "product_id": "B07VCLWWGX",
+              "product_title": "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2831,
+              "score": 0.028577260665441927,
+              "product_id": "B075RB18DT",
+              "product_title": "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44",
+              "product_brand": "KEEZMZ",
+              "dense_rank": 11,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4399,
+              "score": 0.03252247488101534,
+              "product_id": "B07RK8CPCW",
+              "product_title": "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+              "product_brand": "New Balance",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4429,
+              "score": 0.031544957774465976,
+              "product_id": "B07BL2PRM4",
+              "product_title": "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 6,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4397,
+              "score": 0.029850746268656716,
+              "product_id": "B07QV85YN2",
+              "product_title": "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+              "product_brand": "CAMEL CROWN",
+              "dense_rank": 7,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4414,
+              "score": 0.0288981288981289,
+              "product_id": "B07VCLWWGX",
+              "product_title": "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2831,
+              "score": 0.028577260665441927,
+              "product_id": "B075RB18DT",
+              "product_title": "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44",
+              "product_brand": "KEEZMZ",
+              "dense_rank": 11,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 20,
+          "filtered_count": 0,
+          "filter_reason_counts": {},
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 20,
+            "filtered_count": 0
+          },
+          "constraints": {
+            "query": "running shoes women lightweight",
+            "core_product_terms": [
+              "shoe"
+            ],
+            "required_terms": [
+              "shoe"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "running",
+              "women",
+              "lightweight"
+            ],
+            "notes": [
+              "matched_rule: shoes"
+            ]
+          }
+        },
+        {
+          "query": "running shoes women lightweight",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 4399,
+              "score": 0.03252247488101534,
+              "product_id": "B07RK8CPCW",
+              "product_title": "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+              "product_brand": "New Balance",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4429,
+              "score": 0.031544957774465976,
+              "product_id": "B07BL2PRM4",
+              "product_title": "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 6,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4397,
+              "score": 0.029850746268656716,
+              "product_id": "B07QV85YN2",
+              "product_title": "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+              "product_brand": "CAMEL CROWN",
+              "dense_rank": 7,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4414,
+              "score": 0.0288981288981289,
+              "product_id": "B07VCLWWGX",
+              "product_title": "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2831,
+              "score": 0.028577260665441927,
+              "product_id": "B075RB18DT",
+              "product_title": "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44",
+              "product_brand": "KEEZMZ",
+              "dense_rank": 11,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4399,
+              "score": 0.03252247488101534,
+              "product_id": "B07RK8CPCW",
+              "product_title": "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+              "product_brand": "New Balance",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4429,
+              "score": 0.031544957774465976,
+              "product_id": "B07BL2PRM4",
+              "product_title": "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 6,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4397,
+              "score": 0.029850746268656716,
+              "product_id": "B07QV85YN2",
+              "product_title": "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+              "product_brand": "CAMEL CROWN",
+              "dense_rank": 7,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4414,
+              "score": 0.0288981288981289,
+              "product_id": "B07VCLWWGX",
+              "product_title": "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2831,
+              "score": 0.028577260665441927,
+              "product_id": "B075RB18DT",
+              "product_title": "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44",
+              "product_brand": "KEEZMZ",
+              "dense_rank": 11,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 48,
+          "filtered_count": 2,
+          "filter_reason_counts": {
+            "missing_required_term:shoe": 2
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 48,
+            "filtered_count": 2
+          },
+          "constraints": {
+            "query": "running shoes women lightweight",
+            "core_product_terms": [
+              "shoe"
+            ],
+            "required_terms": [
+              "shoe"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "running",
+              "women",
+              "lightweight"
+            ],
+            "notes": [
+              "matched_rule: shoes"
+            ]
+          }
+        },
+        {
+          "query": "running shoes women lightweight",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 4399,
+              "score": 0.03252247488101534,
+              "product_id": "B07RK8CPCW",
+              "product_title": "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+              "product_brand": "New Balance",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4429,
+              "score": 0.031544957774465976,
+              "product_id": "B07BL2PRM4",
+              "product_title": "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 6,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4397,
+              "score": 0.029850746268656716,
+              "product_id": "B07QV85YN2",
+              "product_title": "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+              "product_brand": "CAMEL CROWN",
+              "dense_rank": 7,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4414,
+              "score": 0.0288981288981289,
+              "product_id": "B07VCLWWGX",
+              "product_title": "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2831,
+              "score": 0.028577260665441927,
+              "product_id": "B075RB18DT",
+              "product_title": "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44",
+              "product_brand": "KEEZMZ",
+              "dense_rank": 11,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4399,
+              "score": 0.03252247488101534,
+              "product_id": "B07RK8CPCW",
+              "product_title": "New Balance Women's Vizo Pro Run Knit V1 Shoe, Black/White/Bali Blue, 9 Wide",
+              "product_brand": "New Balance",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4429,
+              "score": 0.031544957774465976,
+              "product_id": "B07BL2PRM4",
+              "product_title": "New Balance Women's Fresh Foam Arishi V2 Running Shoe, Light Cashmere/Dark Cashmere/Sea Salt, 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 6,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4397,
+              "score": 0.029850746268656716,
+              "product_id": "B07QV85YN2",
+              "product_title": "CAMEL CROWN Hiking Shoes Women Waterproof Non Slip Sneakers Low Top for Outdoor Trekking Walking Red 11",
+              "product_brand": "CAMEL CROWN",
+              "dense_rank": 7,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 4414,
+              "score": 0.0288981288981289,
+              "product_id": "B07VCLWWGX",
+              "product_title": "New Balance Women's Fresh Foam Arishi V3 Black/White Running Shoe 7 M US",
+              "product_brand": "New Balance",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2831,
+              "score": 0.028577260665441927,
+              "product_id": "B075RB18DT",
+              "product_title": "KEEZMZ Men's Running Shoes Fashion Breathable Sneakers Mesh Soft Sole Casual Athletic Lightweight Gray-44",
+              "product_brand": "KEEZMZ",
+              "dense_rank": 11,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 75,
+          "filtered_count": 25,
+          "filter_reason_counts": {
+            "missing_required_term:shoe": 25
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 75,
+            "filtered_count": 25
+          },
+          "constraints": {
+            "query": "running shoes women lightweight",
+            "core_product_terms": [
+              "shoe"
+            ],
+            "required_terms": [
+              "shoe"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "running",
+              "women",
+              "lightweight"
+            ],
+            "notes": [
+              "matched_rule: shoes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "bluetooth adapter for pc",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "bluetooth adapter for pc",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 4724,
+              "score": 0.03278688524590164,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2179,
+              "score": 0.031054405392392875,
+              "product_id": "B00H9S71LW",
+              "product_title": "OBDLink LX OBD2 Bluetooth Scanner for Android and Windows",
+              "product_brand": "OBDLink",
+              "dense_rank": 2,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 3415,
+              "score": 0.031024531024531024,
+              "product_id": "B01909E56Q",
+              "product_title": "USB DC Charger Charge Charging Cable for Mini S530 Smallest Invisible Wireless Bluetooth Earbuds Earphones Headphones Headset and Bluetooth Shower Speaker",
+              "product_brand": "PChero",
+              "dense_rank": 6,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 8481,
+              "score": 0.031009615384615385,
+              "product_id": "B01M0SFMIH",
+              "product_title": "Handsfree Call Car Charger,Wireless Bluetooth FM Transmitter Radio Receiver,Mp3 Audio Music Stereo Adapter,Dual USB Port Charger Compatible for All Smartphones,Samsung Galaxy,LG,HTC,etc.",
+              "product_brand": "LIHAN",
+              "dense_rank": 4,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4869,
+              "score": 0.030330882352941176,
+              "product_id": "B07KXMMXKP",
+              "product_title": "NUBWO Gaming headsets PS4 N7 Stereo Xbox one Headset Wired PC Gaming Headphones with Noise Canceling Mic , Over Ear Gaming Headphones for PC/MAC/PS4/PS5/Switch/Xbox one (Adapter Not Included)",
+              "product_brand": "NUBWO",
+              "dense_rank": 8,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4724,
+              "score": 0.03278688524590164,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 1,
+          "filtered_count": 19,
+          "filter_reason_counts": {
+            "missing_required_term:bluetooth": 11,
+            "missing_required_term:adapter": 10,
+            "category_mismatch:not_pc_bluetooth_adapter:car charger": 2,
+            "category_mismatch:not_pc_bluetooth_adapter:fm transmitter": 1,
+            "category_mismatch:not_pc_bluetooth_adapter:marine gauge receiver": 1
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 1,
+            "filtered_count": 19
+          },
+          "constraints": {
+            "query": "bluetooth adapter for pc",
+            "core_product_terms": [
+              "adapter"
+            ],
+            "required_terms": [
+              "adapter",
+              "bluetooth"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "bluetooth": true
+            },
+            "soft_terms": [
+              "pc"
+            ],
+            "notes": [
+              "matched_rule: adapter"
+            ]
+          }
+        },
+        {
+          "query": "bluetooth adapter for pc",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 4724,
+              "score": 0.03278688524590164,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2179,
+              "score": 0.031054405392392875,
+              "product_id": "B00H9S71LW",
+              "product_title": "OBDLink LX OBD2 Bluetooth Scanner for Android and Windows",
+              "product_brand": "OBDLink",
+              "dense_rank": 2,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 3415,
+              "score": 0.031024531024531024,
+              "product_id": "B01909E56Q",
+              "product_title": "USB DC Charger Charge Charging Cable for Mini S530 Smallest Invisible Wireless Bluetooth Earbuds Earphones Headphones Headset and Bluetooth Shower Speaker",
+              "product_brand": "PChero",
+              "dense_rank": 6,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 8481,
+              "score": 0.031009615384615385,
+              "product_id": "B01M0SFMIH",
+              "product_title": "Handsfree Call Car Charger,Wireless Bluetooth FM Transmitter Radio Receiver,Mp3 Audio Music Stereo Adapter,Dual USB Port Charger Compatible for All Smartphones,Samsung Galaxy,LG,HTC,etc.",
+              "product_brand": "LIHAN",
+              "dense_rank": 4,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4869,
+              "score": 0.030330882352941176,
+              "product_id": "B07KXMMXKP",
+              "product_title": "NUBWO Gaming headsets PS4 N7 Stereo Xbox one Headset Wired PC Gaming Headphones with Noise Canceling Mic , Over Ear Gaming Headphones for PC/MAC/PS4/PS5/Switch/Xbox one (Adapter Not Included)",
+              "product_brand": "NUBWO",
+              "dense_rank": 8,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4724,
+              "score": 0.03278688524590164,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 3584,
+              "score": 0.011494252873563218,
+              "product_id": "B087PMBFCP",
+              "product_title": "66ft/20M LED Strip Lights Kit,LED Tape Strips,RGB LED Light Strips,Sync to Music,Smart App Strip Light,Bluetooth Controller,Light Strips for Room,Remote LED Lights for Bedroom Home Party",
+              "product_brand": "hunhun",
+              "dense_rank": null,
+              "bm25_rank": 27,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 2,
+          "filtered_count": 48,
+          "filter_reason_counts": {
+            "missing_required_term:adapter": 33,
+            "missing_required_term:bluetooth": 31,
+            "category_mismatch:not_pc_bluetooth_adapter:car charger": 3,
+            "category_mismatch:not_pc_bluetooth_adapter:fm transmitter": 1,
+            "category_mismatch:not_pc_bluetooth_adapter:marine gauge receiver": 1
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 2,
+            "filtered_count": 48
+          },
+          "constraints": {
+            "query": "bluetooth adapter for pc",
+            "core_product_terms": [
+              "adapter"
+            ],
+            "required_terms": [
+              "adapter",
+              "bluetooth"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "bluetooth": true
+            },
+            "soft_terms": [
+              "pc"
+            ],
+            "notes": [
+              "matched_rule: adapter"
+            ]
+          }
+        },
+        {
+          "query": "bluetooth adapter for pc",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 4724,
+              "score": 0.03278688524590164,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2179,
+              "score": 0.031054405392392875,
+              "product_id": "B00H9S71LW",
+              "product_title": "OBDLink LX OBD2 Bluetooth Scanner for Android and Windows",
+              "product_brand": "OBDLink",
+              "dense_rank": 2,
+              "bm25_rank": 7,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 3415,
+              "score": 0.031024531024531024,
+              "product_id": "B01909E56Q",
+              "product_title": "USB DC Charger Charge Charging Cable for Mini S530 Smallest Invisible Wireless Bluetooth Earbuds Earphones Headphones Headset and Bluetooth Shower Speaker",
+              "product_brand": "PChero",
+              "dense_rank": 6,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 8481,
+              "score": 0.031009615384615385,
+              "product_id": "B01M0SFMIH",
+              "product_title": "Handsfree Call Car Charger,Wireless Bluetooth FM Transmitter Radio Receiver,Mp3 Audio Music Stereo Adapter,Dual USB Port Charger Compatible for All Smartphones,Samsung Galaxy,LG,HTC,etc.",
+              "product_brand": "LIHAN",
+              "dense_rank": 4,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4869,
+              "score": 0.030330882352941176,
+              "product_id": "B07KXMMXKP",
+              "product_title": "NUBWO Gaming headsets PS4 N7 Stereo Xbox one Headset Wired PC Gaming Headphones with Noise Canceling Mic , Over Ear Gaming Headphones for PC/MAC/PS4/PS5/Switch/Xbox one (Adapter Not Included)",
+              "product_brand": "NUBWO",
+              "dense_rank": 8,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 4724,
+              "score": 0.03278688524590164,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 1,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 3584,
+              "score": 0.011494252873563218,
+              "product_id": "B087PMBFCP",
+              "product_title": "66ft/20M LED Strip Lights Kit,LED Tape Strips,RGB LED Light Strips,Sync to Music,Smart App Strip Light,Bluetooth Controller,Light Strips for Room,Remote LED Lights for Bedroom Home Party",
+              "product_brand": "hunhun",
+              "dense_rank": null,
+              "bm25_rank": 27,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1930,
+              "score": 0.010638297872340425,
+              "product_id": "B08PBCWCH4",
+              "product_title": "3D Virtual Reality VR Headset with Wireless Remote Control, VR Glasses for IMAX Movies & Play Games , Compatible for Android iOS iPhone 12 11 Pro Max Mini X R S 8 7 Samsung 4.7-6.2\" Cellphone",
+              "product_brand": "LONGLU",
+              "dense_rank": null,
+              "bm25_rank": 34,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 3,
+          "filtered_count": 97,
+          "filter_reason_counts": {
+            "missing_required_term:bluetooth": 72,
+            "missing_required_term:adapter": 64,
+            "category_mismatch:not_pc_bluetooth_adapter:car charger": 3,
+            "category_mismatch:not_pc_bluetooth_adapter:fm transmitter": 1,
+            "category_mismatch:not_pc_bluetooth_adapter:marine gauge receiver": 1
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 3,
+            "filtered_count": 97
+          },
+          "constraints": {
+            "query": "bluetooth adapter for pc",
+            "core_product_terms": [
+              "adapter"
+            ],
+            "required_terms": [
+              "adapter",
+              "bluetooth"
+            ],
+            "forbidden_terms": [],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "bluetooth": true
+            },
+            "soft_terms": [
+              "pc"
+            ],
+            "notes": [
+              "matched_rule: adapter"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "iphone 12 phone case",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "iphone 12 phone case",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 3189,
+              "score": 0.03177805800756621,
+              "product_id": "B07CYQQHZ4",
+              "product_title": "J.west iPhone 8 Plus Case/iPhone 7 Plus Case, Cute Ultra Thin [Tinfoil Series] Macaron Color Bling Lightweight Soft TPU Case Cover for iPhone 7 Plus / 8 Plus (Pink)",
+              "product_brand": "J.west",
+              "dense_rank": 5,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2506,
+              "score": 0.03057889822595705,
+              "product_id": "B075R8Y2FZ",
+              "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+              "product_brand": "TORRAS",
+              "dense_rank": 8,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 3190,
+              "score": 0.0304147465437788,
+              "product_id": "B07BDJ52BF",
+              "product_title": "YOUMAKER Case for iPhone 8 Plus & iPhone 7 Plus, Full Body with Built-in Screen Protector Heavy Duty Protection Shockproof Slim Fit Cover for Apple iPhone 8 Plus 5.5 Inch - Blue",
+              "product_brand": "YOUMAKER",
+              "dense_rank": 10,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6738,
+              "score": 0.029726775956284153,
+              "product_id": "B091T37BN9",
+              "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+              "product_brand": "Cordking",
+              "dense_rank": 1,
+              "bm25_rank": 15,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1534,
+              "score": 0.0293236301369863,
+              "product_id": "B07PMJW4BN",
+              "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+              "product_brand": "UNBREAKcable",
+              "dense_rank": 4,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1534,
+              "score": 0.0293236301369863,
+              "product_id": "B07PMJW4BN",
+              "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+              "product_brand": "UNBREAKcable",
+              "dense_rank": 4,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 3181,
+              "score": 0.015873015873015872,
+              "product_id": "B08GYQ8BYM",
+              "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+              "product_brand": "LuckyLight",
+              "dense_rank": 3,
+              "bm25_rank": null,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 2,
+          "filtered_count": 18,
+          "filter_reason_counts": {
+            "missing_required_term:12": 16,
+            "iphone_model_missing:iphone 12": 15,
+            "hit_forbidden_term:iphone 7 plus": 11,
+            "iphone_model_mismatch:iphone 7 plus": 11,
+            "hit_forbidden_term:iphone 8": 10,
+            "hit_forbidden_term:iphone 8 plus": 10,
+            "iphone_model_mismatch:iphone 8 plus": 10,
+            "iphone_model_mismatch:iphone 8": 10,
+            "hit_forbidden_term:iphone 11": 2,
+            "iphone_model_mismatch:iphone 11": 2,
+            "missing_required_term:iphone": 2,
+            "missing_required_term:case": 1
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 2,
+            "filtered_count": 18
+          },
+          "constraints": {
+            "query": "iphone 12 phone case",
+            "core_product_terms": [
+              "case"
+            ],
+            "required_terms": [
+              "iphone",
+              "case",
+              "12"
+            ],
+            "forbidden_terms": [
+              "iphone 8",
+              "iphone 8 plus",
+              "iphone 11",
+              "iphone 7 plus"
+            ],
+            "model_constraints": {
+              "brand_family": "iphone",
+              "model": "12"
+            },
+            "attribute_constraints": {},
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: iphone_model_phone_case"
+            ]
+          }
+        },
+        {
+          "query": "iphone 12 phone case",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 3189,
+              "score": 0.03177805800756621,
+              "product_id": "B07CYQQHZ4",
+              "product_title": "J.west iPhone 8 Plus Case/iPhone 7 Plus Case, Cute Ultra Thin [Tinfoil Series] Macaron Color Bling Lightweight Soft TPU Case Cover for iPhone 7 Plus / 8 Plus (Pink)",
+              "product_brand": "J.west",
+              "dense_rank": 5,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2506,
+              "score": 0.03057889822595705,
+              "product_id": "B075R8Y2FZ",
+              "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+              "product_brand": "TORRAS",
+              "dense_rank": 8,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 3190,
+              "score": 0.0304147465437788,
+              "product_id": "B07BDJ52BF",
+              "product_title": "YOUMAKER Case for iPhone 8 Plus & iPhone 7 Plus, Full Body with Built-in Screen Protector Heavy Duty Protection Shockproof Slim Fit Cover for Apple iPhone 8 Plus 5.5 Inch - Blue",
+              "product_brand": "YOUMAKER",
+              "dense_rank": 10,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6738,
+              "score": 0.029726775956284153,
+              "product_id": "B091T37BN9",
+              "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+              "product_brand": "Cordking",
+              "dense_rank": 1,
+              "bm25_rank": 15,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1534,
+              "score": 0.0293236301369863,
+              "product_id": "B07PMJW4BN",
+              "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+              "product_brand": "UNBREAKcable",
+              "dense_rank": 4,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1534,
+              "score": 0.0293236301369863,
+              "product_id": "B07PMJW4BN",
+              "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+              "product_brand": "UNBREAKcable",
+              "dense_rank": 4,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 3181,
+              "score": 0.02821869488536155,
+              "product_id": "B08GYQ8BYM",
+              "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+              "product_brand": "LuckyLight",
+              "dense_rank": 3,
+              "bm25_rank": 21,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 2,
+          "filtered_count": 48,
+          "filter_reason_counts": {
+            "missing_required_term:12": 35,
+            "iphone_model_missing:iphone 12": 31,
+            "missing_required_term:case": 16,
+            "hit_forbidden_term:iphone 8": 14,
+            "iphone_model_mismatch:iphone 8": 14,
+            "hit_forbidden_term:iphone 8 plus": 13,
+            "hit_forbidden_term:iphone 7 plus": 13,
+            "iphone_model_mismatch:iphone 8 plus": 13,
+            "iphone_model_mismatch:iphone 7 plus": 13,
+            "missing_required_term:iphone": 11,
+            "hit_forbidden_term:iphone 11": 5,
+            "iphone_model_mismatch:iphone 11": 5
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 2,
+            "filtered_count": 48
+          },
+          "constraints": {
+            "query": "iphone 12 phone case",
+            "core_product_terms": [
+              "case"
+            ],
+            "required_terms": [
+              "iphone",
+              "case",
+              "12"
+            ],
+            "forbidden_terms": [
+              "iphone 8",
+              "iphone 8 plus",
+              "iphone 11",
+              "iphone 7 plus"
+            ],
+            "model_constraints": {
+              "brand_family": "iphone",
+              "model": "12"
+            },
+            "attribute_constraints": {},
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: iphone_model_phone_case"
+            ]
+          }
+        },
+        {
+          "query": "iphone 12 phone case",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 3189,
+              "score": 0.03177805800756621,
+              "product_id": "B07CYQQHZ4",
+              "product_title": "J.west iPhone 8 Plus Case/iPhone 7 Plus Case, Cute Ultra Thin [Tinfoil Series] Macaron Color Bling Lightweight Soft TPU Case Cover for iPhone 7 Plus / 8 Plus (Pink)",
+              "product_brand": "J.west",
+              "dense_rank": 5,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2506,
+              "score": 0.03057889822595705,
+              "product_id": "B075R8Y2FZ",
+              "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+              "product_brand": "TORRAS",
+              "dense_rank": 8,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 3190,
+              "score": 0.0304147465437788,
+              "product_id": "B07BDJ52BF",
+              "product_title": "YOUMAKER Case for iPhone 8 Plus & iPhone 7 Plus, Full Body with Built-in Screen Protector Heavy Duty Protection Shockproof Slim Fit Cover for Apple iPhone 8 Plus 5.5 Inch - Blue",
+              "product_brand": "YOUMAKER",
+              "dense_rank": 10,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6738,
+              "score": 0.029726775956284153,
+              "product_id": "B091T37BN9",
+              "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+              "product_brand": "Cordking",
+              "dense_rank": 1,
+              "bm25_rank": 15,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1534,
+              "score": 0.0293236301369863,
+              "product_id": "B07PMJW4BN",
+              "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+              "product_brand": "UNBREAKcable",
+              "dense_rank": 4,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1534,
+              "score": 0.0293236301369863,
+              "product_id": "B07PMJW4BN",
+              "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+              "product_brand": "UNBREAKcable",
+              "dense_rank": 4,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 3181,
+              "score": 0.02821869488536155,
+              "product_id": "B08GYQ8BYM",
+              "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+              "product_brand": "LuckyLight",
+              "dense_rank": 3,
+              "bm25_rank": 21,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 2,
+          "filtered_count": 98,
+          "filter_reason_counts": {
+            "missing_required_term:12": 78,
+            "iphone_model_missing:iphone 12": 46,
+            "missing_required_term:case": 44,
+            "missing_required_term:iphone": 44,
+            "hit_forbidden_term:iphone 8": 16,
+            "iphone_model_mismatch:iphone 8": 16,
+            "hit_forbidden_term:iphone 8 plus": 13,
+            "hit_forbidden_term:iphone 7 plus": 13,
+            "iphone_model_mismatch:iphone 8 plus": 13,
+            "iphone_model_mismatch:iphone 7 plus": 13,
+            "hit_forbidden_term:iphone 11": 8,
+            "iphone_model_mismatch:iphone 11": 8
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 2,
+            "filtered_count": 98
+          },
+          "constraints": {
+            "query": "iphone 12 phone case",
+            "core_product_terms": [
+              "case"
+            ],
+            "required_terms": [
+              "iphone",
+              "case",
+              "12"
+            ],
+            "forbidden_terms": [
+              "iphone 8",
+              "iphone 8 plus",
+              "iphone 11",
+              "iphone 7 plus"
+            ],
+            "model_constraints": {
+              "brand_family": "iphone",
+              "model": "12"
+            },
+            "attribute_constraints": {},
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: iphone_model_phone_case"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "coffee grinder electric",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "coffee grinder electric",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 1691,
+              "score": 0.03177805800756621,
+              "product_id": "B06WLJBVDV",
+              "product_title": "Mixpresso Single Cup Coffee Maker | Personal, Single Serve Coffee Brewer Machine, Compatible with Single-Cups | Quick Brew Technology, Programmable Features, One Touch Function (Black)",
+              "product_brand": "Mixpresso",
+              "dense_rank": 1,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1676,
+              "score": 0.030330882352941176,
+              "product_id": "B07457Z312",
+              "product_title": "Mixpresso 2-In-1 Single Cup Coffee Maker & 14oz Travel Mug Combo | Portable & Lightweight Personal Drip Coffee Brewer & Tumbler Advanced Auto Shut Off Function & Reusable Eco-Friendly Filter",
+              "product_brand": "Mixpresso",
+              "dense_rank": 8,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1687,
+              "score": 0.029051670471052088,
+              "product_id": "B084L54SPY",
+              "product_title": "Vinci Express Cold Brew Electric Coffee Maker | Cold Brew in 5 Minutes, 4 Brew Strength Settings & Cleaning Cycle, Easy to Use & Clean, Glass Carafe, 1.1 Liter (37 Fl Ounces)",
+              "product_brand": "VINCI",
+              "dense_rank": 19,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1684,
+              "score": 0.028991596638655463,
+              "product_id": "B081PP9S1V",
+              "product_title": "Single Serve Coffee Maker, K Cup Coffee Maker for Capsule Pod Ground Coffee, 1000W Single Cup Coffee Maker with Permanent Filter 6-14oz Reservoir One-Touch Button Fast Brew & Auto Shut Off, Black",
+              "product_brand": "Stamo",
+              "dense_rank": 10,
+              "bm25_rank": 8,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1708,
+              "score": 0.028693528693528692,
+              "product_id": "B017DOT5EW",
+              "product_title": "GROSCHE Milano Stovetop Espresso Maker Moka Pot 6 espresso Cup - 9.3 oz, Black - Cuban Coffee Maker Stove top coffee maker Moka Italian espresso greca coffee maker brewer percolator",
+              "product_brand": "GROSCHE",
+              "dense_rank": 18,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 20,
+          "filter_reason_counts": {
+            "missing_required_term:grinder": 19,
+            "category_mismatch:coffee_maker_without_grinder": 16,
+            "hit_forbidden_term:coffee maker": 15,
+            "hit_forbidden_term:coffeemaker": 2,
+            "missing_required_term:coffee": 2
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 0,
+            "filtered_count": 20
+          },
+          "constraints": {
+            "query": "coffee grinder electric",
+            "core_product_terms": [
+              "grinder"
+            ],
+            "required_terms": [
+              "coffee",
+              "grinder"
+            ],
+            "forbidden_terms": [
+              "coffee maker",
+              "coffeemaker",
+              "espresso machine"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "electric": true
+            },
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: coffee_grinder"
+            ]
+          }
+        },
+        {
+          "query": "coffee grinder electric",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 1691,
+              "score": 0.03177805800756621,
+              "product_id": "B06WLJBVDV",
+              "product_title": "Mixpresso Single Cup Coffee Maker | Personal, Single Serve Coffee Brewer Machine, Compatible with Single-Cups | Quick Brew Technology, Programmable Features, One Touch Function (Black)",
+              "product_brand": "Mixpresso",
+              "dense_rank": 1,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1676,
+              "score": 0.030330882352941176,
+              "product_id": "B07457Z312",
+              "product_title": "Mixpresso 2-In-1 Single Cup Coffee Maker & 14oz Travel Mug Combo | Portable & Lightweight Personal Drip Coffee Brewer & Tumbler Advanced Auto Shut Off Function & Reusable Eco-Friendly Filter",
+              "product_brand": "Mixpresso",
+              "dense_rank": 8,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1687,
+              "score": 0.029051670471052088,
+              "product_id": "B084L54SPY",
+              "product_title": "Vinci Express Cold Brew Electric Coffee Maker | Cold Brew in 5 Minutes, 4 Brew Strength Settings & Cleaning Cycle, Easy to Use & Clean, Glass Carafe, 1.1 Liter (37 Fl Ounces)",
+              "product_brand": "VINCI",
+              "dense_rank": 19,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1684,
+              "score": 0.028991596638655463,
+              "product_id": "B081PP9S1V",
+              "product_title": "Single Serve Coffee Maker, K Cup Coffee Maker for Capsule Pod Ground Coffee, 1000W Single Cup Coffee Maker with Permanent Filter 6-14oz Reservoir One-Touch Button Fast Brew & Auto Shut Off, Black",
+              "product_brand": "Stamo",
+              "dense_rank": 10,
+              "bm25_rank": 8,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1708,
+              "score": 0.028693528693528692,
+              "product_id": "B017DOT5EW",
+              "product_title": "GROSCHE Milano Stovetop Espresso Maker Moka Pot 6 espresso Cup - 9.3 oz, Black - Cuban Coffee Maker Stove top coffee maker Moka Italian espresso greca coffee maker brewer percolator",
+              "product_brand": "GROSCHE",
+              "dense_rank": 18,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 50,
+          "filter_reason_counts": {
+            "missing_required_term:grinder": 49,
+            "category_mismatch:coffee_maker_without_grinder": 34,
+            "hit_forbidden_term:coffee maker": 29,
+            "missing_required_term:coffee": 8,
+            "hit_forbidden_term:coffeemaker": 6,
+            "hit_forbidden_term:espresso machine": 2
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 0,
+            "filtered_count": 50
+          },
+          "constraints": {
+            "query": "coffee grinder electric",
+            "core_product_terms": [
+              "grinder"
+            ],
+            "required_terms": [
+              "coffee",
+              "grinder"
+            ],
+            "forbidden_terms": [
+              "coffee maker",
+              "coffeemaker",
+              "espresso machine"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "electric": true
+            },
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: coffee_grinder"
+            ]
+          }
+        },
+        {
+          "query": "coffee grinder electric",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 1691,
+              "score": 0.03177805800756621,
+              "product_id": "B06WLJBVDV",
+              "product_title": "Mixpresso Single Cup Coffee Maker | Personal, Single Serve Coffee Brewer Machine, Compatible with Single-Cups | Quick Brew Technology, Programmable Features, One Touch Function (Black)",
+              "product_brand": "Mixpresso",
+              "dense_rank": 1,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1676,
+              "score": 0.030330882352941176,
+              "product_id": "B07457Z312",
+              "product_title": "Mixpresso 2-In-1 Single Cup Coffee Maker & 14oz Travel Mug Combo | Portable & Lightweight Personal Drip Coffee Brewer & Tumbler Advanced Auto Shut Off Function & Reusable Eco-Friendly Filter",
+              "product_brand": "Mixpresso",
+              "dense_rank": 8,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1687,
+              "score": 0.029051670471052088,
+              "product_id": "B084L54SPY",
+              "product_title": "Vinci Express Cold Brew Electric Coffee Maker | Cold Brew in 5 Minutes, 4 Brew Strength Settings & Cleaning Cycle, Easy to Use & Clean, Glass Carafe, 1.1 Liter (37 Fl Ounces)",
+              "product_brand": "VINCI",
+              "dense_rank": 19,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1684,
+              "score": 0.028991596638655463,
+              "product_id": "B081PP9S1V",
+              "product_title": "Single Serve Coffee Maker, K Cup Coffee Maker for Capsule Pod Ground Coffee, 1000W Single Cup Coffee Maker with Permanent Filter 6-14oz Reservoir One-Touch Button Fast Brew & Auto Shut Off, Black",
+              "product_brand": "Stamo",
+              "dense_rank": 10,
+              "bm25_rank": 8,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1708,
+              "score": 0.028693528693528692,
+              "product_id": "B017DOT5EW",
+              "product_title": "GROSCHE Milano Stovetop Espresso Maker Moka Pot 6 espresso Cup - 9.3 oz, Black - Cuban Coffee Maker Stove top coffee maker Moka Italian espresso greca coffee maker brewer percolator",
+              "product_brand": "GROSCHE",
+              "dense_rank": 18,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 100,
+          "filter_reason_counts": {
+            "missing_required_term:grinder": 99,
+            "missing_required_term:coffee": 35,
+            "category_mismatch:coffee_maker_without_grinder": 34,
+            "hit_forbidden_term:coffee maker": 28,
+            "hit_forbidden_term:coffeemaker": 6,
+            "hit_forbidden_term:espresso machine": 2
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 0,
+            "filtered_count": 100
+          },
+          "constraints": {
+            "query": "coffee grinder electric",
+            "core_product_terms": [
+              "grinder"
+            ],
+            "required_terms": [
+              "coffee",
+              "grinder"
+            ],
+            "forbidden_terms": [
+              "coffee maker",
+              "coffeemaker",
+              "espresso machine"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "electric": true
+            },
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: coffee_grinder"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "dog chew toys aggressive chewers",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "dog chew toys aggressive chewers",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 6337,
+              "score": 0.030886196246139225,
+              "product_id": "B08G8R1Y63",
+              "product_title": "Baby deciduous Teeth Toys 0-3-6-12 Months, Baby Molar Toys, Soft Silicone Teething Toys, Baby Chewing teether Toys (12 Pieces)",
+              "product_brand": "Hvogvok",
+              "dense_rank": 1,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6325,
+              "score": 0.030834914611005692,
+              "product_id": "B08B4PR7ZT",
+              "product_title": "Baby Teething Toys for Babies 0-6-12 Months 4 Textures, Baby Toys 3-6 Months Baby Rattle Baby Teether Teethers for Babies, Infant Toys Baby Toys 0-3 6 to 12 Months, Baby Girl Boy Gifts Toys",
+              "product_brand": "hahaland",
+              "dense_rank": 8,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6355,
+              "score": 0.02964426877470356,
+              "product_id": "B07WXJ7BRZ",
+              "product_title": "Baby Teething Toys for Newborn Infants (6-Pack) Freezer Safe Infant and Toddler Silicone Teethers Soothe Babies Gums, Perfect Baby Shower Gift",
+              "product_brand": "Sperric",
+              "dense_rank": 9,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6028,
+              "score": 0.029206349206349208,
+              "product_id": "B07VV9BCFT",
+              "product_title": "Chew Necklace by GNAWRISHING - 6-Pack - Perfect for Autistic, ADHD, SPD, Oral Motor Children, Kids, Boys, and Girls (Tough, Long-Lasting)",
+              "product_brand": "GNAWRISHING",
+              "dense_rank": 15,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6346,
+              "score": 0.0288981288981289,
+              "product_id": "B07ZWBYGNM",
+              "product_title": "Baby Teething Toys for Newborn (5-Pack) Freezer Safe BPA Free Infant and Toddler Silicone Teethers Soothe Babies Gums, Perfect Baby Shower Gift",
+              "product_brand": "Sperric",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1884,
+              "score": 0.015625,
+              "product_id": "B006W6YHHI",
+              "product_title": "GREENIES Original Regular Natural Dog Dental Care Chews Oral Health Dog Treats, 36 oz. Pack (36 Treats)",
+              "product_brand": "Greenies",
+              "dense_rank": 4,
+              "bm25_rank": null,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 1,
+          "filtered_count": 19,
+          "filter_reason_counts": {
+            "missing_required_term:dog": 14,
+            "hit_forbidden_term:baby": 9,
+            "category_mismatch:not_dog_chew_toy:baby": 9,
+            "hit_forbidden_term:teething": 8,
+            "category_mismatch:not_dog_chew_toy:teething": 8,
+            "hit_forbidden_term:teether": 7,
+            "category_mismatch:not_dog_chew_toy:teether": 7,
+            "hit_forbidden_term:infant": 4,
+            "category_mismatch:not_dog_chew_toy:infant": 4,
+            "hit_forbidden_term:fidget": 4,
+            "category_mismatch:not_dog_chew_toy:fidget": 4,
+            "category_mismatch:dog_product_but_not_chew_toy": 2,
+            "hit_forbidden_term:necklace": 1,
+            "category_mismatch:not_dog_chew_toy:necklace": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog pool": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:pet pool": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog bath": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog mat": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog pen mat": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:puppy pad": 1
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 1,
+            "filtered_count": 19
+          },
+          "constraints": {
+            "query": "dog chew toys aggressive chewers",
+            "core_product_terms": [
+              "dog",
+              "chew",
+              "toy"
+            ],
+            "required_terms": [
+              "dog"
+            ],
+            "forbidden_terms": [
+              "baby",
+              "infant",
+              "teether",
+              "teething",
+              "necklace",
+              "fidget"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "chew",
+              "toy",
+              "aggressive",
+              "chewer"
+            ],
+            "notes": [
+              "matched_rule: dog_chew_toy"
+            ]
+          }
+        },
+        {
+          "query": "dog chew toys aggressive chewers",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 6337,
+              "score": 0.030886196246139225,
+              "product_id": "B08G8R1Y63",
+              "product_title": "Baby deciduous Teeth Toys 0-3-6-12 Months, Baby Molar Toys, Soft Silicone Teething Toys, Baby Chewing teether Toys (12 Pieces)",
+              "product_brand": "Hvogvok",
+              "dense_rank": 1,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6325,
+              "score": 0.030834914611005692,
+              "product_id": "B08B4PR7ZT",
+              "product_title": "Baby Teething Toys for Babies 0-6-12 Months 4 Textures, Baby Toys 3-6 Months Baby Rattle Baby Teether Teethers for Babies, Infant Toys Baby Toys 0-3 6 to 12 Months, Baby Girl Boy Gifts Toys",
+              "product_brand": "hahaland",
+              "dense_rank": 8,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6355,
+              "score": 0.02964426877470356,
+              "product_id": "B07WXJ7BRZ",
+              "product_title": "Baby Teething Toys for Newborn Infants (6-Pack) Freezer Safe Infant and Toddler Silicone Teethers Soothe Babies Gums, Perfect Baby Shower Gift",
+              "product_brand": "Sperric",
+              "dense_rank": 9,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6028,
+              "score": 0.029206349206349208,
+              "product_id": "B07VV9BCFT",
+              "product_title": "Chew Necklace by GNAWRISHING - 6-Pack - Perfect for Autistic, ADHD, SPD, Oral Motor Children, Kids, Boys, and Girls (Tough, Long-Lasting)",
+              "product_brand": "GNAWRISHING",
+              "dense_rank": 15,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6346,
+              "score": 0.0288981288981289,
+              "product_id": "B07ZWBYGNM",
+              "product_title": "Baby Teething Toys for Newborn (5-Pack) Freezer Safe BPA Free Infant and Toddler Silicone Teethers Soothe Babies Gums, Perfect Baby Shower Gift",
+              "product_brand": "Sperric",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1884,
+              "score": 0.02797067901234568,
+              "product_id": "B006W6YHHI",
+              "product_title": "GREENIES Original Regular Natural Dog Dental Care Chews Oral Health Dog Treats, 36 oz. Pack (36 Treats)",
+              "product_brand": "Greenies",
+              "dense_rank": 4,
+              "bm25_rank": 21,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1539,
+              "score": 0.013513513513513514,
+              "product_id": "B083S3ZXDF",
+              "product_title": "Potaroma Electric Flopping Fish 10.5\", Moving Cat Kicker Fish Toy, Floppy Fish Toy for Small Dogs Wiggle Fish Catnip Toys, Motion Kitten Toy Plush Interactive Cat Toys for Exercise, Mice Animal Toys",
+              "product_brand": "Potaroma",
+              "dense_rank": null,
+              "bm25_rank": 14,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 9681,
+              "score": 0.013333333333333334,
+              "product_id": "B082291LFQ",
+              "product_title": "BEAULIFE New 304 Stainless Steel Metal Garden Hose with Nozzle-Flexible, Portable & Lightweight (1 Foot)",
+              "product_brand": "BEAULIFE",
+              "dense_rank": null,
+              "bm25_rank": 15,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2779,
+              "score": 0.01282051282051282,
+              "product_id": "B01LXWX99P",
+              "product_title": "EZOWare 4pc Storage Basket Bins with Lid - Linen lidded Fabric Folding Boxes Cubes Containers - Gray",
+              "product_brand": "EZOWare",
+              "dense_rank": null,
+              "bm25_rank": 18,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7371,
+              "score": 0.011764705882352941,
+              "product_id": "B01LW9L9YR",
+              "product_title": "Activ Life Flying Rings [Pink/Purple] Fun Toys for Girls & Gifts for Christmas Stockings - Cool 2021 Xmas Presents for Kids to Play Outdoor Pool Yard Grand Daughter Niece Granddaughter Friend Ideas",
+              "product_brand": "Activ Life",
+              "dense_rank": null,
+              "bm25_rank": 25,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 5,
+          "filtered_count": 45,
+          "filter_reason_counts": {
+            "missing_required_term:dog": 30,
+            "hit_forbidden_term:fidget": 18,
+            "category_mismatch:not_dog_chew_toy:fidget": 18,
+            "hit_forbidden_term:baby": 14,
+            "category_mismatch:not_dog_chew_toy:baby": 14,
+            "category_mismatch:dog_product_but_not_chew_toy": 10,
+            "hit_forbidden_term:teething": 9,
+            "category_mismatch:not_dog_chew_toy:teething": 9,
+            "hit_forbidden_term:teether": 8,
+            "category_mismatch:not_dog_chew_toy:teether": 8,
+            "hit_forbidden_term:infant": 6,
+            "category_mismatch:not_dog_chew_toy:infant": 6,
+            "category_mismatch:dog_product_but_not_chew_toy:dog bath": 4,
+            "category_mismatch:dog_product_but_not_chew_toy:dog pool": 3,
+            "category_mismatch:dog_product_but_not_chew_toy:pet pool": 2,
+            "hit_forbidden_term:necklace": 1,
+            "category_mismatch:not_dog_chew_toy:necklace": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog mat": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog pen mat": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:puppy pad": 1
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 5,
+            "filtered_count": 45
+          },
+          "constraints": {
+            "query": "dog chew toys aggressive chewers",
+            "core_product_terms": [
+              "dog",
+              "chew",
+              "toy"
+            ],
+            "required_terms": [
+              "dog"
+            ],
+            "forbidden_terms": [
+              "baby",
+              "infant",
+              "teether",
+              "teething",
+              "necklace",
+              "fidget"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "chew",
+              "toy",
+              "aggressive",
+              "chewer"
+            ],
+            "notes": [
+              "matched_rule: dog_chew_toy"
+            ]
+          }
+        },
+        {
+          "query": "dog chew toys aggressive chewers",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 6337,
+              "score": 0.030886196246139225,
+              "product_id": "B08G8R1Y63",
+              "product_title": "Baby deciduous Teeth Toys 0-3-6-12 Months, Baby Molar Toys, Soft Silicone Teething Toys, Baby Chewing teether Toys (12 Pieces)",
+              "product_brand": "Hvogvok",
+              "dense_rank": 1,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6325,
+              "score": 0.030834914611005692,
+              "product_id": "B08B4PR7ZT",
+              "product_title": "Baby Teething Toys for Babies 0-6-12 Months 4 Textures, Baby Toys 3-6 Months Baby Rattle Baby Teether Teethers for Babies, Infant Toys Baby Toys 0-3 6 to 12 Months, Baby Girl Boy Gifts Toys",
+              "product_brand": "hahaland",
+              "dense_rank": 8,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6355,
+              "score": 0.02964426877470356,
+              "product_id": "B07WXJ7BRZ",
+              "product_title": "Baby Teething Toys for Newborn Infants (6-Pack) Freezer Safe Infant and Toddler Silicone Teethers Soothe Babies Gums, Perfect Baby Shower Gift",
+              "product_brand": "Sperric",
+              "dense_rank": 9,
+              "bm25_rank": 6,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6028,
+              "score": 0.029206349206349208,
+              "product_id": "B07VV9BCFT",
+              "product_title": "Chew Necklace by GNAWRISHING - 6-Pack - Perfect for Autistic, ADHD, SPD, Oral Motor Children, Kids, Boys, and Girls (Tough, Long-Lasting)",
+              "product_brand": "GNAWRISHING",
+              "dense_rank": 15,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6346,
+              "score": 0.0288981288981289,
+              "product_id": "B07ZWBYGNM",
+              "product_title": "Baby Teething Toys for Newborn (5-Pack) Freezer Safe BPA Free Infant and Toddler Silicone Teethers Soothe Babies Gums, Perfect Baby Shower Gift",
+              "product_brand": "Sperric",
+              "dense_rank": 14,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1884,
+              "score": 0.02797067901234568,
+              "product_id": "B006W6YHHI",
+              "product_title": "GREENIES Original Regular Natural Dog Dental Care Chews Oral Health Dog Treats, 36 oz. Pack (36 Treats)",
+              "product_brand": "Greenies",
+              "dense_rank": 4,
+              "bm25_rank": 21,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 1539,
+              "score": 0.013513513513513514,
+              "product_id": "B083S3ZXDF",
+              "product_title": "Potaroma Electric Flopping Fish 10.5\", Moving Cat Kicker Fish Toy, Floppy Fish Toy for Small Dogs Wiggle Fish Catnip Toys, Motion Kitten Toy Plush Interactive Cat Toys for Exercise, Mice Animal Toys",
+              "product_brand": "Potaroma",
+              "dense_rank": null,
+              "bm25_rank": 14,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 9681,
+              "score": 0.013333333333333334,
+              "product_id": "B082291LFQ",
+              "product_title": "BEAULIFE New 304 Stainless Steel Metal Garden Hose with Nozzle-Flexible, Portable & Lightweight (1 Foot)",
+              "product_brand": "BEAULIFE",
+              "dense_rank": null,
+              "bm25_rank": 15,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 2779,
+              "score": 0.01282051282051282,
+              "product_id": "B01LXWX99P",
+              "product_title": "EZOWare 4pc Storage Basket Bins with Lid - Linen lidded Fabric Folding Boxes Cubes Containers - Gray",
+              "product_brand": "EZOWare",
+              "dense_rank": null,
+              "bm25_rank": 18,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            },
+            {
+              "id": 7371,
+              "score": 0.011764705882352941,
+              "product_id": "B01LW9L9YR",
+              "product_title": "Activ Life Flying Rings [Pink/Purple] Fun Toys for Girls & Gifts for Christmas Stockings - Cool 2021 Xmas Presents for Kids to Play Outdoor Pool Yard Grand Daughter Niece Granddaughter Friend Ideas",
+              "product_brand": "Activ Life",
+              "dense_rank": null,
+              "bm25_rank": 25,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 5,
+          "filtered_count": 95,
+          "filter_reason_counts": {
+            "missing_required_term:dog": 59,
+            "hit_forbidden_term:fidget": 41,
+            "category_mismatch:not_dog_chew_toy:fidget": 41,
+            "category_mismatch:dog_product_but_not_chew_toy": 30,
+            "hit_forbidden_term:baby": 19,
+            "category_mismatch:not_dog_chew_toy:baby": 19,
+            "hit_forbidden_term:teether": 9,
+            "hit_forbidden_term:teething": 9,
+            "category_mismatch:not_dog_chew_toy:teether": 9,
+            "category_mismatch:not_dog_chew_toy:teething": 9,
+            "category_mismatch:dog_product_but_not_chew_toy:dog bath": 9,
+            "category_mismatch:dog_product_but_not_chew_toy:pet pool": 7,
+            "category_mismatch:dog_product_but_not_chew_toy:dog pool": 7,
+            "hit_forbidden_term:infant": 6,
+            "category_mismatch:not_dog_chew_toy:infant": 6,
+            "hit_forbidden_term:necklace": 1,
+            "category_mismatch:not_dog_chew_toy:necklace": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog mat": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:dog pen mat": 1,
+            "category_mismatch:dog_product_but_not_chew_toy:puppy pad": 1
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 5,
+            "filtered_count": 95
+          },
+          "constraints": {
+            "query": "dog chew toys aggressive chewers",
+            "core_product_terms": [
+              "dog",
+              "chew",
+              "toy"
+            ],
+            "required_terms": [
+              "dog"
+            ],
+            "forbidden_terms": [
+              "baby",
+              "infant",
+              "teether",
+              "teething",
+              "necklace",
+              "fidget"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "chew",
+              "toy",
+              "aggressive",
+              "chewer"
+            ],
+            "notes": [
+              "matched_rule: dog_chew_toy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "wireless mouse laptop",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "wireless mouse laptop",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 2151,
+              "score": 0.03252247488101534,
+              "product_id": "B00WEVLE30",
+              "product_title": "VersionTECH. Wired Gaming Mouse, Ergonomic USB Optical Mouse Mice with Chroma RGB Backlit, 1200 to 3600 DPI for Laptop PC Computer Games & Work –Black",
+              "product_brand": "VersionTECH.",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2150,
+              "score": 0.03200204813108039,
+              "product_id": "B016Y2BVKA",
+              "product_title": "havit Wired Gaming Keyboard Mouse Combo LED Rainbow Backlit Gaming Keyboard RGB Gaming Mouse Ergonomic Wrist Rest 104 Keys Keyboard Mouse 4800 DPI for Windows & Mac PC Gamers (Black)",
+              "product_brand": "havit",
+              "dense_rank": 2,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4864,
+              "score": 0.03076923076923077,
+              "product_id": "B098DZKN9K",
+              "product_title": "Wireless Headphones Over Ear 60H Playtime, Wireless5.0 Headset with HD Mic, Deep Bass Foldable Wired/Wireless Headphones for Phone/TV/Kids, Adults",
+              "product_brand": "LAIZGO",
+              "dense_rank": 5,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4726,
+              "score": 0.027526395173453996,
+              "product_id": "B07PNP7GTF",
+              "product_title": "Wireless HDMI Display Dongle Adapter, iBosi Cheng Full HD 1080P WiFi Screen Mirroring Adapter Cast iPhone/iPad/iOS/Android to HDTV/Projector/Monitor,Supports Mac & Windows Devices",
+              "product_brand": "iBosi Cheng",
+              "dense_rank": 18,
+              "bm25_rank": 8,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2894,
+              "score": 0.02668564312399929,
+              "product_id": "B07SBK9LRY",
+              "product_title": "HP Elite Desktop PC Computer Intel Core i5 3.1-GHz, 8 gb Ram, 1 TB Hard Drive, DVDRW, 19 Inch LCD Monitor, Keyboard, Mouse, Wireless WiFi, Windows 10 (Renewed)",
+              "product_brand": "HP",
+              "dense_rank": 17,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 20,
+          "filter_reason_counts": {
+            "category_mismatch:not_mouse_device": 13,
+            "missing_required_term:mouse": 11,
+            "missing_attribute:wireless": 5,
+            "hit_forbidden_term:wired": 4,
+            "attribute_conflict:wireless_query_but_wired_candidate": 4,
+            "category_mismatch:wireless headphones": 2,
+            "category_mismatch:mickey mouse": 2,
+            "category_mismatch:gaming keyboard mouse combo": 1,
+            "category_mismatch:keyboard mouse combo": 1,
+            "category_mismatch:hdmi display dongle": 1,
+            "category_mismatch:display dongle": 1,
+            "category_mismatch:desktop pc": 1,
+            "category_mismatch:computer intel": 1,
+            "category_mismatch:bluetooth adapter": 1,
+            "category_mismatch:building kit": 1,
+            "category_mismatch:lego art": 1
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 0,
+            "filtered_count": 20
+          },
+          "constraints": {
+            "query": "wireless mouse laptop",
+            "core_product_terms": [
+              "mouse"
+            ],
+            "required_terms": [
+              "mouse"
+            ],
+            "forbidden_terms": [
+              "wired",
+              "corded"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "wireless": true
+            },
+            "soft_terms": [
+              "laptop"
+            ],
+            "notes": [
+              "matched_rule: mouse_with_optional_wireless"
+            ]
+          }
+        },
+        {
+          "query": "wireless mouse laptop",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 2151,
+              "score": 0.03252247488101534,
+              "product_id": "B00WEVLE30",
+              "product_title": "VersionTECH. Wired Gaming Mouse, Ergonomic USB Optical Mouse Mice with Chroma RGB Backlit, 1200 to 3600 DPI for Laptop PC Computer Games & Work –Black",
+              "product_brand": "VersionTECH.",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2150,
+              "score": 0.03200204813108039,
+              "product_id": "B016Y2BVKA",
+              "product_title": "havit Wired Gaming Keyboard Mouse Combo LED Rainbow Backlit Gaming Keyboard RGB Gaming Mouse Ergonomic Wrist Rest 104 Keys Keyboard Mouse 4800 DPI for Windows & Mac PC Gamers (Black)",
+              "product_brand": "havit",
+              "dense_rank": 2,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4864,
+              "score": 0.03076923076923077,
+              "product_id": "B098DZKN9K",
+              "product_title": "Wireless Headphones Over Ear 60H Playtime, Wireless5.0 Headset with HD Mic, Deep Bass Foldable Wired/Wireless Headphones for Phone/TV/Kids, Adults",
+              "product_brand": "LAIZGO",
+              "dense_rank": 5,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4726,
+              "score": 0.027526395173453996,
+              "product_id": "B07PNP7GTF",
+              "product_title": "Wireless HDMI Display Dongle Adapter, iBosi Cheng Full HD 1080P WiFi Screen Mirroring Adapter Cast iPhone/iPad/iOS/Android to HDTV/Projector/Monitor,Supports Mac & Windows Devices",
+              "product_brand": "iBosi Cheng",
+              "dense_rank": 18,
+              "bm25_rank": 8,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4724,
+              "score": 0.027031740495291244,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 34,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 50,
+          "filter_reason_counts": {
+            "category_mismatch:not_mouse_device": 43,
+            "missing_required_term:mouse": 37,
+            "attribute_conflict:wireless_query_but_wired_candidate": 8,
+            "hit_forbidden_term:wired": 7,
+            "missing_attribute:wireless": 5,
+            "category_mismatch:wireless headphones": 3,
+            "category_mismatch:mickey mouse": 3,
+            "category_mismatch:gaming keyboard mouse combo": 1,
+            "category_mismatch:keyboard mouse combo": 1,
+            "category_mismatch:hdmi display dongle": 1,
+            "category_mismatch:display dongle": 1,
+            "category_mismatch:bluetooth adapter": 1,
+            "category_mismatch:desktop pc": 1,
+            "category_mismatch:computer intel": 1,
+            "category_mismatch:building kit": 1,
+            "category_mismatch:lego art": 1,
+            "category_mismatch:laptop computer": 1
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 0,
+            "filtered_count": 50
+          },
+          "constraints": {
+            "query": "wireless mouse laptop",
+            "core_product_terms": [
+              "mouse"
+            ],
+            "required_terms": [
+              "mouse"
+            ],
+            "forbidden_terms": [
+              "wired",
+              "corded"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "wireless": true
+            },
+            "soft_terms": [
+              "laptop"
+            ],
+            "notes": [
+              "matched_rule: mouse_with_optional_wireless"
+            ]
+          }
+        },
+        {
+          "query": "wireless mouse laptop",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 2151,
+              "score": 0.03252247488101534,
+              "product_id": "B00WEVLE30",
+              "product_title": "VersionTECH. Wired Gaming Mouse, Ergonomic USB Optical Mouse Mice with Chroma RGB Backlit, 1200 to 3600 DPI for Laptop PC Computer Games & Work –Black",
+              "product_brand": "VersionTECH.",
+              "dense_rank": 1,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2150,
+              "score": 0.03200204813108039,
+              "product_id": "B016Y2BVKA",
+              "product_title": "havit Wired Gaming Keyboard Mouse Combo LED Rainbow Backlit Gaming Keyboard RGB Gaming Mouse Ergonomic Wrist Rest 104 Keys Keyboard Mouse 4800 DPI for Windows & Mac PC Gamers (Black)",
+              "product_brand": "havit",
+              "dense_rank": 2,
+              "bm25_rank": 3,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4864,
+              "score": 0.03076923076923077,
+              "product_id": "B098DZKN9K",
+              "product_title": "Wireless Headphones Over Ear 60H Playtime, Wireless5.0 Headset with HD Mic, Deep Bass Foldable Wired/Wireless Headphones for Phone/TV/Kids, Adults",
+              "product_brand": "LAIZGO",
+              "dense_rank": 5,
+              "bm25_rank": 5,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4726,
+              "score": 0.027526395173453996,
+              "product_id": "B07PNP7GTF",
+              "product_title": "Wireless HDMI Display Dongle Adapter, iBosi Cheng Full HD 1080P WiFi Screen Mirroring Adapter Cast iPhone/iPad/iOS/Android to HDTV/Projector/Monitor,Supports Mac & Windows Devices",
+              "product_brand": "iBosi Cheng",
+              "dense_rank": 18,
+              "bm25_rank": 8,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4724,
+              "score": 0.027031740495291244,
+              "product_id": "B085LB5Y8M",
+              "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+              "product_brand": "Techkey",
+              "dense_rank": 34,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 100,
+          "filter_reason_counts": {
+            "category_mismatch:not_mouse_device": 91,
+            "missing_required_term:mouse": 83,
+            "hit_forbidden_term:wired": 9,
+            "attribute_conflict:wireless_query_but_wired_candidate": 9,
+            "missing_attribute:wireless": 7,
+            "category_mismatch:wireless headphones": 3,
+            "category_mismatch:mickey mouse": 3,
+            "category_mismatch:hdmi adapter": 2,
+            "category_mismatch:gaming keyboard mouse combo": 1,
+            "category_mismatch:keyboard mouse combo": 1,
+            "category_mismatch:hdmi display dongle": 1,
+            "category_mismatch:display dongle": 1,
+            "category_mismatch:bluetooth adapter": 1,
+            "category_mismatch:desktop pc": 1,
+            "category_mismatch:computer intel": 1,
+            "category_mismatch:building kit": 1,
+            "category_mismatch:lego art": 1,
+            "category_mismatch:laptop computer": 1
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 0,
+            "filtered_count": 100
+          },
+          "constraints": {
+            "query": "wireless mouse laptop",
+            "core_product_terms": [
+              "mouse"
+            ],
+            "required_terms": [
+              "mouse"
+            ],
+            "forbidden_terms": [
+              "wired",
+              "corded"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "wireless": true
+            },
+            "soft_terms": [
+              "laptop"
+            ],
+            "notes": [
+              "matched_rule: mouse_with_optional_wireless"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "yoga mat non slip thick",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "yoga mat non slip thick",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 4808,
+              "score": 0.030117753623188408,
+              "product_id": "B088KDPZ82",
+              "product_title": "SHU UFANRO Pee Pads for Dog 65\"x48\"/72\"x72\" Washable Reusable Dog Pads Non-Slip Puppy Pad Extra Large Heavy Absorbency Puppy Pee Pads Quick Dry Whelping Pads for Dogs Waterproof for Dog Playpen/Crate",
+              "product_brand": "SHU UFANRO",
+              "dense_rank": 9,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4814,
+              "score": 0.02964254577157803,
+              "product_id": "B08QRB8QWW",
+              "product_title": "LOOBANI 2 Packs Extra Large Reusable Dog Mat for Floor, Non-Slip Washable Pee Pad for Dogs, Fast Absorbent Pet Whelping Pads, Puppy Playpen Mat for Incontinence, Housebreak, Crate (72\"x72\"-Mix)",
+              "product_brand": "LOOBANI",
+              "dense_rank": 2,
+              "bm25_rank": 14,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2494,
+              "score": 0.029051670471052088,
+              "product_id": "B0857B54F5",
+              "product_title": "Silicone Placemats for Crafts, Non-Slip Heat Resistant, Reusable Silicone Kids Mat for Refrigerator Drawers, Jewelry, Casting, Epoxy Resin, Glitter Slime, DIY Sheet, Pastry Dough Pad (2/Pack) Clear",
+              "product_brand": "PaBUSIOr",
+              "dense_rank": 19,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6472,
+              "score": 0.028370221327967807,
+              "product_id": "B07RKS5XYL",
+              "product_title": "iHomeGarden Tummy Time Water Mat Infant Toys Inflatable Baby Water Mat for Toddlers, Water Play Mat Tummy Time Mat Early Development Activity Centers for 3 6 9 Month Newborn Boy Girl Fun Time",
+              "product_brand": "iHomeGarden",
+              "dense_rank": 11,
+              "bm25_rank": 10,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6471,
+              "score": 0.0259915611814346,
+              "product_id": "B07PZ6WK1G",
+              "product_title": "MAGIFIRE Tummy Time Water Mat, Baby Water Mat Infant Inflatable Play Mat for 3 6 9 12 Months Newborn Boys Girls",
+              "product_brand": "MAGIFIRE",
+              "dense_rank": 15,
+              "bm25_rank": 19,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 20,
+          "filter_reason_counts": {
+            "missing_required_term:yoga": 18,
+            "missing_required_term:mat": 6,
+            "hit_forbidden_term:dog mat": 2,
+            "category_mismatch:dog mat": 2,
+            "hit_forbidden_term:baby water mat": 2,
+            "category_mismatch:baby water mat": 2
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 0,
+            "filtered_count": 20
+          },
+          "constraints": {
+            "query": "yoga mat non slip thick",
+            "core_product_terms": [
+              "yoga",
+              "mat"
+            ],
+            "required_terms": [
+              "yoga",
+              "mat"
+            ],
+            "forbidden_terms": [
+              "dog mat",
+              "car mat",
+              "floor mat",
+              "bath mat",
+              "placemat",
+              "baby water mat"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "non_slip": true,
+              "thick": true
+            },
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: yoga_mat"
+            ]
+          }
+        },
+        {
+          "query": "yoga mat non slip thick",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 4808,
+              "score": 0.030117753623188408,
+              "product_id": "B088KDPZ82",
+              "product_title": "SHU UFANRO Pee Pads for Dog 65\"x48\"/72\"x72\" Washable Reusable Dog Pads Non-Slip Puppy Pad Extra Large Heavy Absorbency Puppy Pee Pads Quick Dry Whelping Pads for Dogs Waterproof for Dog Playpen/Crate",
+              "product_brand": "SHU UFANRO",
+              "dense_rank": 9,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4814,
+              "score": 0.02964254577157803,
+              "product_id": "B08QRB8QWW",
+              "product_title": "LOOBANI 2 Packs Extra Large Reusable Dog Mat for Floor, Non-Slip Washable Pee Pad for Dogs, Fast Absorbent Pet Whelping Pads, Puppy Playpen Mat for Incontinence, Housebreak, Crate (72\"x72\"-Mix)",
+              "product_brand": "LOOBANI",
+              "dense_rank": 2,
+              "bm25_rank": 14,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2494,
+              "score": 0.029051670471052088,
+              "product_id": "B0857B54F5",
+              "product_title": "Silicone Placemats for Crafts, Non-Slip Heat Resistant, Reusable Silicone Kids Mat for Refrigerator Drawers, Jewelry, Casting, Epoxy Resin, Glitter Slime, DIY Sheet, Pastry Dough Pad (2/Pack) Clear",
+              "product_brand": "PaBUSIOr",
+              "dense_rank": 19,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6472,
+              "score": 0.028370221327967807,
+              "product_id": "B07RKS5XYL",
+              "product_title": "iHomeGarden Tummy Time Water Mat Infant Toys Inflatable Baby Water Mat for Toddlers, Water Play Mat Tummy Time Mat Early Development Activity Centers for 3 6 9 Month Newborn Boy Girl Fun Time",
+              "product_brand": "iHomeGarden",
+              "dense_rank": 11,
+              "bm25_rank": 10,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9973,
+              "score": 0.026279628993473032,
+              "product_id": "B07GXS4YMN",
+              "product_title": "Piano Musical Mat for Kids, Toddlers Dance Mat Early Education Music Toys for 1-3 Year Old Baby Boys Girls Birthday Christmas Xmas Gifts for 1 2 3 Year Old Girl Boy Gift Age 1-3 Stocking Stuffers Pink",
+              "product_brand": "DITHIN",
+              "dense_rank": 22,
+              "bm25_rank": 11,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 50,
+          "filter_reason_counts": {
+            "missing_required_term:yoga": 47,
+            "missing_required_term:mat": 17,
+            "hit_forbidden_term:baby water mat": 3,
+            "category_mismatch:baby water mat": 3,
+            "hit_forbidden_term:dog mat": 2,
+            "category_mismatch:dog mat": 2,
+            "hit_forbidden_term:bath mat": 1,
+            "category_mismatch:bath mat": 1
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 0,
+            "filtered_count": 50
+          },
+          "constraints": {
+            "query": "yoga mat non slip thick",
+            "core_product_terms": [
+              "yoga",
+              "mat"
+            ],
+            "required_terms": [
+              "yoga",
+              "mat"
+            ],
+            "forbidden_terms": [
+              "dog mat",
+              "car mat",
+              "floor mat",
+              "bath mat",
+              "placemat",
+              "baby water mat"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "non_slip": true,
+              "thick": true
+            },
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: yoga_mat"
+            ]
+          }
+        },
+        {
+          "query": "yoga mat non slip thick",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 4808,
+              "score": 0.030117753623188408,
+              "product_id": "B088KDPZ82",
+              "product_title": "SHU UFANRO Pee Pads for Dog 65\"x48\"/72\"x72\" Washable Reusable Dog Pads Non-Slip Puppy Pad Extra Large Heavy Absorbency Puppy Pee Pads Quick Dry Whelping Pads for Dogs Waterproof for Dog Playpen/Crate",
+              "product_brand": "SHU UFANRO",
+              "dense_rank": 9,
+              "bm25_rank": 4,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4814,
+              "score": 0.02964254577157803,
+              "product_id": "B08QRB8QWW",
+              "product_title": "LOOBANI 2 Packs Extra Large Reusable Dog Mat for Floor, Non-Slip Washable Pee Pad for Dogs, Fast Absorbent Pet Whelping Pads, Puppy Playpen Mat for Incontinence, Housebreak, Crate (72\"x72\"-Mix)",
+              "product_brand": "LOOBANI",
+              "dense_rank": 2,
+              "bm25_rank": 14,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2494,
+              "score": 0.029051670471052088,
+              "product_id": "B0857B54F5",
+              "product_title": "Silicone Placemats for Crafts, Non-Slip Heat Resistant, Reusable Silicone Kids Mat for Refrigerator Drawers, Jewelry, Casting, Epoxy Resin, Glitter Slime, DIY Sheet, Pastry Dough Pad (2/Pack) Clear",
+              "product_brand": "PaBUSIOr",
+              "dense_rank": 19,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6472,
+              "score": 0.028370221327967807,
+              "product_id": "B07RKS5XYL",
+              "product_title": "iHomeGarden Tummy Time Water Mat Infant Toys Inflatable Baby Water Mat for Toddlers, Water Play Mat Tummy Time Mat Early Development Activity Centers for 3 6 9 Month Newborn Boy Girl Fun Time",
+              "product_brand": "iHomeGarden",
+              "dense_rank": 11,
+              "bm25_rank": 10,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9973,
+              "score": 0.026279628993473032,
+              "product_id": "B07GXS4YMN",
+              "product_title": "Piano Musical Mat for Kids, Toddlers Dance Mat Early Education Music Toys for 1-3 Year Old Baby Boys Girls Birthday Christmas Xmas Gifts for 1 2 3 Year Old Girl Boy Gift Age 1-3 Stocking Stuffers Pink",
+              "product_brand": "DITHIN",
+              "dense_rank": 22,
+              "bm25_rank": 11,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [],
+          "kept_count_after_filter": 0,
+          "filtered_count": 100,
+          "filter_reason_counts": {
+            "missing_required_term:yoga": 89,
+            "missing_required_term:mat": 56,
+            "hit_forbidden_term:baby water mat": 3,
+            "category_mismatch:baby water mat": 3,
+            "hit_forbidden_term:dog mat": 2,
+            "category_mismatch:dog mat": 2,
+            "hit_forbidden_term:bath mat": 1,
+            "category_mismatch:bath mat": 1
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 0,
+            "filtered_count": 100
+          },
+          "constraints": {
+            "query": "yoga mat non slip thick",
+            "core_product_terms": [
+              "yoga",
+              "mat"
+            ],
+            "required_terms": [
+              "yoga",
+              "mat"
+            ],
+            "forbidden_terms": [
+              "dog mat",
+              "car mat",
+              "floor mat",
+              "bath mat",
+              "placemat",
+              "baby water mat"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {
+              "non_slip": true,
+              "thick": true
+            },
+            "soft_terms": [],
+            "notes": [
+              "matched_rule: yoga_mat"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "kids backpack school",
+      "max_pool_size": 100,
+      "dense_max_candidate_count": 100,
+      "bm25_max_candidate_count": 100,
+      "pool_reports": [
+        {
+          "query": "kids backpack school",
+          "pool_size": 20,
+          "dense_candidate_count": 20,
+          "bm25_candidate_count": 20,
+          "rrf_candidate_count": 20,
+          "before_filter_top5": [
+            {
+              "id": 408,
+              "score": 0.030117753623188408,
+              "product_id": "B00K8E0JGS",
+              "product_title": "My Weird School Special: Back to School, Weird Kids Rule!",
+              "product_brand": "",
+              "dense_rank": 4,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 4254,
+              "score": 0.01639344262295082,
+              "product_id": "B07K6BGV5J",
+              "product_title": "Rice Krispies Treats Mini Marshmallow Snack Bars, Kids Snacks, School Lunch, Single Serve, Original, 12.4oz Box (32 Bars)",
+              "product_brand": "Rice Krispies",
+              "dense_rank": null,
+              "bm25_rank": 1,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2812,
+              "score": 0.01639344262295082,
+              "product_id": "B0868GXPPL",
+              "product_title": "ASHION Kids Basketball Shoes Boys Girls High-Top Sneakers Non-Slip Sport Shoes(Little Kid/Big Kid)",
+              "product_brand": "ASHION",
+              "dense_rank": 1,
+              "bm25_rank": null,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1559,
+              "score": 0.016129032258064516,
+              "product_id": "B074KV9TT4",
+              "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook",
+              "product_brand": "MATEIN",
+              "dense_rank": null,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9342,
+              "score": 0.016129032258064516,
+              "product_id": "B07NSTW7BT",
+              "product_title": "Kindi Kids Snack Time Friends - Pre-School Play Doll, Marsha Mello - for Ages 3+ | Changeable Clothes and Removable Shoes - Fun Snack-Time Play, for Imaginative Kids",
+              "product_brand": "Kindi Kids",
+              "dense_rank": 2,
+              "bm25_rank": null,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1559,
+              "score": 0.016129032258064516,
+              "product_id": "B074KV9TT4",
+              "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook",
+              "product_brand": "MATEIN",
+              "dense_rank": null,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 1,
+          "filtered_count": 19,
+          "filter_reason_counts": {
+            "category_mismatch:not_backpack_title": 19,
+            "missing_required_term:backpack": 14,
+            "hit_forbidden_term:snack": 5,
+            "category_mismatch:not_backpack:snack": 5,
+            "hit_forbidden_term:shoe": 4,
+            "category_mismatch:not_backpack:shoe": 4,
+            "category_mismatch:not_backpack:lunch box": 4,
+            "hit_forbidden_term:toy": 3,
+            "category_mismatch:not_backpack:toy": 3,
+            "category_mismatch:not_backpack:potato crisps": 2,
+            "hit_forbidden_term:book": 2,
+            "category_mismatch:not_backpack:book": 2,
+            "category_mismatch:not_backpack:fruit on the go": 1,
+            "category_mismatch:not_backpack:water bottle": 1,
+            "hit_forbidden_term:kindle": 1,
+            "category_mismatch:not_backpack:kindle": 1,
+            "category_mismatch:not_backpack:mechanical pencil": 1,
+            "category_mismatch:not_backpack:ballpoint pen": 1
+          },
+          "filter_summary": {
+            "input_count": 20,
+            "kept_count": 1,
+            "filtered_count": 19
+          },
+          "constraints": {
+            "query": "kids backpack school",
+            "core_product_terms": [
+              "backpack"
+            ],
+            "required_terms": [
+              "backpack"
+            ],
+            "forbidden_terms": [
+              "snack",
+              "shoe",
+              "book",
+              "toy",
+              "kindle"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "kids",
+              "school"
+            ],
+            "notes": [
+              "matched_rule: backpack"
+            ]
+          }
+        },
+        {
+          "query": "kids backpack school",
+          "pool_size": 50,
+          "dense_candidate_count": 50,
+          "bm25_candidate_count": 50,
+          "rrf_candidate_count": 50,
+          "before_filter_top5": [
+            {
+              "id": 408,
+              "score": 0.030117753623188408,
+              "product_id": "B00K8E0JGS",
+              "product_title": "My Weird School Special: Back to School, Weird Kids Rule!",
+              "product_brand": "",
+              "dense_rank": 4,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9342,
+              "score": 0.02832415420928403,
+              "product_id": "B07NSTW7BT",
+              "product_title": "Kindi Kids Snack Time Friends - Pre-School Play Doll, Marsha Mello - for Ages 3+ | Changeable Clothes and Removable Shoes - Fun Snack-Time Play, for Imaginative Kids",
+              "product_brand": "Kindi Kids",
+              "dense_rank": 2,
+              "bm25_rank": 22,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1559,
+              "score": 0.02736498731424429,
+              "product_id": "B074KV9TT4",
+              "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook",
+              "product_brand": "MATEIN",
+              "dense_rank": 29,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2162,
+              "score": 0.02574682290807064,
+              "product_id": "B07PPH5DKJ",
+              "product_title": "eKoi Cute Kawaii Creative Korean Novelty Non Bleed Mini Carrot Highlighter Pen Marker for School Student Office Kids Play Study Stationery Supplies (6 Assorted Color Pack) …",
+              "product_brand": "eKoi Back to School",
+              "dense_rank": 23,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6515,
+              "score": 0.02357456140350877,
+              "product_id": "B07XCJQ6TK",
+              "product_title": "RaboSky Bean Bag Toss Game for Kids - Cool Toddler Toy Gifts for 2 3 4 5 Year Old Boys Birthday, Interactive Sports & Outdoor Play Toys for Kids Age 12 13 23 24 34 35, Dinosaur & Turtle Cornhole Game",
+              "product_brand": "RaboSky",
+              "dense_rank": 16,
+              "bm25_rank": 36,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1559,
+              "score": 0.02736498731424429,
+              "product_id": "B074KV9TT4",
+              "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook",
+              "product_brand": "MATEIN",
+              "dense_rank": 29,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 1,
+          "filtered_count": 49,
+          "filter_reason_counts": {
+            "category_mismatch:not_backpack_title": 49,
+            "missing_required_term:backpack": 40,
+            "hit_forbidden_term:toy": 9,
+            "category_mismatch:not_backpack:toy": 9,
+            "hit_forbidden_term:shoe": 7,
+            "category_mismatch:not_backpack:shoe": 7,
+            "hit_forbidden_term:snack": 6,
+            "category_mismatch:not_backpack:snack": 6,
+            "category_mismatch:not_backpack:lunch box": 4,
+            "hit_forbidden_term:book": 3,
+            "category_mismatch:not_backpack:book": 3,
+            "category_mismatch:not_backpack:water bottle": 3,
+            "category_mismatch:not_backpack:potato crisps": 2,
+            "category_mismatch:not_backpack:fruit on the go": 1,
+            "hit_forbidden_term:kindle": 1,
+            "category_mismatch:not_backpack:kindle": 1,
+            "category_mismatch:not_backpack:mechanical pencil": 1,
+            "category_mismatch:not_backpack:ballpoint pen": 1
+          },
+          "filter_summary": {
+            "input_count": 50,
+            "kept_count": 1,
+            "filtered_count": 49
+          },
+          "constraints": {
+            "query": "kids backpack school",
+            "core_product_terms": [
+              "backpack"
+            ],
+            "required_terms": [
+              "backpack"
+            ],
+            "forbidden_terms": [
+              "snack",
+              "shoe",
+              "book",
+              "toy",
+              "kindle"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "kids",
+              "school"
+            ],
+            "notes": [
+              "matched_rule: backpack"
+            ]
+          }
+        },
+        {
+          "query": "kids backpack school",
+          "pool_size": 100,
+          "dense_candidate_count": 100,
+          "bm25_candidate_count": 100,
+          "rrf_candidate_count": 100,
+          "before_filter_top5": [
+            {
+              "id": 408,
+              "score": 0.030117753623188408,
+              "product_id": "B00K8E0JGS",
+              "product_title": "My Weird School Special: Back to School, Weird Kids Rule!",
+              "product_brand": "",
+              "dense_rank": 4,
+              "bm25_rank": 9,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 9342,
+              "score": 0.02832415420928403,
+              "product_id": "B07NSTW7BT",
+              "product_title": "Kindi Kids Snack Time Friends - Pre-School Play Doll, Marsha Mello - for Ages 3+ | Changeable Clothes and Removable Shoes - Fun Snack-Time Play, for Imaginative Kids",
+              "product_brand": "Kindi Kids",
+              "dense_rank": 2,
+              "bm25_rank": 22,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 1559,
+              "score": 0.02736498731424429,
+              "product_id": "B074KV9TT4",
+              "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook",
+              "product_brand": "MATEIN",
+              "dense_rank": 29,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 2162,
+              "score": 0.02574682290807064,
+              "product_id": "B07PPH5DKJ",
+              "product_title": "eKoi Cute Kawaii Creative Korean Novelty Non Bleed Mini Carrot Highlighter Pen Marker for School Student Office Kids Play Study Stationery Supplies (6 Assorted Color Pack) …",
+              "product_brand": "eKoi Back to School",
+              "dense_rank": 23,
+              "bm25_rank": 13,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            },
+            {
+              "id": 6515,
+              "score": 0.02357456140350877,
+              "product_id": "B07XCJQ6TK",
+              "product_title": "RaboSky Bean Bag Toss Game for Kids - Cool Toddler Toy Gifts for 2 3 4 5 Year Old Boys Birthday, Interactive Sports & Outdoor Play Toys for Kids Age 12 13 23 24 34 35, Dinosaur & Turtle Cornhole Game",
+              "product_brand": "RaboSky",
+              "dense_rank": 16,
+              "bm25_rank": 36,
+              "source": null,
+              "keep": null,
+              "filter_reasons": []
+            }
+          ],
+          "after_filter_top5": [
+            {
+              "id": 1559,
+              "score": 0.02736498731424429,
+              "product_id": "B074KV9TT4",
+              "product_title": "Business Travel Backpack, Matein Laptop Backpack with Usb Charging Port for Men Womens Boys Girls, Anti Theft Water Resistant College School Bookbag Computer Backpack Fits 15.6 Inch Laptop Notebook",
+              "product_brand": "MATEIN",
+              "dense_rank": 29,
+              "bm25_rank": 2,
+              "source": null,
+              "keep": true,
+              "filter_reasons": []
+            }
+          ],
+          "kept_count_after_filter": 1,
+          "filtered_count": 99,
+          "filter_reason_counts": {
+            "category_mismatch:not_backpack_title": 98,
+            "missing_required_term:backpack": 86,
+            "hit_forbidden_term:toy": 23,
+            "category_mismatch:not_backpack:toy": 23,
+            "hit_forbidden_term:shoe": 8,
+            "category_mismatch:not_backpack:shoe": 8,
+            "hit_forbidden_term:snack": 6,
+            "category_mismatch:not_backpack:snack": 6,
+            "hit_forbidden_term:book": 6,
+            "category_mismatch:not_backpack:book": 6,
+            "category_mismatch:not_backpack:water bottle": 4,
+            "category_mismatch:not_backpack:lunch box": 4,
+            "category_mismatch:not_backpack:potato crisps": 2,
+            "category_mismatch:not_backpack:fruit on the go": 1,
+            "hit_forbidden_term:kindle": 1,
+            "category_mismatch:not_backpack:kindle": 1,
+            "category_mismatch:not_backpack:mechanical pencil": 1,
+            "category_mismatch:not_backpack:ballpoint pen": 1,
+            "category_mismatch:backpack_accessory:keychain": 1,
+            "category_mismatch:backpack_accessory:attaches to keys backpack": 1,
+            "category_mismatch:backpack_accessory:fidget toy": 1,
+            "category_mismatch:backpack_accessory:fidget toys": 1,
+            "category_mismatch:backpack_accessory:bubble pop": 1
+          },
+          "filter_summary": {
+            "input_count": 100,
+            "kept_count": 1,
+            "filtered_count": 99
+          },
+          "constraints": {
+            "query": "kids backpack school",
+            "core_product_terms": [
+              "backpack"
+            ],
+            "required_terms": [
+              "backpack"
+            ],
+            "forbidden_terms": [
+              "snack",
+              "shoe",
+              "book",
+              "toy",
+              "kindle"
+            ],
+            "model_constraints": {},
+            "attribute_constraints": {},
+            "soft_terms": [
+              "kids",
+              "school"
+            ],
+            "notes": [
+              "matched_rule: backpack"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "overall_summary": {
+    "query_count": 10,
+    "pool_sizes": [
+      20,
+      50,
+      100
+    ],
+    "report_path": "D:\\a2a-shopping-guide\\artifacts\\candidate_pool_reports\\candidate_pool_compare.json"
+  }
+}

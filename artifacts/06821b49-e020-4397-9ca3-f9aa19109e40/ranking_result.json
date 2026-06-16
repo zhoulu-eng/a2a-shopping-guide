@@ -1,0 +1,183 @@
+{
+  "task_id": "06821b49-e020-4397-9ca3-f9aa19109e40",
+  "name": "ranking_result",
+  "timestamp": "2026-06-16T13:14:00.330882",
+  "data": {
+    "query": "iphone 12 phone case",
+    "top_k": 5,
+    "ranking_features": [
+      {
+        "product_id": "B08GYQ8BYM",
+        "title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+        "brand": null,
+        "vector_score": 0.569,
+        "title_overlap": 1.0,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4991
+      },
+      {
+        "product_id": "B091T37BN9",
+        "title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+        "brand": null,
+        "vector_score": 0.5904,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4316
+      },
+      {
+        "product_id": "B081T1SSQN",
+        "title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+        "brand": null,
+        "vector_score": 0.57,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4245
+      },
+      {
+        "product_id": "B07PMJW4BN",
+        "title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+        "brand": null,
+        "vector_score": 0.5612,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4214
+      },
+      {
+        "product_id": "B075R8Y2FZ",
+        "title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+        "brand": null,
+        "vector_score": 0.5425,
+        "title_overlap": 0.75,
+        "bullet_overlap": 0.0,
+        "description_overlap": 0.0,
+        "query_coverage": 0.0,
+        "final_score": 0.4149
+      }
+    ],
+    "ranking_result": [
+      {
+        "rank": 1,
+        "product_id": "B08GYQ8BYM",
+        "product_title": "LuckyLight Custom Phone Case for iPhone 12 11 Pro Max X XR XS 8 7 Plus, Design Your Own iPhone Case with Photo and Text (20 Fonts & 50 Colors), Real Cool & Funny Personalized Picture Case",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.5689909421411932,
+        "final_score": 0.4991468297494176,
+        "ranking_features": {
+          "vector_score": 0.5689909421411932,
+          "title_overlap": 1.0,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 2,
+        "product_id": "B091T37BN9",
+        "product_title": "Cordking iPhone 11 Case, Silicone Ultra Slim Shockproof Phone Case with [Soft Anti-Scratch Microfiber Lining], 6.1 inch, Midnight Green",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.5903740685491234,
+        "final_score": 0.43163092399219316,
+        "ranking_features": {
+          "vector_score": 0.5903740685491234,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 3,
+        "product_id": "B081T1SSQN",
+        "product_title": "LuGeKe Sword Phone Case for iPhone 11,Cool Patterned Boys Design Case Cover,Sofr TPU Anti-Stratch Bumper Protective Cool Boys Phonecase(Sword)",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.5700343387607303,
+        "final_score": 0.42451201856625553,
+        "ranking_features": {
+          "vector_score": 0.5700343387607303,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 4,
+        "product_id": "B07PMJW4BN",
+        "product_title": "UNBREAKcable Universal Waterproof Pouch, IPX8 Waterproof Dry Bag Underwater Case for iPhone 12 Pro Max/11/Xs Max/XR/X/8 Plus Galaxy Pixel up to 7\", for Beach Kayaking Travel or Bath-2 Pack, Clear",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.5611791592056026,
+        "final_score": 0.4214127057219609,
+        "ranking_features": {
+          "vector_score": 0.5611791592056026,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      },
+      {
+        "rank": 5,
+        "product_id": "B075R8Y2FZ",
+        "product_title": "TORRAS Crystal Clear Compatible for iPhone 8 Plus Case/iPhone 7 Plus Case 5.5 inch, Transparent [10X Non-Yellowing] Shockproof Rubber Slim Thin [Faith Series] Soft Phone Cover Case, Black",
+        "product_brand": null,
+        "product_color": null,
+        "product_description": null,
+        "product_bullet_point": null,
+        "vector_score": 0.5424912437341192,
+        "final_score": 0.41487193530694166,
+        "ranking_features": {
+          "vector_score": 0.5424912437341192,
+          "title_overlap": 0.75,
+          "bullet_overlap": 0.0,
+          "description_overlap": 0.0,
+          "brand_overlap": 0.0,
+          "color_overlap": 0.0,
+          "product_text_overlap": 0.0,
+          "title_phrase_bonus": 0.0,
+          "product_text_phrase_bonus": 0.0,
+          "query_coverage": 0.0
+        }
+      }
+    ]
+  }
+}

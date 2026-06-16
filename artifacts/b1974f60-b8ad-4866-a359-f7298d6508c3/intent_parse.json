@@ -1,0 +1,18 @@
+{
+  "task_id": "b1974f60-b8ad-4866-a359-f7298d6508c3",
+  "name": "intent_parse",
+  "timestamp": "2026-06-15T10:28:15.303075",
+  "data": {
+    "intent": "product_search",
+    "category": "bluetooth speaker",
+    "constraints": {
+      "waterproof": true
+    },
+    "query_rewrites": [
+      "waterproof bluetooth shower speaker optimized for shopping search",
+      "best waterproof bluetooth shower speaker",
+      "waterproof bluetooth shower speaker reviews and top products"
+    ],
+    "need_clarification": false
+  }
+}

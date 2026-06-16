@@ -1,0 +1,113 @@
+{
+  "task_id": "e477f4aa-25f7-408d-a914-28de2c291e6c",
+  "name": "critique",
+  "timestamp": "2026-06-15T07:33:24.267957",
+  "data": {
+    "query": "waterproof bluetooth shower speaker",
+    "overall_status": "warn",
+    "pass_count": 4,
+    "warn_count": 1,
+    "need_clarification": false,
+    "clarification_questions": [],
+    "reviews": [
+      {
+        "rank": 1,
+        "product_id": "B081VMTKXL",
+        "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+        "status": "warn",
+        "final_score": 0.5974,
+        "vector_score": 0.5283,
+        "title_overlap": 0.75,
+        "query_coverage": 0.75,
+        "evidence_fields": [
+          "product_title",
+          "product_bullet_point",
+          "product_description",
+          "product_brand",
+          "product_color"
+        ],
+        "issues": [
+          {
+            "type": "possible_accessory_mismatch",
+            "severity": "high",
+            "message": "User appears to search for a speaker, but candidate title looks like a speaker accessory/case.",
+            "accessory_terms": [
+              "bag",
+              "case",
+              "cover"
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "product_id": "B07F9NGRKF",
+        "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+        "status": "pass",
+        "final_score": 0.5738,
+        "vector_score": 0.4679,
+        "title_overlap": 1.0,
+        "query_coverage": 1.0,
+        "evidence_fields": [
+          "product_title",
+          "product_bullet_point",
+          "product_brand",
+          "product_color"
+        ],
+        "issues": []
+      },
+      {
+        "rank": 3,
+        "product_id": "B010OYASRG",
+        "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+        "status": "pass",
+        "final_score": 0.4474,
+        "vector_score": 0.4854,
+        "title_overlap": 0.5,
+        "query_coverage": 0.75,
+        "evidence_fields": [
+          "product_title",
+          "product_bullet_point",
+          "product_brand",
+          "product_color"
+        ],
+        "issues": []
+      },
+      {
+        "rank": 4,
+        "product_id": "B08336KZCL",
+        "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+        "status": "pass",
+        "final_score": 0.4112,
+        "vector_score": 0.4748,
+        "title_overlap": 0.5,
+        "query_coverage": 0.5,
+        "evidence_fields": [
+          "product_title",
+          "product_bullet_point",
+          "product_description",
+          "product_brand",
+          "product_color"
+        ],
+        "issues": []
+      },
+      {
+        "rank": 5,
+        "product_id": "B085LB5Y8M",
+        "product_title": "Bluetooth Adapter for PC，Techkey USB Mini Bluetooth 5.0 EDR Dongle for Computer Desktop Wireless Transfer for Laptop Bluetooth Headphones Headset Speakers Keyboard Mouse Printer Windows 10/8.1/8/7",
+        "status": "pass",
+        "final_score": 0.3994,
+        "vector_score": 0.4696,
+        "title_overlap": 0.5,
+        "query_coverage": 0.5,
+        "evidence_fields": [
+          "product_title",
+          "product_bullet_point",
+          "product_brand",
+          "product_color"
+        ],
+        "issues": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "task_id": "b1974f60-b8ad-4866-a359-f7298d6508c3",
+  "name": "retrieval_result",
+  "timestamp": "2026-06-15T10:28:28.438366",
+  "data": {
+    "results": [
+      {
+        "id": 4022,
+        "score": 0.6734771782937196,
+        "payload": {
+          "product_id": "B010OYASRG",
+          "product_title": "OontZ Angle 3 Bluetooth Portable Speaker, Louder Volume, Crystal Clear Stereo Sound, Rich Bass, 100 Foot Wireless Range, Microphone, IPX5, Bluetooth Speakers (Black)",
+          "brand": "Cambridge Soundworks",
+          "color": "Black",
+          "bullet": "HIGHER QUALITY CRYSTAL CLEAR STEREO SOUND - The OontZ Angle 3 is Designed and Engineered by Cambridge Sound Works in the USA for greater clarity sound, accurate mids and clear highs from dual precision acoustic stereo drivers; the bass output is enhanced by our proprietary passive bass radiator; unique triangular design and downward facing bass radiator further enhance the sound quality; the Higher Quality Crystal Clear Sound & Features distance it from the competition.\nLOUDER VOLUME - Surprisingly loud, the Volume Booster 10+ watt power AMP pumps out more volume and plays your music with no distortion, even at maximum volume; the louder volume makes the OontZ Angle 3 Portable Bluetooth Speakers the perfect speaker for any room and the ideal Outdoor Speakers.\nINCREDIBLE 100 FOOT BLUETOOTH RANGE - Play the OontZ Angle 3 Bluetooth Speakers up to 100 unobstructed feet away from your device; advanced antenna design with Bluetooth 5.0 provides greater wireless range and faster Bluetooth connection; connects easily with the Echo Dot, Echo Dot 3rd Gen, Echo, Echo Plus, iPhone 6, iPhone 7, iPhone 8, iPhone X, iPad, Samsung Galaxy 8, Samsung Galaxy 9, Samsung Note, Smartphone, Cellphone, Laptop, computer, Mac, and all other Bluetooth devices\nIPX5 WATER RESISTANT – The OontZ Angle 3 is totally Splashproof, Rainproof shower speaker, great Shower Speaker; with IPX5 certification the speaker can resist gentle water spray and splash but cannot be partially or fully submerged\nLONGER BATTERY PLAYTIME UP TO 14 HOURS - Play from morning till night; bigger 2500mAh rechargeable battery can play up to 14 hours at 2/3 volume; AUX IN Jack connect from TVs and non-Bluetooth devices with a 3.5mm Line-In cable for the Perfect Line-In Speaker; BUILT-IN Microphone for personal handsfree speakerphone calls from a Cellphone or iPhone; Light-weight just 10 oz, 5” long, 2.8” high",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 9636,
+        "score": 0.6727756061638561,
+        "payload": {
+          "product_id": "B07HKQ6YGX",
+          "product_title": "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Black",
+          "brand": "JBL",
+          "color": "Black",
+          "bullet": "WIRELESS BLUETOOTH STREAMING: Wirelessly connect up to 2 smartphones or tablets to the speaker and take turns enjoying powerful sound.\nUP TO 20 HOURS OF PLAYTIME: Built-in rechargeable Li-ion 7500mAH battery supports up to 20 hours of playtime and charges your device via USB port\nIPX7 WATERPROOF: Take Charge 4 to the beach or the pool without worrying about spills or even submersion in water\nJBLCONNECT plus Amplify your listening experience to epic levels and rock the party perfectly by wirelessly connecting more than 100 JBL Connect plus enabled speakers.\nDURABLE FABRIC AND RUGGED MATERIAL: The durable fabric material and rugged rubber housing allows your speaker to outlast all of your adventures",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 4453,
+        "score": 0.6696810886151389,
+        "payload": {
+          "product_id": "B07F9NGRKF",
+          "product_title": "Travel Case Packed, EWA A106 Pro Portable Bluetooth Speaker with Custom Bass Radiator, Brief Design, IP67 Waterproof, Perfect Mini Speaker for Shower, Room, Bike, Car (Black)",
+          "brand": "EWA",
+          "color": "Black",
+          "bullet": "IMPRESSIVE VOLUME AND BASS - A106Pro mini speaker is conveniently small but able to releasing crystal clear sound with impressive bass and room-filling loudness through a high-performance driver and a passive subwoofer. Small, but such powerful Bluetooth speakers. Wireless streaming music or internet radio services such as Pandora and Spotify from your Smartphone, iPhone, or other audio device with Bluetooth.\nEASY TO CARRY - Weighing 6.2 ounces and measuringΦ1.89*H1.54 inches, along with the speaker, you will get a metal hook and a carrying case which allows you to take your music on the go, and also protect your EWA A106Pro portable speaker from damage. So it is perfect for outdoor, hiking, beach, dorm room, kitchen, bathroom, boat, golf car and more.\nLONG BATTERY LIFE - Built-in Lithium-Polymer battery guarantees 6 hours of play time, and up to 8 hours(at 50% volume). Just half an hour of charge time with 1A charger equals 2 Hours of play time.\nSIMPLE YET STYLISH DESIGN - Our vision was to make a small wireless speakers with bluetooth that is just a speaker, so you can use it anytime, anywhere. We gave up functions such as a microphone, 3.5mm jack and unnecessary buttons, leaving one silicone button (Hold to switch on/ off, one-tap to pause, double-tap or triple-tap to switch songs), a perfect gift.\nWHAT YOU GET - 1 EWA A106Pro Bluetooth speaker, 1 micro USB to USB charging cable, a user manual, 1 carrying case, 1 metal hook, 1-year warranty and a 30-day risk free guarantee. (If you're not completely thrilled with your A106, send it back for a full refund, no questions asked).",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 1541,
+        "score": 0.6291431301284923,
+        "payload": {
+          "product_id": "B087R1VH53",
+          "product_title": "Wireless Earbuds, Bluetooth 5.0 IPX7 Waterproof Headphones with Digital Intelligence LED Display Charging Case, HD Stereo Built-in Mic in-Ear Sports Earphones 50 Hrs Playtime for Running Gym Office",
+          "brand": "Knpaimly",
+          "color": "White",
+          "bullet": "",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 1538,
+        "score": 0.6182852628261141,
+        "payload": {
+          "product_id": "B081VMTKXL",
+          "product_title": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker (Teal)",
+          "brand": "Kaladior",
+          "color": "Teal",
+          "bullet": "Hard Travel Case Carrying Cover Storage Bag\nProtect your favorite devices from bumps dents and scratches.\nDesigned for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker\nMaterial: EVA\nOnly the Case for Sale (speaker and accessories are not included ).",
+          "description": "Kaladior Hard Case for COMISO Waterproof Bluetooth Speakers Outdoor Wireless Portable Speaker",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 2413,
+        "score": 0.6043401625313783,
+        "payload": {
+          "product_id": "B08336KZCL",
+          "product_title": "ROKFORM G-ROK – Portable Golf Speaker, Magnetic Wireless Speaker, IPX7 Waterproof, Shockproof & Dustproof, Loud & Clear Sound, 24 Hour Battery, Rugged Outdoor Golf Cart Speaker (Black)",
+          "brand": "Rokform",
+          "color": "Black",
+          "bullet": "EASY TO USE: Instant Built-in Magnetic Mounting, nothing extra to lose or break\nWATERPROOF: iPX7 Waterproof and Dustproof for rain or shine use\nRUGGED: Drop resistant for worry free use\n24 HOUR BATTERY LIFE: Up to 6 rounds of Golf on a single charge at 60% Volume from the 3600mAh battery\nGREAT SOUND: 2x 8 Watt Drivers deliver clear crisp sound at any volume level",
+          "description": "<p>The ultimate easy to use golf speaker. A portable wireless golf speaker that instantly sticks to cart and other metal surfaces. This rugged iPX7 Waterproof & Dustproof wireless portable speaker is perfect to take on and off the course. The G-ROK will provide you with a 24-hour battery life, 30 Foot range of wireless quality sound and one heck of a powerful magnetic hold to your cart. This speaker is a must-have for all golfers!</p> <p> <ul> <li>Easy to use Magnetic Mounting</li> <li>iPX7 Waterproof and Dustproof with sealed closed</li> <li>Rugged Drop Resistant (5 ft)</li> <li>24 hours of play time</li> <li>Built-in speaker phone</li> <li>Wireless up to 30 ft</li> <li>Optional Micro SD Card stores up to 5,000 songs</li> </ul> </p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 2403,
+        "score": 0.5939389965528921,
+        "payload": {
+          "product_id": "B07X3C67CL",
+          "product_title": "HomeMount Portable Speaker Mount for Golf Cart Accessories - Adjustable Strap Fits Bluetooth Wireless Speaker Strap Attachment to Golf Cart Heater/Beach Umbrella/Boat",
+          "brand": "HomeMount",
+          "color": "black",
+          "bullet": "❤ Please Note: The longest side of the product is 13 inch. Compatible with all JBL speakers except JBL Xtreme/JBL Boombox/JBL Xtreme 2/JBL PartyBox/JBL Xtreme Special Edition ❤\n【✔Bring Your Life More Convenient】:portable speaker mount for golf cart - Totally focused on the fun of playing golf and enjoy the music at anytime and anywhere.\n【✔Thoughtful Non-slip Design】: Scratch-proof and tight speaker strap keeps mount and speaker securely on railings .No need to worry about items falling to the ground,Nobody is more considerate than us.\n【✔Adjustable Straps】: fits portable speakers up to 13 inches in circumference.You can also hang some accessories like drinks, towels, sunglasses and golf hats.\n【✔Easy to Use】: Easily attach wireless speaker to railing on golf cart/beach umbrella/boat . Suitable for any railing up to 4.5 inches in circumference.",
+          "description": "golf cart Accessories",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 1316,
+        "score": 0.5889571729890204,
+        "payload": {
+          "product_id": "B07FZ8S74R",
+          "product_title": "Echo Dot (3rd Gen) - Smart speaker with Alexa - Charcoal",
+          "brand": "Amazon",
+          "color": "Charcoal",
+          "bullet": "Meet Echo Dot - Our most popular smart speaker with a fabric design. It is our most compact smart speaker that fits perfectly into small spaces.\nImproved speaker quality - Better speaker quality than Echo Dot Gen 2 for richer and louder sound. Pair with a second Echo Dot for stereo sound.\nVoice control your music - Stream songs from Amazon Music, Apple Music, Spotify, Sirius XM, and others.\nReady to help - Ask Alexa to play music, answer questions, read the news, check the weather, set alarms, control compatible smart home devices, and more.\nVoice control your smart home - Turn on lights, adjust thermostats, lock doors, and more with compatible connected devices. Create routines to start and end your day.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 1558,
+        "score": 0.5857906783454705,
+        "payload": {
+          "product_id": "B071HMM81V",
+          "product_title": "TREBLAB XR500 Bluetooth Headphones, Best Wireless Earbuds for Sports, Running Gym Workout. IPX7 Water Resistant, Sweatproof, Secure-Fit Headset. Noise Cancelling Earphones w/Mic",
+          "brand": "TREBLAB",
+          "color": "Black/Silver",
+          "bullet": "True HD Sound And High Output Speakers – Our best wireless headphones for sports; latest Bluetooth 5.0 technology with CD-like sound quality. Enjoy crisp treble and strong bass in the gym or on the go and feel the added motivation and improved results.\nUltimate Headphones For Sports - eXtra comfortable, never fall off, thanks to XDrop ear-hooks. Whether you’re a serious runner or just love hitting the gym from time to time, your search for the best Waterproof and Sweat-Proof sports headphones is over!\nBlocks Out The Noise - our passive noise-cancelling earbuds come with ear-tips that block outside noise and let you to focus. Longest Battery - Keep on running with music or talking on the phone without a recharge for up to 9 hours!\nEnhanced Connectivity And Pairing - Pair wireless earbuds to all device easily in literally 5 seconds. Calls Management - Just touch a button when someone’s calling, and to hang up.\n100% Satisfaction Guarantee – Make everything you do more fun with XR500 Bluetooth earphones or we’ll refund you! 1-Year Warranty & 30-Day Returns makes this a zero-risk purchase. For California Residents Only: Warning - Cancer and Reproductive Harm – P65Warnings ca gov",
+          "description": "<p><b>THE WAY YOU EXPERIENCE SOUND IS ABOUT TO CHANGE FOREVER!</b></p> Hello, we are TREBLAB and we LOVE SOUND. </b></p>- We were born because we got tired of wasting money hyped up, overpriced or subpar “earbuds” that produce noise instead of sound. <br>- We never cared much for wires that tangle up your body either. <br>- We knew someone had to make the product we dreamed about… the rest is history. </b></p> <b>TREBLAB XR500 – A TESTAMENT OF TECHNOLOGY AND AUDIO ENGINEERING</b></p> When you put on TREBLAB’s earbuds, your ears will be treated to true HD sound, an unparalleled bass response, and serene noise cancelling – all with seamless wireless Bluetooth connectivity. </b></p> <b>FEATURES</b> <p><b> </b></p>- HIGH-DEFINITION SOUND – Rock-solid bass, super-crisp treble. <br>- PASSIVE NOISE CANCELLATION – with ear-tips. <br>- SECURE COMFORT FIT – Soft rubber finish and secure hooks. <br>- LONGEST PLAY TIME – Up to an incredible 9 HOURS of play. <br>- CONTROL CALLS – HD Microphone, volume, skip, pause and play. <br>- COMPATIBLE WITH – All devices with bluetooth. </b></p> <b>SPECIFICATIONS</b></p> - Bluetooth 5.0 CSR <br>- Bluetooth profiles: HFP, HSP, A2DP, AVRCP <br>- Noise-Cancellation CVC 8.0 <br>- Operation time: up to 9 hours <br>- Charging time: 2 hours <br>- Signal range: 38 feet <br>- Battery displayed on device <br>- Supports multi-device connection <br>- In-ear voice prompts<br>- Frequency response: 20Hz-20kHz <br>- Frequency range: 2.4GHz-2.48GHz </b> </p> <p><b>Amazon Buyers Trust TREBLAB to be a Brand that is Focused on High-Quality Products and Great Customer Service</b></p> <p>You are Backed by Our 1 Year Manufacturer’s Warranty too!</p> <p><b>We Cannot Guarantee this Special Pricing, So Be Sure to Click Buy Now!</b></p>",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 6104,
+        "score": 0.5817459143105248,
+        "payload": {
+          "product_id": "B01H2DG1SW",
+          "product_title": "AquaDance High Pressure 6-Setting 3.5\" Chrome Face Handheld Shower with Hose for the Ultimate Shower Experience! Officially Independently Tested to Meet Strict US Quality & Performance Standards",
+          "brand": "AquaDance",
+          "color": "Chrome",
+          "bullet": "Our best 10 pick : This product has been vigorously tested by our professional team of US showerhead experts to highest US quality and performance standard.\nDeluxe 6 setting hand shower: Can be used as Overhead or Handheld shower, High-power Click Lever Dial, Ergonomic Grip Handle, Rub-Clean Jets for easy cleaning and preventing lime buildup, all chrome finish including face .\nAngle-adjustable overhead bracket: Lets you point hand shower where you want it for hands-free operation at desired angle, extra flexible reinforced 5 ft stainless steel hose for super-flexible reach and mobility.\nIncludes : Handheld Shower, Shower Hose, Overhead Bracket, Washers, Plumber’s Tape, stunning gift box designed in USA: Sophisticated, upscale packaging for a perfect gift\nEasy tool-free connection: No need to call a plumber. Fits any standard shower arm. best American lifetime from top US shower brand with live American customer service representatives in US to assist you on the phone or by email.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 4438,
+        "score": 0.5799523151696895,
+        "payload": {
+          "product_id": "B07VPX4W35",
+          "product_title": "Skullcandy Sesh True Wireless In-Ear Earbud - Black",
+          "brand": "Skullcandy",
+          "color": "Black",
+          "bullet": "Bluetooth wireless technology\n10 hours of total battery\nIP55 sweat, water, and dust resistant.Bluetooth version 5.0\nCharging case\nMicrophone, call, track, volume control, and activate assistant",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 1409,
+        "score": 0.577457116029995,
+        "payload": {
+          "product_id": "B07CXG6C9W",
+          "product_title": "Kindle Paperwhite – Now Waterproof with 2x the Storage – Ad-Supported",
+          "brand": "Amazon",
+          "color": "Black",
+          "bullet": "The thinnest, lightest Kindle Paperwhite yet—with a flush-front design and 300 ppi glare-free display that reads like real paper even in bright sunlight.\nNow waterproof, so you’re free to read and relax at the beach, by the pool, or in the bath. Your Kindle has been tested to withstand accidental immersion in water.\nEnjoy twice the storage with 8 GB. Or choose 32 GB to hold more magazines, comics, and audiobooks.\nNow with Audible. Pair with Bluetooth headphones or speakers to listen to your story.\nA single battery charge lasts weeks, not hours.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 4436,
+        "score": 0.5707068765032183,
+        "payload": {
+          "product_id": "B08X1799TT",
+          "product_title": "Skullcandy Dime True Wireless in-Ear Earbud - Light Grey/Blue",
+          "brand": "Skullcandy",
+          "color": "Light Grey/Blue",
+          "bullet": "12 hours of battery life\nMicrophone, Call, Track and Volume Control\nAuto Connect\nSecure Noise Isolating Fit\nIPX4 Sweat and Water Resistant",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 9335,
+        "score": 0.5705527666122681,
+        "payload": {
+          "product_id": "B075RNKT6G",
+          "product_title": "Kindle Paperwhite – (previous generation - 2018 release) Waterproof with more than 2x the Storage, 32 GB, Wi-Fi + Free Cellular Connectivity",
+          "brand": "Amazon",
+          "color": "Black",
+          "bullet": "The thinnest, lightest Kindle Paperwhite yet—with a flush-front design and 300 ppi glare-free display that reads like real paper even in bright sunlight.\nNow waterproof, so you’re free to read and relax at the beach, by the pool, or in the bath. Your Kindle has been tested to withstand accidental immersion in water.\nEnjoy twice the storage with 32 GB to hold more magazines, comics, and audiobooks.\nNow with Audible. Pair with Bluetooth headphones or speakers to listen to your story.\nA single battery charge lasts weeks, not hours.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      },
+      {
+        "id": 9333,
+        "score": 0.5651484983076616,
+        "payload": {
+          "product_id": "B077448K76",
+          "product_title": "Certified Refurbished Kindle Paperwhite – (previous generation - 2018 release) Waterproof with 2x the Storage – Ad-Supported",
+          "brand": "Amazon",
+          "color": "Black",
+          "bullet": "A Certified Refurbished Kindle Paperwhite is refurbished, tested, and certified to look and work like new.\nThe thinnest, lightest Kindle Paperwhite yet—with a flush-front design and 300 ppi glare-free display that reads like real paper even in bright sunlight.\nNow waterproof, so you’re free to read and relax at the beach, by the pool, or in the bath.\nEnjoy twice the storage with 8 GB. Or choose 32 GB to hold more magazines, comics, and audiobooks.\nNow with Audible. Pair with Bluetooth headphones or speakers to listen to your story.",
+          "description": "",
+          "source": "amazon_esci_us_small",
+          "embedding_provider": "dashscope",
+          "embedding_model": "text-embedding-v4"
+        },
+        "query_used": "waterproof bluetooth shower speaker optimized for shopping search"
+      }
+    ]
+  }
+}
