@@ -135,7 +135,12 @@ def render_sidebar() -> Optional[Dict[str, Any]]:
 
 
 def _load_sample_trace(task_dir: Path) -> Optional[Dict[str, Any]]:
-    """从 artifacts/<task_id>/ 加载已记录的 trace。"""
+    """从 artifacts/<task_id>/ 加载已记录的 trace。
+
+    兼容两种 task_trace.json 格式：
+    1. 新版：直接是 Task 对象，keys=[task_id, status, input, steps, ...]
+    2. 旧版（ArtifactStore.save_json 写入）：外层包裹 {task_id, name, timestamp, data: {...}}
+    """
     final_answer_path = task_dir / "final_answer.md"
     task_trace_path = task_dir / "task_trace.json"
 
@@ -150,10 +155,26 @@ def _load_sample_trace(task_dir: Path) -> Optional[Dict[str, Any]]:
         st.error(f"加载 trace 失败：{exc}")
         return None
 
+    # 兼容旧版 ArtifactStore 包裹格式
+    if "data" in task_trace and isinstance(task_trace.get("data"), dict):
+        inner = task_trace["data"]
+        trace_id = task_trace.get("task_id", task_dir.name)
+        steps = inner.get("steps", [])
+    else:
+        trace_id = task_trace.get("task_id", task_dir.name)
+        steps = task_trace.get("steps", [])
+
+    # 同时尝试从 input 中提取原始 query
+    query = ""
+    input_data = task_trace.get("input") or (task_trace.get("data") or {}).get("input")
+    if isinstance(input_data, dict):
+        query = input_data.get("query", "")
+
     return {
-        "task_id": task_trace.get("task_id", task_dir.name),
+        "task_id": trace_id,
+        "query": query,
         "final_answer": final_answer,
-        "trace": task_trace.get("steps", []),
+        "trace": steps,
         "artifacts_path": str(task_dir),
     }
 
@@ -226,6 +247,21 @@ def main() -> None:
 
     # 侧栏：示例 trace
     loaded_sample = render_sidebar()
+
+    # 支持通过 ?sample=<task_id_prefix> URL 参数自动加载历史 task
+    # 用于演示和截图。例：http://localhost:8501/?sample=06821b49
+    query_params = st.query_params
+    auto_sample = query_params.get("sample")
+    if auto_sample and not loaded_sample:
+        artifacts_root = PROJECT_ROOT / "artifacts"
+        if artifacts_root.exists():
+            for d in artifacts_root.iterdir():
+                if d.is_dir() and d.name.startswith(str(auto_sample)):
+                    loaded_sample = _load_sample_trace(d)
+                    if loaded_sample:
+                        st.session_state.loaded_sample = loaded_sample
+                        st.info(f"📂 已自动加载示例 task `{loaded_sample.get('task_id', '?')[:8]}...`")
+                    break
 
     # 输入区
     st.subheader("🔍 输入查询")

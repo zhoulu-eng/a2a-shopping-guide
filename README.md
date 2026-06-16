@@ -21,12 +21,23 @@
 
 ## 🖼️ 演示
 
-> 截图与动图将在 `docs/screenshots/` 目录中提供。
-> - `docs/screenshots/streamlit_main.png` — Streamlit 主界面（搜索 + 推荐结果）
-> - `docs/screenshots/a2a_trace.png` — 单个 query 的完整 A2A trace
-> - `docs/screenshots/eval_comparison.png` — 4 种检索方法离线指标对比
+### Streamlit 首屏
 
-> ⏳ 将在 [Streamlit UI 接入](#-streamlit-ui) 完成后补图。
+![streamlit landing](docs/screenshots/streamlit_landing.png)
+
+顶栏展示当前 Embedding Provider / Model / Qdrant Collection。左侧栏列出 5 个示例 query 和 7 个已落盘的 task trace，可一键加载。
+
+### 加载历史 task trace
+
+![streamlit sample loaded](docs/screenshots/streamlit_sample_loaded.png)
+
+从侧栏选择 task trace → 自动加载 `final_answer.md` + `task_trace.json` → 渲染导购回答和 A2A 时间线（7 个 Agent 步骤全部展开）。
+
+### A2A Trace 完整视图
+
+![streamlit trace detail](docs/screenshots/streamlit_trace_detail.png)
+
+每个 Agent 步骤的详细输出（Intent 解析 / Planner 决策 / Retrieval 候选 / Ranking 特征 / Critic 审查 / Guide 证据）都可在 `st.expander` 中展开查看。
 
 ---
 
