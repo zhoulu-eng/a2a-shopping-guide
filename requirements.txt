@@ -11,3 +11,6 @@ tqdm
 rich
 pyarrow
 rank-bm25
+
+# dev / CI
+pytest>=8.0

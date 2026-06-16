@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # 装主要依赖
+          pip install pandas numpy pydantic python-dotenv scikit-learn tqdm rich pyarrow rank-bm25 pytest
+          # streamlit / qdrant-client / dashscope / openai 不在 CI 测试中需要
+          # （测试仅覆盖 a2a_core 与 tools/ 下的纯函数模块）
+
+      - name: Run unit tests
+        run: |
+          python -m pytest tests/ -v --tb=short
+
+      - name: Compile check (import surface)
+        run: |
+          python -c "
+          import sys
+          sys.path.insert(0, '.')
+          # 验证所有 a2a_core / tools 模块都能 import
+          from a2a_core.task import Task
+          from a2a_core.message import Message
+          from a2a_core.artifact import Artifact
+          from a2a_core.agent_card import AgentCard, AgentSkill
+          from a2a_core.registry import AgentRegistry
+          from tools.ranking_tools import rerank_candidates
+          from tools.query_constraint_tool import parse_query_constraints
+          from tools.post_filter_tool import filter_candidates
+          print('all modules import OK')
+          "

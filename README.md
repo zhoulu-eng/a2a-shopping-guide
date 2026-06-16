@@ -1,129 +1,231 @@
-﻿# 智购搜导：基于 A2A 的电商智能导购与商品搜索多智能体系统
+# 智购搜导 · A2A Shopping Guide
 
-## 1. 项目简介
-
-本项目是一个基于 A2A（Agent-to-Agent）思想设计的多智能体电商导购系统，面向 Amazon ESCI / Shopping Queries Dataset。
-
-系统不只是传统 RAG 或搜索引擎，而是一个完整的 **多 Agent 协作决策系统**，用于模拟真实电商搜索推荐链路。
-
-核心目标：
-
-- 理解用户购物意图
-- 生成查询扩展（Query Rewrite）
-- 基于向量召回商品
-- 可解释排序与重排
-- 多 Agent 协作决策
-- 推荐结果审查与纠错
-- 离线评估检索与排序质量
+> 一个基于 A2A 协议的多智能体电商导购系统，模拟真实搜索推荐链路：意图理解 → 查询扩展 → 向量召回 → 可解释排序 → 事实审查 → 证据化生成。
+> 基于 Amazon ESCI / Shopping Queries Dataset (US small, 60 万 query-product 对、48 万商品)。
 
 ---
 
-## 2. 系统架构（A2A Flow）
+## ✨ 项目亮点
 
-用户 Query
-↓
-Coordinator Agent（任务编排）
-↓
-Intent Agent（意图解析 + query rewrite）
-↓
-Retrieval Agent（向量召回 / BM25 fallback）
-↓
-Ranking Agent（特征重排 + 可解释排序）
-↓
-Critic Agent（事实审查 / 幻觉检测）
-↓
-Guide Agent（最终导购回答生成）
+| 维度 | 内容 |
+| --- | --- |
+| 多智能体协作 | 6 个 Agent (Intent / Planner / Retrieval / Ranking / Critic / Guide) + 自实现 A2A 协议核心对象 |
+| 条件分支决策 | PlannerAgent 在 Intent 后 / Retrieval 后 / Critic 后各做一次决策，控制 top_k、是否扩大候选池、是否追问 |
+| 检索体系 | DashScope Embedding 向量召回 + BM25 fallback + RRF 融合 + 规则后过滤；离线对比 4 种方法 |
+| 可解释排序 | 7 个手工特征 (vector_score / title_overlap / bullet_overlap / …) + 显式权重公式 |
+| 防幻觉机制 | Critic Agent = 规则审查 + LLM-as-Judge 双路；LLM 不可用时自动降级到纯规则 |
+| 离线评估 | Recall@K / Precision@K / Hit@K / NDCG@K；ESCI label 仅用于评估，不进入在线特征 |
+| 可观测性 | 每个 task 自动落盘 intent/retrieval/ranking/critique/guide/task_trace 完整 trace，可回放 |
 
 ---
 
-## 3. A2A 核心对象
+## 🖼️ 演示
 
-本项目实现简化版 A2A 协议：
+> 截图与动图将在 `docs/screenshots/` 目录中提供。
+> - `docs/screenshots/streamlit_main.png` — Streamlit 主界面（搜索 + 推荐结果）
+> - `docs/screenshots/a2a_trace.png` — 单个 query 的完整 A2A trace
+> - `docs/screenshots/eval_comparison.png` — 4 种检索方法离线指标对比
 
-- AgentCard：描述 Agent 能力与输入输出
-- Task：状态流转任务
-- Message：Agent 间通信
-- Artifact：中间产物（JSON / MD）
-- Registry：Agent 注册与发现
-
----
-
-## 4. 数据集
-
-- Amazon ESCI / Shopping Queries Dataset
-- English US small_version
-
-字段包括：
-
-- query
-- product_title
-- product_description
-- product_bullet_point
-- product_brand
-- esci_label（仅用于离线评估）
-
-⚠️ 注意：ESCI label 不可用于在线排序特征（防止数据泄漏）
+> ⏳ 将在 [Streamlit UI 接入](#-streamlit-ui) 完成后补图。
 
 ---
 
-## 5. 技术架构
+## 🏗️ 架构
 
-- Python
-- Qdrant（向量数据库）
-- DashScope text-embedding-v4
-- SQLite FTS5（baseline）
-- Streamlit（UI）
-- Pydantic（结构化输出）
+```
+                ┌──────────────────────────────────────────────┐
+                │           CoordinatorAgent (Registry)         │
+                └──────────────────────────────────────────────┘
+                                    │
+        ┌───────────┬───────────────┼───────────────┬──────────────┐
+        ▼           ▼               ▼               ▼              ▼
+  IntentAgent  PlannerAgent   RetrievalAgent  RankingAgent  CriticAgent
+   (LLM+规则)   (3 次决策)     (Vector/BM25)   (可解释特征)   (规则+LLM Judge)
+                                                              │
+                                                              ▼
+                                                        GuideAgent
+                                                       (LLM + 模板兜底)
+```
 
----
+### 完整链路
 
-## 6. Embedding 设计
-
-支持可插拔 Provider：
-
-- DashScopeEmbeddingProvider（主）
-- OpenAIEmbeddingProvider（扩展）
-- SiliconFlowEmbeddingProvider（扩展）
-
----
-
-## 7. 检索与排序
-
-- Vector Retrieval（主路径）
-- BM25 / FTS5（fallback）
-- Ranking features（可解释）
-- Critic Agent 进行事实审查
-
----
-
-## 8. 评估指标
-
-- Recall@K
-- Precision@K
-- MRR@K
-- NDCG@K
-
-ESCI label 映射：
-
-E=3, S=2, C=1, I=0
+1. **IntentAgent** — LLM 解析 query（结构化 JSON：category / product_type / 必填词 / 排除词 / query_rewrites）
+2. **PlannerAgent（after_intent）** — 决定 `retrieval_top_k`、是否启用 LLM Judge、是否需要澄清
+3. **RetrievalAgent** — 用前 3 条 query rewrite 分别向 Qdrant 检索，按 score 去重合并
+4. **PlannerAgent（after_retrieval）** — 候选不足时触发扩大候选池重试
+5. **RankingAgent** — 7 维特征 + 显式权重公式重排，输出 `ranking_features.json`
+6. **CriticAgent** — 规则审查（accessory / category_mismatch / 低覆盖）+ LLM-as-Judge 复核
+7. **PlannerAgent（after_critic）** — 决定 answer_mode（正常推荐 / 谨慎推荐 / 无安全候选 / 澄清）
+8. **GuideAgent** — 构造候选 evidence pack → LLM 生成基于证据的中文 Markdown 导购回答
 
 ---
 
-## 9. 项目亮点（面试用）
+## 📊 离线评估
 
-- A2A 多智能体协作系统
-- Query rewrite + retrieval + ranking 全链路
-- 可解释推荐系统
-- Critic Agent 防幻觉机制
-- 支持 vector + BM25 hybrid retrieval
-- 完整离线评估体系
+> 100 query / 10k 商品子集；ESCI label `E`=3 / `S`=2 / `C`=1 / `I`=0 作为 relevance。
+
+| 方法 | Recall@10 | Recall@20 | NDCG@10 | NDCG@20 | Hit@10 |
+| --- | --- | --- | --- | --- | --- |
+| dense_dashscope | 0.451 | 0.566 | 0.375 | 0.411 | 0.63 |
+| bm25 | 0.383 | 0.467 | 0.289 | 0.316 | 0.55 |
+| rrf_fusion | 0.467 | 0.585 | 0.372 | 0.408 | 0.63 |
+| rrf_fusion + post_filter | 0.467 | 0.588 | 0.372 | 0.409 | 0.63 |
+
+完整指标见 `artifacts/eval_reports/retrieval_metrics_lightweight.json`。
+对比实验见 `artifacts/{candidate_pool,filter,retrieval_compare,index_build}_reports/`。
 
 ---
 
-## 10. 后续扩展
+## 🚀 Quick Start
 
-- Docker Compose
-- FastAPI 服务化
-- 多轮对话导购 Agent
-- RAG + Knowledge Graph 融合
-- Re-ranking model fine-tune
+### 1. 准备数据
+
+数据从 [amazon-science/esci-data](https://github.com/amazon-science/esci-data) 下载，仓库中**不包含**原始 parquet（大文件）。
+
+```bash
+# 1.1 下载 ESCI small version
+mkdir -p data/raw/esci
+# 从 https://github.com/amazon-science/esci-data 下载以下文件
+#   - examples.parquet
+#   - products.parquet
+#   - sources.csv
+# 放入 data/raw/esci/
+
+# 1.2 切分 US small 子集
+python data_pipeline/prepare_esci_small_us.py
+```
+
+### 2. 安装依赖
+
+```bash
+python -m venv .venv
+source .venv/bin/activate     # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### 3. 配置环境变量
+
+```bash
+cp .env.example .env
+# 编辑 .env，至少需要：
+#   DASHSCOPE_API_KEY=...            （用于 embedding，可选 openai / local_hash）
+#   LLM_PROVIDER=mock                （或 openai / ）
+```
+
+### 4. 构建索引
+
+```bash
+# 4.1 BM25 索引（可选，用于 baseline & fusion）
+python data_pipeline/build_bm25_index.py
+
+# 4.2 Qdrant 向量索引（DashScope v4 / 1024 维 / 10k 商品）
+python data_pipeline/build_qdrant_index_dashscope.py
+```
+
+### 5. 跑通主链路
+
+```bash
+# 5.1 CLI：单个 query
+python data_pipeline/test_full_a2a_pipeline.py
+
+# 5.2 离线评估（100 query / 10k 商品）
+python data_pipeline/build_lightweight_eval_set.py
+python data_pipeline/evaluate_retrieval_metrics_lightweight.py
+```
+
+### 6. Streamlit UI
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+---
+
+## 🗂️ 项目结构
+
+```
+a2a-shopping-guide/
+├── a2a_core/                 # A2A 协议核心对象
+│   ├── agent_card.py         # AgentCard / AgentSkill
+│   ├── artifact.py           # Artifact（中间产物）
+│   ├── coordinator_agent.py  # 协议版 Coordinator
+│   ├── message.py            # Message（agent-to-agent 消息）
+│   ├── registry.py           # AgentRegistry（注册与发现）
+│   └── task.py               # Task（状态流转）
+│
+├── agents/                   # 业务 Agent
+│   ├── coordinator_agent/    # 注册中心驱动版 Coordinator（含 Planner 三次决策）
+│   ├── intent_agent/         # 意图解析（LLM + 规则兜底）
+│   ├── planner_agent/        # 条件分支决策（确定性策略，无 LLM）
+│   ├── retrieval_agent/      # 向量召回（多 query rewrite 合并）
+│   ├── ranking_agent/        # 可解释重排
+│   ├── critic_agent/         # 规则 + LLM Judge 双路审查
+│   └── guide_agent/          # 基于证据的导购回答生成
+│
+├── tools/                    # 通用工具
+│   ├── embedding_provider.py # OpenAI / DashScope / LocalHash 可插拔
+│   ├── qdrant_tool.py        # Qdrant 封装（local & server 模式）
+│   ├── bm25_tool.py          # BM25 baseline
+│   ├── fusion_tool.py        # RRF 融合
+│   ├── post_filter_tool.py   # 硬约束后过滤
+│   ├── query_constraint_tool.py
+│   ├── llm_provider.py       # OpenAI / / Mock
+│   ├── llm_intent_parser.py  # Intent 用的 LLM 解析器
+│   ├── llm_judge_tool.py     # Critic 用的 LLM-as-Judge
+│   └── ranking_tools.py      # 排序特征 + 打分公式
+│
+├── data_pipeline/            # 数据准备、索引构建、离线评估
+│   ├── prepare_esci_small_us.py
+│   ├── build_bm25_index.py
+│   ├── build_qdrant_index_dashscope.py
+│   ├── build_lightweight_eval_set.py
+│   ├── evaluate_retrieval_metrics_lightweight.py
+│   └── compare_*.py          # 多种实验对比脚本
+│
+├── memory/                   # 任务级 artifact 落盘（可观测性）
+│   └── artifact_store.py
+│
+├── app/                      # 前端入口（Streamlit）
+│
+├── artifacts/                # 离线报告 + 示例 task trace
+│   ├── eval_reports/
+│   ├── candidate_pool_reports/
+│   ├── filter_compare_reports/
+│   ├── retrieval_compare_reports/
+│   ├── index_build_reports/
+│   └── <task_id>/            # 示例任务 trace
+│
+├── data/                     # 原始 + 处理后数据（gitignored，仅 .gitkeep 跟踪）
+├── docs/                     # 文档与截图
+├── tests/                    # 端到端 + 单元测试
+└── .github/workflows/        # CI
+```
+
+---
+
+## 🔒 数据泄漏原则
+
+> ESCI label 是 ground truth relevance，**严禁**用于：
+> - 排序特征（ranking feature）
+> - 检索打分（retrieval score）
+> - 导购解释（guide explanation）
+>
+> **允许**：仅用于离线评估（Recall / Precision / NDCG）。
+
+---
+
+## 🛠️ 后续扩展
+
+- [x] Streamlit UI（搜索 + A2A trace 可视化）
+- [ ] FastAPI 服务化
+- [ ] Docker Compose
+- [ ] Reranker 微调
+- [ ] 多轮对话导购
+- [ ] RAG + Knowledge Graph 融合
+
+---
+
+## 📄 License
+
+本项目为个人作品，仅供学习与面试展示使用。
+数据集 [Amazon ESCI](https://github.com/amazon-science/esci-data) 遵循其原始 license。
